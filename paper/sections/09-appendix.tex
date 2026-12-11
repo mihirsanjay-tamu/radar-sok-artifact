@@ -1,0 +1,142 @@
+\section{Coded Response Actions}
+\label{app:responses}
+Tables~\ref{tab:responses} and~\ref{tab:responses-companies} list every response we collected by actor and date. Tables~\ref{tab:radar-labels} and~\ref{tab:radar-labels-companies} give the final label of each of the 49 coded actions with its response and baseline sources.
+
+\begin{table*}
+  \caption{Public responses of government bodies, in date order, 1 to 9 December 2026. NSS: National Security Systems.}
+  \label{tab:responses}
+  \begin{tabular}{llp{0.56\textwidth}l}
+    \toprule
+    Actor & Date & What it said or announced & Source \\
+    \midrule
+    UK NCSC & 1 Dec & ML-KEM and ML-DSA not threatened; advice to organisations unchanged & \cite{whitehouse2026c102} \\
+    NSA & 2 Dec & Press release telling NSS owners, operators and vendors to accelerate; no new date & \cite{national2026c005} \\
+    ONCD, NSA, CISA & 2 Dec & Joint statement: no immediate and widespread threat; calls for expeditious upgrading; no new deadline & \cite{office2026c004} \\
+    Australia ASD & 2 Dec & Continue and, where possible, accelerate the transition; no new date & \cite{directorate2026c104} \\
+    NSA & Dec & Advisory with six ordered interim actions; rests on Executive Order 14412; no deadline & \cite{national2026c006} \\
+    Germany BSI & 3 Dec & Repeats existing advice; timelines may be shortened if AI progresses further & \cite{bundesamt2026c103} \\
+    NIST & 3 Dec & Keeps confidence in its standards; announces a revised deprecation timeline, no dates & \cite{national2026c101} \\
+    New York DFS & 3 Dec & Letter asks regulated firms to consider AI and quantum advances in risk assessments & \cite{new2026c108} \\
+    House subcommittee & 3 Dec & Notice of a 10 December hearing on AI threats and encryption risk & \cite{us2026c109} \\
+    France ANSSI & 4 Dec & Not an immediate operational threat; migrate sensitive systems by end 2030 & \cite{agence2026c107} \\
+    Singapore CSA & 4 Dec & Dates unchanged; finish earlier where feasible & \cite{cyber2026c106} \\
+    Canada Cyber Centre & 5 Dec & High-priority systems by 2031, others by 2035; accelerate where risks warrant & \cite{canadian2026c105} \\
+    House Democrats & 9 Dec & After a classified briefing, ask agencies to brief Congress on their plan & \cite{thompson2026c110} \\
+    \bottomrule
+  \end{tabular}
+\end{table*}
+
+\begin{table*}
+  \caption{Final label for each response action of government bodies (17 of the 49 actions). Response and baseline give the sources, and ``none'' means no baseline was found. The compound NSA row is split as described in Section~\ref{sec:label}.}
+  \label{tab:radar-labels}
+  \begin{tabular}{p{2.4cm}p{6.4cm}p{1.9cm}p{2.3cm}p{2.4cm}}
+    \toprule
+    Actor & Action & Label & Response & Baseline \\
+    \midrule
+    NSA & Accelerate the PQC transition for national security systems & Accelerated & \cite{national2026c005} & \cite{national2026c124,national2026c126} \\
+    NSA & Require CNSA 2.0 in acquisitions and firmware; plan for fielded equipment & Restated & \cite{national2026c005} & \cite{national2026c124,national2022c125} \\
+    NSA & Inventory where cryptography is used & Restated & \cite{national2026c006} & \cite{cisa2023b001} \\
+    NSA & Move TLS services to TLS 1.3 with approved profiles & Undetermined & \cite{national2026c006} & none \\
+    NSA & Stand up PQC certificate authorities; reissue certificates; re-sign code & Restated & \cite{national2026c006} & \cite{national2026c124,national2022c125} \\
+    NSA & Enable PQC in software and firmware; no non-PQC defaults & Restated & \cite{national2026c006} & \cite{national2026c124} \\
+    NSA & Triage non-upgradable systems & Restated & \cite{national2026c006} & \cite{national2026c124} \\
+    NSA & Add live detection of weak cryptography & Undetermined & \cite{national2026c006} & none \\
+    ONCD, NSA and CISA & Accelerate the transition effort and industry engagement & Restated & \cite{office2026c004} & \cite{trump2026c120} \\
+    NIST & Announce a more aggressive deprecation timeline & Accelerated & \cite{national2026c101} & \cite{moody2026c127} \\
+    UK NCSC & Keep migrating on the existing timeline & Restated & \cite{whitehouse2026c102} & \cite{uk2025c135} \\
+    Germany BSI & Migrate promptly; timelines may have to be shortened & Restated & \cite{bundesamt2026c103} & \cite{bundesamt2026c137} \\
+    Australia ASD & Continue and, where possible, accelerate the transition & Restated & \cite{directorate2026c104} & \cite{directorate2025c139} \\
+    Canada & 2031 and 2035 migration dates, including organizations & Restated & \cite{canadian2026c105} & \cite{canadian2025c138} \\
+    Singapore CSA & 2031 and 2035 timelines; finish early where feasible & Restated & \cite{cyber2026c106} & \cite{cyber2026c140} \\
+    France ANSSI & End-2030 migration for sensitive systems & Undetermined & \cite{agence2026c107} & none \\
+    New York DFS & Review the NSA advisory; update risk assessments & Undetermined & \cite{new2026c108} & none \\
+    \bottomrule
+  \end{tabular}
+\end{table*}
+
+\begin{table*}
+  \caption{Public responses of companies and other organizations, in date order, 30 November to 9 December 2026. Dates are 2026. Security and infrastructure vendors give their own statements, mostly plans or product announcements. GTS: Google Trust Services; MTC: Merkle Tree Certificate.}
+  \label{tab:responses-companies}
+  \begin{tabular}{llp{0.56\textwidth}l}
+    \toprule
+    Actor & Date & What it said or announced & Source \\
+    \midrule
+    Zscaler & 30 Nov & States that the lattice findings do not compromise PQC standards; advises continued migration with hybrid key exchange & \cite{rosomakho2026c608} \\
+    Cloudflare & 1 Dec & Analysis: deployed ML-KEM and ML-DSA not affected; later note adds a 2027 target & \cite{aumasson2026c208} \\
+    Palo Alto Networks & 1 Dec & States the attacks are not practical against ML-KEM and ML-DSA; advises hybrid ML-KEM; announces CryptoAnalyze as a service & \cite{oswal2026c601} \\
+    AWS & 2 Dec & Accelerating completion of its migration, no date; note that the lattice paper changes nothing & \cite{aws2026c209,campagna2024c210} \\
+    Joint company statement & 2 Dec & Eight signers in the earliest archived copy (3 Dec), nine in the current pages; endorses US guidance and NIST standards; no date & \cite{anthropic2026c201,openai2026c202,anthropic2026c204} \\
+    Cloudflare & 3 Dec & Plan to be fully post-quantum in 2027, with milestones through Q2 2027 & \cite{aumasson2026c207} \\
+    Google, Chrome, GTS & 3 Dec & Chrome intends to stop trusting P-256 CA keys from 15 March 2027; GTS plans to revoke P-256 intermediates by then & \cite{chrome2026c211,chrome2026c212,google2026c213} \\
+    Mozilla & 3 Dec & Accelerating deployment; evaluating a move off P-256 in the Web PKI, no date & \cite{jackson2026c215} \\
+    Let's Encrypt & 3 Dec & Aiming for general availability of MTCs in early February 2027 & \cite{aas2026c216} \\
+    Check Point & 3 Dec & Products use ML-KEM, including ML-KEM-1024; key exchange usable for site-to-site and remote access VPN and management traffic; six-step plan; works toward the NSA-approved algorithm set & \cite{check2026c625} \\
+    Cisco & 3 Dec & Findings do not threaten NIST standards; recommends inventory and crypto agility; will keep evolving its portfolio to NIST and CNSA 2.0 algorithms; majority of core portfolio quantum-safe by mid-2027 & \cite{cisco2026c605} \\
+    CrowdStrike & 3 Dec & Presents a PQC readiness dashboard and automated cryptographic bill of materials in Falcon for IT & \cite{devins2026c612} \\
+    Fastly & 3 Dec & ML-KEM key exchange live for client-to-edge and, from January 2026, edge-to-origin connections & \cite{thayer2026c637} \\
+    Fortinet & 3 Dec & Names piloting post-quantum key establishment on site-to-site IPsec as one option; FortiOS supported it since November 2024 & \cite{windsor2026c635} \\
+    Zoom & 3 Dec & Cites the NSA advisory; states it offers post-quantum end-to-end encryption in Zoom Workplace & \cite{mcleod2026c646} \\
+    Bitcoin developers & 3 Dec & Nine developers, signing as individuals, say post-quantum signatures are their top priority; intend to draft proposals by end of January 2027 & \cite{murch2026c651} \\
+    Microsoft & 4 Dec & Edge to drop P-256 CA keys by 15 March 2027; Windows root trust removal on 23 February 2027 & \cite{pflug2026c217,microsoft2026c218} \\
+    Broadcom (VMware) & 4 Dec & VMware Cloud Foundation roadmap planned against EO 14412 dates; committed to deliver in time; no product dates & \cite{plankers2026c644} \\
+    Cisco & 4 Dec & Field guide telling network teams to inventory key establishment, signature and certificate use & \cite{edwards2026c606} \\
+    Cloud Security Alliance & 4 Dec & With signatories, urges an accelerated transition; advises starting with one critical service within 30 days & \cite{cloud2026c650} \\
+    Sectigo & 4 Dec & Quantum Ready general availability planned for Q1 2027; experimental private ML-DSA certificates & \cite{hassard2026c618} \\
+    Sysdig & 4 Dec & Recommends hybrid key-exchange coverage as the baseline metric; posture and runtime detections, partly planned & \cite{morin2026c615} \\
+    Thales & 4 Dec & Maps the NSA advisory to Luna HSMs, a PQC discovery service and high speed encryptors & \cite{moore2026c638} \\
+    Visa & 4 Dec & Migrating remaining asymmetric cryptography to quantum-resistant alternatives; phased TLS 1.3; no date & \cite{taneja2026c632} \\
+    Google Cloud & 4 Dec & Keeps its 2029 target; will speed up unspecified parts of its plan & \cite{betz2026c214} \\
+    Anthropic and OpenAI & 5 Dec & Bringing forward migration of their own systems to the first half of 2027 & \cite{anthropic2026c206} \\
+    Descope & 6 Dec & Hybrid X25519MLKEM768 on its APIs; opt-in ML-DSA-44 session tokens rolling out & \cite{cohen2026c614} \\
+    DigiCert & 7 Dec & Default chains unaffected; reports having implemented the six NSA actions & \cite{digicert2026c222} \\
+    Anthropic & 8 Dec & Usage Policy prohibits using Claude to develop novel or improved methods to break widely used cryptography & \cite{anthropic2026c220,anthropic2026c328} \\
+    Check Point & 8 Dec & Describes a new Post-Quantum Readiness scan in Exposure Management & \cite{check2026c627} \\
+    Fortinet & 8 Dec & Publishes a 90-day readiness plan (advice) & \cite{neo2026c636} \\
+    Microsoft & 8 Dec & Its president argues for limits on private parties deploying AI designed to break encryption & \cite{smith2026c219} \\
+    GlobalSign & 9 Dec & Public CA issuance not affected by P-256 distrust; developing ML-DSA certificates for private PKI and preparing MTC support; no dates & \cite{tomko2026c622} \\
+    \bottomrule
+  \end{tabular}
+\end{table*}
+
+\begin{table*}
+  \caption{Final label for each response action of companies and other organizations (32 of the 49 actions). The last 15 rows are security and infrastructure vendors. Response and baseline give the sources, and ``none'' means no baseline was found.}
+  \label{tab:radar-labels-companies}
+  \begin{tabular}{p{2.4cm}p{6.4cm}p{1.9cm}p{2.3cm}p{2.4cm}}
+    \toprule
+    Actor & Action & Label & Response & Baseline \\
+    \midrule
+    Anthropic & Usage policy prohibits new or improved attacks on widely used cryptography & New & \cite{anthropic2026c220} & \cite{anthropic2026c253} \\
+    Anthropic and OpenAI & Bring own migration forward to the first half of 2027 & Undetermined & \cite{anthropic2026c206,anthropic2026c327} & none \\
+    AWS & Finish endpoint post-quantum migration, accelerating & Restated & \cite{aws2026c209} & \cite{williams2026c251,campagna2024c210} \\
+    Cloudflare & Full post-quantum target moved from 2029 to 2027 & Accelerated & \cite{aumasson2026c207} & \cite{westerbaan2026c241,goldberg2026c242} \\
+    Cloudflare & First Merkle Tree Certificates in Q1 2027 & Restated & \cite{aumasson2026c207} & \cite{goldsmith2026c243} \\
+    Google & 2029 full post-quantum target & Restated & \cite{adkins2026c203,betz2026c214} & \cite{adkins2026c244} \\
+    Google Chrome & Distrust CAs using P-256 keys from 15 March 2027 & New & \cite{chrome2026c211,chrome2026c212} & \cite{chrome2026c246} \\
+    Google Chrome & Merkle Tree Certificates, very early 2027 & Restated & \cite{chrome2026c211} & \cite{chrome2026c246} \\
+    Google Trust Services & Merkle Tree Certificates timeline & Accelerated & \cite{google2026c213} & \cite{haridas2026c245} \\
+    Google Trust Services & Revoke P-256 intermediates & New & \cite{google2026c213} & \cite{haridas2026c245,chrome2026c246} \\
+    Let's Encrypt & Merkle Tree Certificates, early 2027 & Accelerated & \cite{aas2026c216} & \cite{gabbitas2026c249,webermendez2026c250} \\
+    Meta & WhatsApp post-quantum rollout & Undetermined & \cite{hoffmanandrews2026c223} & none \\
+    Microsoft & Remove trust in P-256 roots (Windows 23 February 2027, Edge 15 March 2027) & New & \cite{pflug2026c217,microsoft2026c218} & \cite{microsoft2026c252} \\
+    Microsoft & Merkle Tree Certificates in Edge, early 2027 & New & \cite{pflug2026c217} & \cite{russinovich2026c247} \\
+    Mozilla & Prefer P-384 and evaluate leaving P-256 & New & \cite{jackson2026c215} & \cite{mozilla2026c248} \\
+    Mozilla & Faster post-quantum rollout & Undetermined & \cite{jackson2026c215} & none \\
+    OpenAI & Stronger safeguards on models against cryptanalysis & Undetermined & \cite{anthropic2026c206,anthropic2026c327} & none \\
+    Broadcom (VMware) & VMware Cloud Foundation roadmap planned against EO 14412 dates & Accelerated & \cite{plankers2026c644} & \cite{turner2026c645} \\
+    Check Point & ML-KEM, including ML-KEM-1024, in VPN and management traffic; six-step plan; readiness scan & Undetermined & \cite{check2026c625,check2026c627} & none \\
+    Cisco & Cryptographic inventory and crypto agility; NIST and CNSA 2.0 aligned portfolio & Restated & \cite{cisco2026c605,edwards2026c606} & \cite{cisco2026c609} \\
+    CrowdStrike & PQC readiness dashboard and cryptographic bill of materials & Undetermined & \cite{devins2026c612} & none \\
+    Descope & Hybrid X25519MLKEM768 on APIs; opt-in ML-DSA-44 tokens & Undetermined & \cite{cohen2026c614} & none \\
+    Fastly & ML-KEM client-to-edge and edge-to-origin (baseline covers the CDN rollout only) & Restated & \cite{thayer2026c637} & \cite{burgess2025c639} \\
+    Fortinet & Pilot post-quantum IPsec; 90-day readiness plan & Undetermined & \cite{windsor2026c635,neo2026c636} & none \\
+    GlobalSign & ML-DSA on Atlas for private PKI; Merkle Tree Certificate preparation & Undetermined & \cite{tomko2026c622} & none \\
+    Palo Alto Networks & Keep adopting ML-KEM with hybrid (label rests on this advice); add CryptoAnalyze, a separate undated plan & Restated & \cite{oswal2026c601} & \cite{campagna2026c602} \\
+    Sectigo & Quantum Ready general availability in Q1 2027; experimental private ML-DSA certificates & Accelerated & \cite{hassard2026c618} & \cite{sectigo2026c619} \\
+    Sysdig & Hybrid key-exchange coverage as a metric; posture and runtime detections & New & \cite{morin2026c615} & none \\
+    Thales & Luna HSMs, PQC discovery service and high speed encryptors & Restated & \cite{moore2026c638} & \cite{thales2025c641} \\
+    Visa & Migrate remaining asymmetric cryptography; phased TLS 1.3 & Undetermined & \cite{taneja2026c632} & none \\
+    Zoom & Post-quantum end-to-end encryption, ML-KEM with ECDH or X25519 & Restated & \cite{mcleod2026c646} & \cite{zoom2024c649} \\
+    Zscaler & Keep migrating; hybrid key exchange by default in Quantum Shield & Restated & \cite{rosomakho2026c608} & \cite{macaraeg2026c611} \\
+    \bottomrule
+  \end{tabular}
+\end{table*}

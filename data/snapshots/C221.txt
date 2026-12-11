@@ -1,0 +1,104 @@
+URL: https://newsroom.ibm.com/blog-ibm-advances-post-quantum-protections-for-clients
+
+ IBM Advances Post-Quantum Protections for Clients
+ -->
+ -->
+ -->
+ IBM Newsroom
+ -->
+ IBM Newsroom
+ News
+ All press releases
+ TechXchange 2026
+ IBM Think 2026
+ Artificial intelligence
+ Hybrid cloud
+ Research and innovation
+ Corporate
+ Social impact
+ Mergers & acquisitions
+ Media resources
+ Asset gallery
+ B-roll gallery
+ Media contact
+ Global newsrooms
+ Inside IBM
+ Leadership
+ IBM boilerplate
+ Investor relations
+ Annual report
+ Analyst reports
+ CSR
+ IBM policy
+ Awards
+ Blog
+ IBM blog
+ IBM Research blog
+ securityintelligence.com
+ Subscribe
+ Latest News
+ -->
+ -->
+IBM Advances Post-Quantum Protections for Clients
+
+By Koos Lodewijkx | VP, IBM CISO
+
+December 01, 2026
+Cryptographic dependencies are still being discovered, standards continue to mature, and supplier roadmaps largely determine implementation timing. As a result, IBM has adopted an adaptive approach. Our roadmap accounts for evolving standards, ecosystem readiness, technology dependencies, and business priorities. It prioritizes high-value assets and reachability and ensures clients’ data remains at the highest levels of protection before it’s needed.
+Quantum computing promises incredible breakthroughs. But like any powerful technology, it also brings risks, including a unique threat to the cryptography that secures today's systems. IBM has long been at the forefront of cryptographic innovation, with our roots in post-quantum cryptography (PQC) going back more than a decade. We’ve been helping clients prepare for this new computational era for years, equipping industries with the cybersecurity capabilities that will be required to withstand post-quantum risks.
+Encrypting data was only the first hurdle. Today’s sensitive enterprise records, financial transactions, and sovereign data face the reality of “Harvest Now, Decrypt Later” (HNDL) attacks, where encrypted data captured today can be stored to be decrypted by future quantum systems. As cryptographically relevant quantum computers (CRQCs) draw closer, every signature, certificate, identity, and transaction becomes a target. If an attacker can forge trust, they don't need to break in – you'll let them in.
+IBM is already preparing for that.
+How IBM is Preparing for Post-Quantum Readiness
+In the last few years, IBM researchers have contributed algorithms to the National Institute of Standards and Technology (NIST) that were selected to help shape the PQC standards that organizations worldwide are now preparing to adopt. IBM has been helping protect client workloads by providing PQC technologies and developing post-quantum cryptographic hardware capabilities. PQC functionality is already available at the hardware level in IBM z17, LinuxONE 5, and Power11 systems, with secure boot capabilities that are designed to ensure that a server starts only with trusted unmodified firmware. IBM Crypto Express 8S and IBM 4770 hardware security modules (HSM) provide hardware-based access to NIST-approved post-quantum cryptographic algorithms. IBM Storage products with the latest IBM FlashCore Module technology, as well as the IBM LTO-10 Tape Drive, are designed to protect data at rest using AES-256-bit encryption.
+These systems, together with x86 platforms, leverage IBM software to address some of the most difficult challenges organizations face in their PQC migration, such as managing dependencies, balancing interoperability requirements, implementing crypto-agility, and planning migration roadmaps across complex product portfolios. Here are the insights we're bringing to clients, along with the solutions and capabilities IBM offers today:
+ See every risk and fix what matters first: You can't protect what you can't see, and most organizations don't know where their vulnerable encryption lives. Additionally, most organizations do not know where to prioritize remediation of vulnerable cryptographic algorithms. With IBM Quantum Safe technology, you can automatically discover and catalog cryptographic assets, assign prioritization and track remediation, and generate Cryptographic Bills of Materials (CBOMs) today.
+ Crypto-agility without rewriting code: IBM Quantum Safe technology provides clients with crypto‑agility software designed to support hybrid classical and post‑quantum cryptography during this transition, enabling secure communication for legacy applications without requiring application code changes. On IBM z/OS, Application Transparent Transport Layer Security (AT-TLS) serves as a cryptographic agility enabler by separating network security policy from application code. As TLS algorithms, certificates, and cryptographic requirements evolve, organizations can implement many network security changes through centralized policy management rather than modifying each application individually.
+ Address homegrown applications: Many clients use software and services developed in-house that require special consideration during migration planning and execution. IBM Quantum Safe software technology, IBM Z Crypto Discovery and Inventory, and PowerSC help organizations discover cryptographic assets and dependencies and help plan and execute the migration.
+ Post-quantum for open-source: IBM is embedding crypto-agility directly into enterprise open-source foundations – from Red Hat Enterprise Linux to OpenShift. This allows organizations to apply consistent, quantum-resilient protections across multi-cloud and on-premises environments without vendor lock-in.
+ Addressing "Harvest Now, Decrypt Later” risks: Drawing directly from our Client Zero experience, we are updating IBM portfolios with native crypto-agility and hybrid encryption protocols. This is engineered to shield high-value data paths from HNDL threats, to give clients the flexibility to swap algorithms effortlessly as standards evolve. Several middleware products are already hardened today and available for customers to use in their readiness programs.
+The Next Phase: Executing PQC Migration
+IBM approaches PQC migration as a multiyear transformation program that we began earlier this decade. Our target is to achieve resilience against the most relevant quantum risks by 2029. A traditional timeline assumes stable requirements, known dependencies, and predictable delivery windows – none of which apply to PQC migration. Cryptographic dependencies are still being discovered, standards continue to mature, and supplier roadmaps largely determine implementation timing.
+As a result, IBM has adopted an adaptive approach. Our roadmap accounts for evolving standards, ecosystem readiness, technology dependencies, and business priorities. It prioritizes high-value assets and reachability and ensures clients’ data remains at the highest levels of protection before it’s needed.
+Beginning in 2024, IBM entered the execution phase of its quantum-safe journey, moving from preparation and early adoption to systematic migration. IBM’s migration runs in three waves, each applied first to high-value assets and then expanded across the portfolio. Wave 1 protects data in transit, starting with the highest-value, longest-lived data most exposed to “Harvest Now, Decrypt Later” attacks. In 2027, it brings PQC-based key exchange to TLS, IPsec, SSH and related protocols, then expands to transaction processing, messaging, databases and systems management. Wave 2 protects data at rest through 2028, using strong symmetric encryption and key protection across storage, databases, applications, and backups. Wave 3 establishes quantum-resilient trust and identity. It brings PQC to authentication, PKI, digital signatures and trust services in 2028–2029, and from 2029 extends to operating systems, middleware and virtualization layers. That way, signatures are protected before cryptographically relevant quantum computers arrive.
+The journey to post-quantum resilience is complex. New technologies must be built to adapt to whatever comes next. Our continued investment in crypto-agile architectures will help streamline the transition to PQC-only deployments over time, to enable the phased retirement of classical cryptographic algorithms as business requirements and standards progress.
+Leading the Transition Together
+Cryptographic transitions take years, so leadership means more than setting a distant goal. It means starting the work now and sharing actionable insights along the way to advance the industry. IBM brings together industry-leading research, Red Hat's open hybrid cloud foundation, IBM quantum-safe software, IBM infrastructure solutions, and global consulting services to help clients build a foundation for quantum resilience.
+Read more about IBM’s post-quantum cryptography roadmap: https://www.ibm.com/downloads/documents/us-en/18acdc5b28e51b8b.
+Statements regarding IBM's and Red Hat’s future direction and intent are subject to change or withdrawal without notice and represent goals and objectives only.
+IBM Post-Quantum Cryptography Roadmap
+Subscribe to email
+Article Categories
+Research and innovation
+Back to Stories 
+more articles
+ Artificial intelligence
+Research and innovation
+ | Dec 9, 2026
+ IBM and AWS Launch New Transformation Group to Help Enterprises Scale Certified AI Agents and Prepare for Quantum Risks
+ Artificial intelligence
+Consulting 
+ | Dec 8, 2026
+ From the Lab to the Kitchen Cupboard: How Nestlé and IBM Are Reimagining Work with AI
+
+ Artificial intelligence
+Research and innovation
+Security 
+ | Dec 7, 2026
+ Five Forces Business Leaders Will Navigate in 2027
+
+ Categories
+ Artificial intelligence
+ Corporate
+ Hybrid cloud
+ Research and innovation
+ Social impact
+ Tags
+ TechXchange 2025
+ Think 2025
+ Year
+ 202620252024202320222021 
+ Submit 
+ -->
+ Subscribe to email
+ Assets
+(opens in a new window)

@@ -1,0 +1,1155 @@
+HAWK-n Key Recovery Reduces to SVP in Dimension n/2 + 1
+Groups
+Groups
+Search
+Conversations
+All groups and messages
+Send feedback to Google
+Help
+Training
+Groups
+Groups
+pqc-forum
+Conversations
+About
+Privacy • Terms
+
+
+
+
+HAWK-n Key Recovery Reduces to SVP in Dimension n/2 + 1
+13,375 views
+Skip to first unread message
+
+Steve Weis
+Jul 28, 2026, 12:06:14 PMJul 28
+
+
+
+to pqc-...@list.nist.gov
+Hello pqc-forum. We would like to announce an improved key recovery attack against HAWK-n that reduces to SVP in dimension n/2 + 1. The paper will appear at https://anthropic.com/document/hawk_key_recovery.pdf and is linked to from an accompanying blog post that will shortly be live: https://www.anthropic.com/research/discovering-cryptographic-weaknesses
+In the gate-count model of AGPS'20, the improved attack lowers the key-recovery cost of HAWK-512 from 2^150 to 2^108 and of HAWK-1024 from 2^288 to 2^182. We demonstrate this with a practical implementation that recovers a HAWK-256 secret key end-to-end in a few hours on a single server. The implementation can be found at: https://github.com/anthropics/cryptography-research-demo
+This result does not impact Falcon, ML-DSA, or other latticed-based schemes.
+We would like to thank the HAWK team for their help verifying this result and for their feedback. We would also like to acknowledge that this was found by Claude, with minimal technical guidance from people. For more information on the process, please refer to the above blog post.
+Thank you very much.
+Daniel Apon
+Jul 28, 2026, 4:54:17 PMJul 28
+
+
+
+to pqc-forum, Steve Weis
+Nice.
+It checks out independently for me.
+
+Hengyi Luo
+Jul 28, 2026, 6:36:08 PMJul 28
+
+
+
+to pqc-forum, Steve Weis
+Thank you for your sharing—this is really a surprising work. We would also like to share a related piece of work produced by GPT-5.6 with only minimal technical guidance from human researchers, which attacks HAWK by solving SVP with dimension (3n/4). Although the result is weaker than that of the work above, the approach is different, which may still offer some additional conceptual insight.
+We implemented it using Codex and shared the results with the HAWK team, who are currently carrying out their own verification. See more details in
+https://harylo.github.io/files/preprints/adjoint-lattice-reduction-for-the-hawk-gram-factor-problem.pdf
+We subsequently investigated the geometric idea behind this attack and generalize it to rank (4) with the help of GPT. In that setting, an (R^4)-mLIP instance can be reduced to SVP in dimension (3n/2), improving upon the generic approach of treating it directly as a (\mathbb{Z})-LIP instance with rank (4n). A draft describing this extension is available here:
+https://harylo.github.io/files/preprints/linear-descent-for-rank-2-and-rank-4-module-lip.pdf
+
+Daniel Apon
+Jul 28, 2026, 7:09:46 PMJul 28
+
+
+
+to Hengyi Luo, pqc-forum, Steve Weis
+Anonymous research draft
+17 July 2026
+Also nice
+
+
+--
+You received this message because you are subscribed to the Google Groups "pqc-forum" group.
+To unsubscribe from this group and stop receiving emails from it, send an email to pqc-forum+...@list.nist.gov.
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/20febba1-2c24-4da4-a46e-100b66cfdf47n%40list.nist.gov.
+Markku-Juhani O. Saarinen
+Jul 28, 2026, 7:20:16 PMJul 28
+
+
+
+to Hengyi Luo, pqc-forum, Steve Weis
+Hi All,
+Cool stuff.
+Not targeted at anyone in particular -- some thoughts and a totally tangential AI cryptanalysis research note.
+First, I would encourage practitioners of AI-assisted cryptanalysis always to provide tangible evidence, such as machine-checkable proofs or successful attack demonstrations against scaled-down versions of targets (like Anthropic did). Anything that makes independent validation easier.
+Just as AI helps significantly increase code quality & security if used right (more tests, rigorous formal models, etc.), it can also increase positive assurance of (surviving) crypto algorithms themselves: better proofs, research depth, etc. For example, I'd think that expectation in near future is that more complex security proofs and arguments are machine-checkable. Some additional groundwork may be needed for that with Lean and other tools, though.
+ps. Here are some (as far as I know) new McEliece structural key recovery records, including a break of TII-252: https://github.com/mjosaarinen/tii-solved
+These were solved with HOVER, a new AI-extended version of the Hemmert-Wiemers HOV attack (Crypto 2026).
+Cheers,
+-markku
+Dr. Markku-Juhani O. Saarinen <mj...@iki.fi>
+
+
+--
+
+Demi Marie Obenour
+Jul 28, 2026, 7:25:37 PMJul 28
+
+
+
+to Steve Weis, pqc-...@list.nist.gov
+
+If one mitigates this attack by increasing parameters, does HAWK
+still have advantages over other signature algorithms?
+--
+Sincerely,
+Demi Marie Obenour (she/her/hers)
+
+OpenPGP_signature.asc
+
+Minseop Choi
+Jul 28, 2026, 7:43:50 PMJul 28
+
+
+
+to pqc-forum, Demi Marie Obenour, Steve Weis
+Anthropic's post states the following: "The automorphism discovered by Mythos allows a faster enumeration attack that, while still exponential, means that one needs to double the size of HAWK keys to achieve the same level of security. Unfortunately, doubling HAWK's key size eliminates many of the reasons making the scheme (as it currently stands) an attractive PQC signature candidate."
+2026년 7월 29일 수요일 오전 9시 25분 37초 UTC+9에 Demi Marie Obenour님이 작성:
+
+Daniel Apon
+Jul 28, 2026, 7:45:54 PMJul 28
+
+
+
+to Markku-Juhani O. Saarinen, Hengyi Luo, pqc-forum, Steve Weis
+Hi markku & all--
+I'd actually like to generally agree with markku here, but also take this moment to especially highlight that we are in need of a community-driven "Ten Commandments" for how to adjudicate AI-generated cryptanalytic claims.
+For motivation's sake, consider Scott Aaronson's (historical, highly revered, and.. yikes, now-quaint :)) position on "Ten Signs a Claimed Mathematical Breakthrough is Wrong."
+https://scottaaronson.blog/?p=304
+Let's take this specific example as a serious point of comparison:
+With Anthropic's work, we have not only a paper and a claim, but:
+i) A clearly written paper. Admittedly there is a lot of new AI-generated mathematical content, but some effort (in my opinion: more effort) has been put into making it digestible.
+i.b) Not a variety of 'short drafts' strung together, but something prepared with care for public release.
+ii) A process for release that involved interacting with multiple experts for human-review before claiming a major breakthrough.
+iii) A scientifically-reproducible set of open-source code that can be audited and run, even adapted to various toy problems.
+I'm sure there are a great deal more "Commandments" that can be clearly stated and agreed upon, but I suppose my main thought at the moment is: Unless we take time to articulate what good scientific process is for using AI in public cryptanalysis and evaluating its outputs, we humans will get quickly overwhelmed by too much AI-driven mathematical content/claims to reach consensus on any topic. (And let's be honest-- we can't very well sit here running our own AI verifiers on every possible claim; no central place will easily afford the token count.)
+(This all assumes one can't get away from AI-driven cryptanalysis. But clearly we've walked through that door today. No turning back now.)
+Kind regards,
+--Daniel
+
+
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/CA%2BiU_qkmoy_K0u0FeMT-YAO6kihGpey4OgKN0nvaiiP29zQhdg%40mail.gmail.com.
+Bas Westerbaan
+Jul 29, 2026, 4:26:17 AMJul 29
+
+
+
+to Demi Marie Obenour, Steve Weis, pqc-...@list.nist.gov
+
+HAWK wasn't really looking great to start with because of the missing middle security level. HAWK-1024 basically has the same combined public key+signature size as ML-DSA-44. Of course the signature alone is half the size. That's not that appealing anymore. Even worse, this assumes HAWK-1024 has a good margin above 128-bits, which seems unlikely. If it doesn't have the margin, then we're looking at even larger signatures and keys, and any advantage over ML-DSA-44 has evaporated.
+--
+Sincerely,
+Demi Marie Obenour (she/her/hers)
+--
+You received this message because you are subscribed to the Google Groups "pqc-forum" group.
+To unsubscribe from this group and stop receiving emails from it, send an email to pqc-forum+...@list.nist.gov.
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/fe52296c-2366-484e-8ccb-b30ec32eaf56%40gmail.com.
+Leo Ducas
+Jul 29, 2026, 5:02:19 AMJul 29
+
+
+
+to pqc-forum, Steve Weis
+Dear Steve and pqc-forum,
+We would like to thank Anthropic for their contribution to the cryptanalysis of HAWK, and for communicating with us throughout.
+We confirm that their attack approximately halves the block size required in lattice reduction to recover (an equivalent) secret key.
+Naïve approaches to circumvent this, such as doubling parameters or moving to higher rank modules, make HAWK uncompetitive.
+As such, we withdraw our candidate HAWK from NIST's ongoing additional signature scheme standardisation process.
+Good luck to all the remaining candidates.
+The HAWK team would like to thank everyone who has attacked, contributed to or discussed HAWK since the it's publication in 2022.
+-- the HAWK team
+
+Manuel Barbosa
+Jul 29, 2026, 10:01:58 AMJul 29
+
+
+
+to Daniel Apon, Markku-Juhani O. Saarinen, Hengyi Luo, pqc-forum, Steve Weis
+Dear all,
+My first contribution to this forum to concur with the observations made in the thread and make the obvious point that machine-checked proofs can help, but the infrastructure underneath (the TCB), any assumptions made by the proofs (the leaves in the proof tree) and the actual semantics of claims will still need to be human-checkable.
+Manuel
+
+> To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/CAPxHsSKnQkecrQzY1oFkUJP8J-hFYFR%2Br7Vxn39-w7cKwJ6OMA%40mail.gmail.com.
+dustin...@nist.gov
+Jul 29, 2026, 10:09:58 AMJul 29
+
+
+
+to pqc-forum, leo.d...@gmail.com, sw...@anthropic.com
+All,
+NIST would like to thank the HAWK team for all the work they've done on their submission throughout the process. We have updated our Round 3 page for the onramp to indicate that HAWK has been withdrawn:
+https://csrc.nist.gov/Projects/pqc-dig-sig/round-3-additional-signatures
+Dustin Moody
+NIST PQC
+
+Cong Ling
+Jul 30, 2026, 4:25:36 AMJul 30
+
+
+
+to pqc-forum, dustin...@nist.gov, leo.d...@gmail.com, sw...@anthropic.com
+Dear Colleagues,
+This is a historic moment in
+cryptology: AI has beaten humans at cryptanalysis. We would like to share a few
+thoughts with the PQC community based on our own experience.
+There are other dimension-reduction
+attacks on HAWK in literature. At Eurocrypt 2026, we proposed a
+dimension-halving algorithm for quaternion Ideal-SVP, which potentially implies
+that HAWK-n key recovery can be reduced to (cyclotomic) Ideal-SVP in dimension
+n:
+https://eprint.iacr.org/2025/1448
+Later, we proposed another
+guessing attack based on advanced number theory, under a few heuristic
+assumptions:
+https://eprint.iacr.org/2026/1318
+However, one of these
+heuristics was soon found to be invalid by colleagues with the assistance of
+AI.
+Apparently, we were outpaced
+by AI in both cases. A couple of lessons we have learned are: (a) humans can
+make mistakes; and (b) humans are slower than AI. Beyond cryptanalysis itself,
+the use of AI to check mathematical proofs is becoming an increasingly serious
+issue.
+One can even imagine a
+crisis in cryptography: in the worst-case scenario, all human-designed
+cryptosystems are broken by AI. Whether or not that happens, a new era—Post-AI
+Cryptography—has arrived.
+Cong Ling
+
+Daniel Apon
+Jul 30, 2026, 7:12:33 PMJul 30
+
+
+
+to pqc-forum, Cong Ling, dustin...@nist.gov, leo.d...@gmail.com, sw...@anthropic.com
+Will the SQIsign Team now withdraw their candidate from the process on similar grounds because of https://eprint.iacr.org/2026/1486.pdf?
+
+Watson Ladd
+Jul 30, 2026, 7:22:06 PMJul 30
+
+
+
+to Daniel Apon, pqc-forum, Cong Ling, dustin...@nist.gov, leo.d...@gmail.com, sw...@anthropic.com
+On Thu, Jul 30, 2026, 5:12 PM Daniel Apon <dapon....@gmail.com> wrote:
+Will the SQIsign Team now withdraw their candidate from the process on similar grounds because of https://eprint.iacr.org/2026/1486.pdf?
+The paper intro explains that it uses significant memory. That reduces the relevance.
+The reason HAWK got withdrawn is halving the dimension makes it no longer completive with existing signatures based on lattices. SQISign doesn't have that problem.
+
+--
+You received this message because you are subscribed to the Google Groups "pqc-forum" group.
+To unsubscribe from this group and stop receiving emails from it, send an email to pqc-forum+...@list.nist.gov.
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/275cd2b0-becb-45e4-83cf-beac6be59dadn%40list.nist.gov.
+Natalia
+Jul 30, 2026, 9:46:08 PMJul 30
+
+
+
+to Cong Ling, pqc-forum, dustin...@nist.gov, leo.d...@gmail.com, sw...@anthropic.com
+Cong,
+I agree with you. I was a bit blown away by the news, but I hate to say that I'm not surprised. Maybe we need a path forward that is not so linear or multiple paths. We can't think like we did before. We need more 4D and 5D thinking.
+This loss is unexpected. Thank you Hawk for your contributions.
+Natalia D'Onofrio, FRP, MBA
+Affinity Ventures, LLC | Founder
+P.O. Box 2059
+Palm Beach, FL 33480
+Tel: (561) 501-1033
+
+
+--
+You received this message because you are subscribed to the Google Groups "pqc-forum" group.
+To unsubscribe from this group and stop receiving emails from it, send an email to pqc-forum+...@list.nist.gov.
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/85aedddd-2446-4f03-bdc6-34d6149f70fcn%40list.nist.gov.
+Shahapure, Shravani
+Jul 30, 2026, 10:13:14 PMJul 30
+
+
+
+to Natalia, Cong Ling, pqc-forum, dustin...@nist.gov, leo.d...@gmail.com, sw...@anthropic.com
+I agree Cong !
+Best Regards,
+Dr. Shravani Shahapure,
+CISSP
+PhD (Electronics Engineering Specialization in Cryptology)
+Quantum Safe Cyber security, Cryptography Specialist
+M: +91-7030752913
+sshah...@deloitte.com |
+www.deloitte.com
+From: pqc-...@list.nist.gov <pqc-...@list.nist.gov>
+On Behalf Of Natalia
+Sent: Friday, July 31, 2026 8:15 AM
+To: Cong Ling <cli...@googlemail.com>
+Cc: pqc-forum <pqc-...@list.nist.gov>; dustin...@nist.gov <dustin...@nist.gov>; leo.d...@gmail.com <leo.d...@gmail.com>; sw...@anthropic.com <sw...@anthropic.com>
+Subject: [EXT] Re: [pqc-forum] Re: HAWK-n Key Recovery Reduces to SVP in Dimension n/2 + 1
+You don't often get email from
+nataliascor...@gmail.com.
+Learn why this is important
+Cong,
+I agree with you. I was a bit blown away by the news, but I hate to say that I'm not surprised. Maybe we need a path forward that is not so linear or multiple paths. We can't think like we did before.
+We need more 4D and 5D thinking.
+This loss is unexpected. Thank you Hawk for your contributions.
+Natalia D'Onofrio, FRP, MBA
+Affinity Ventures, LLC | Founder
+P.O. Box 2059
+Palm Beach, FL 33480
+Tel: (561) 501-1033
+
+
+To view this discussion visit
+https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/CAMux9nCwhiTtBhSb7Tq3Li7goDN4kRYFtpgSGeMT%2BivzCVeiJA%40mail.gmail.com.
+This message (including any attachment(s) hereto) is confidential and is intended solely for the use of the individual or the entity to whom they are addressed. In the event, you are not the intended recipient and have received this message in error or
+inadvertently, you are hereby notified that retaining, disclosing, reproducing, distributing, printing, or taking any action by relying on the contents of the information is strictly prohibited and you are requested to forthwith delete this message without
+retaining any copy or part thereof. When addressed to our clients, any opinions or advice contained in this email are subject to the terms and conditions expressed in the governing client engagement letter. Any action or omission in contravention of the foregoing
+requirement may be construed to be against the applicable laws and may have legal consequences. We do not accept any responsibility and are not liable for any incorrect transmission of this message nor for any losses sustained because of this message.
+John Mattsson
+Jul 30, 2026, 10:24:30 PMJul 30
+
+
+
+to Watson Ladd, Daniel Apon, pqc-forum, Cong Ling, dustin...@nist.gov, leo.d...@gmail.com, sw...@anthropic.com
+And the concrete impact on the current SQIsign parameter sizes is, as far as I know, still unknown. As stated in the paper:
+"The impact on concrete parameter sets remains to be clarified, as the asymptotic advantage of the new algorithm is mitigated by a superpolynomial overhead hiding in the o(1) exponent"
+You would need a concrete cost analysis to determine where the crossover point occurs. The result could have a major, moderate, or no practical impact on current SQIsign parameter sizes.
+One does not withdraw schoolbook multiplication because of the galactic Harvey–van der Hoeven algorithm 😊
+https://arxiv.org/pdf/1802.07932
+Cheers,
+John Preuß Mattsson
+
+
+To view this discussion visit
+https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/CACsn0ckAJ6ciJ9OH1Tpc1ncQVaH3%3DiBTE5XLJRjd%2B0MYhSoCvw%40mail.gmail.com.
+Arpana Gupta
+Jul 31, 2026, 2:51:24 AMJul 31
+
+
+
+to Cong Ling, pqc-forum, dustin...@nist.gov, leo.d...@gmail.com, sw...@anthropic.com
+Rightly put in saying that AI has beaten humans in cryptanalysis and now our till-date secure communications are under renewed threat of "AI-in-the-middle" attack.
+It's only going to be more challenging in future with the combined power of AI and Quantum Machines.
+But still cryptography will always be invented/choreographed and re-invented by humans only. Our universe is full of many hidden and hard problems, whose solutions are out of reach of AI, and only humans can find and use them.
+Arpana
+
+
+--
+You received this message because you are subscribed to the Google Groups "pqc-forum" group.
+To unsubscribe from this group and stop receiving emails from it, send an email to pqc-forum+...@list.nist.gov.
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/85aedddd-2446-4f03-bdc6-34d6149f70fcn%40list.nist.gov.
+Damien Robert
+Jul 31, 2026, 7:22:31 AMJul 31
+
+
+
+to pqc-forum, Steve Weis
+Here is a message by Guilhem Mureau and Alice Pellet-Mary that they asked me to post on their behalf.
+--------------------------------------------
+Dear all,
+We would also like to share a third key recovery attack on Hawk whose
+result is very similar to the one of Hengyi Luo [2], even though we use
+yet another mathematical tool. Our article should appear soon on ePrint,
+and is accessible for the moment here:
+https://apelletm.pages.math.cnrs.fr/page-perso/documents/articles/trace-zero-attack.pdf
+<https://apelletm.pages.math.cnrs.fr/page-perso/documents/articles/trace-zero-attack.pdf>
+Our attack builds on our previous reduction from rank-2 module-LIP in a
+cyclotomic field K to the norm reduced principal ideal problem (nrdPIP)
+in a quaternion algebra [1]. We show that this nrdPIP instance can
+itself be reduced to module-LIP in a module of rank 3 over the maximal
+totally real subfield F of K. This allows us to reduce module-LIP in
+modules of rank 2 in K to module-LIP in modules of rank 3 in F (note
+that the degree of F is half the degree of K, so we are reducing the
+lattice dimension by a factor 3/4).
+Applying this to Hawk, we obtain a key recovery attack on Hawk which
+makes SVP calls in lattices of dimension at most 3n/4+1 (where n is the
+degree of K), which is similar to the attack obtained by Hengyi Luo [2].
+The attack of Zygimantas Straznickas and Steve Weis [3] achieves an even
+smaller dimension for the SVP calls (namely n/2+1).
+The attack itself is quite simple. We wrote a detailed technical
+overview section which we hope can be understood by any cryptographer
+interested in module-LIP, so that they can get an idea of how the attack
+works without reading the full paper.
+In the upcoming weeks, we plan to investigate the relationship between
+the three attacks. Given the strong similarities between the results, it
+seems that the three attacks may be doing very similar things with
+different formalism.
+Implementation: we did a toy implementation of our attack in SageMath
+(available here:
+https://plmlab.math.cnrs.fr/apelletm/attack_hawk-trace-zero). We only
+implemented the new part of the attack, i.e., the algorithm that solves
+nrdPIP via module-LIP in modules of rank 3 over F. Due to limited
+computational resources, we were able to run the attack only until n =
+128 (which runs in 2 hours on a laptop and uses BKZ with blocksize 30).
+The point of the implementation was mostly to make sure that there was
+no mistake in our proofs or that we did not overlook something, and the
+results are satisfactory.
+Guilhem Mureau and Alice Pellet-Mary
+LLM disclaimer: We would like to acknowledge that this was found by
+humans, with minimal technical guidance from LLMs. More precisely, we
+used LLMs for improving the editorial quality of some parts of the
+article, and for answering some technical mathematical questions that we
+had about quaternion algebras.
+References:
+[1] Chevignard, C., Mureau, G., Espitau, T., Pellet-Mary, A., Pliatsok,
+H., & Wallet, A. A reduction from hawk to the principal ideal problem in
+a quaternion algebra. Eurocrypt 2025. ePrint 2025/287
+<https://eprint.iacr.org/2025/287.pdf>[2] Luo, H. Adjoint-Lattice
+Reduction for the HAWK Gram-Factor Problem. link
+<https://harylo.github.io/files/preprints/adjoint-lattice-reduction-for-the-hawk-gram-factor-problem.pdf>
+[3] Straznickas, Z. and Weis, S. HAWK-n Key Recovery Reduces to SVP in
+Dimension n/2 + 1. link
+<https://www-cdn.anthropic.com/e8d50c167ad47beeb03d6109a4a484be95cb38ea/hawk_key_recovery.pdf>
+
+Betül Durak
+Jul 31, 2026, 5:31:14 PMJul 31
+
+
+
+to Damien Robert, pqc-forum, Steve Weis
+That’s pretty cool. Did they say how much budget they had/used and how long it took?
+
+
+--
+You received this message because you are subscribed to the Google Groups "pqc-forum" group.
+To unsubscribe from this group and stop receiving emails from it, send an email to pqc-forum+...@list.nist.gov.
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/09f45a33-bf7c-42cd-956d-ad4fecaccf3cn%40list.nist.gov.
+Cong Ling
+Aug 1, 2026, 9:29:52 AMAug 1
+
+
+
+to pqc-forum
+AI has now also surpassed humans in lattice theory... Today, OpenAI announced a new upper bound of 0.604 for the exponent of the sphere-packing density. Improving this upper bound has been a major open problem in lattice theory ever since Kabatiansky and Levenshtein established the previous best exponent of 0.599 in 1978. This is the first improvement in nearly half a century.
+https://cdn.openai.com/pdf/ten-proofs-oai.pdf
+On Wednesday, July 29, 2026 at 4:09:58 PM UTC+1 dustin...@nist.gov wrote:
+
+Alice Pellet-Mary
+Aug 3, 2026, 5:03:33 AMAug 3
+
+
+
+to pqc-forum, Betül Durak
+Dear Betül,
+To answer your questions, we have worked on this since the end of May, so for approximatively 2 months (maybe a few weeks more for Guilhem). In terms of budget, we did not use any costly tool, so that would be mostly human (salary) cost. We weren't working full time on it at all, so I would say a safe upper bound on the cost would be 2 person*month.
+Best regards,
+Alice
+
+Cong Ling
+Aug 9, 2026, 9:58:32 AMAug 9
+
+
+
+to pqc-forum
+A Polynomial-Time Quantum Algorithm for the Dihedral Coset Problem
+Has anyone independently checked the proof in this paper, either manually or using a formal proof assistant such as Lean?
+
+Markku-Juhani O. Saarinen
+Aug 9, 2026, 1:57:53 PMAug 9
+
+
+
+to Cong Ling, pqc-forum
+On Sun, Aug 9, 2026 at 5:58 PM 'Cong Ling' via pqc-forum <pqc-...@list.nist.gov> wrote:
+A Polynomial-Time Quantum Algorithm for the Dihedral Coset Problem
+Has anyone independently checked the proof in this paper, either manually or using a formal proof assistant such as Lean?
+Dear Cong Ling & Co,
+Well, the paper just came out a couple of days ago (and many of the lemmas are sketches.) Initial, direct attempts to check the proofs fail -- Lemma 3's central independence claim doesn't work as stated (it spends randomness in D twice), and Lemma 4 applies unconditional hashing bounds after heavy quantum conditioning. So the main proofs don't hold exactly as stated.
+But it is important to note that a bug in the proofs doesn't demonstrate that the algorithm itself doesn't work (which is really the more important point from a cryptanalytic viewpoint). One can also restate the main Theorem, if necessary.
+So the community would indeed be very curious to know whether anyone has found a way to repair the paper -- or found substantial evidence against the algorithm.
+However, there is a consensus that even if the paper's proof of correctness and reductions were repaired, this would not threaten the quantum security claims of NIST PQC algorithms. Such a result would be asymptotically important, but its concrete quantum resource costs are too high.
+ps. I'm obviously not the only one who has used GPT-5.6 Sol and Fable 5 on this, and ran extensive computational experiments.I have a fairly generous 45-minute slot at WAC 8 (Workshop on Attacks in Cryptography, a Crypto 2026-affiliated event at UCSB on Sunday, August 16). I'm turning the original title (on Hawk Guessing Game) into a subtitle and will intead talk mostly about AI Cryptanalysis, including my attempts to prove this DCP paper. https://wac8.cryptanalysis.fun/
+Best Regards,
+-markku
+Dr. Markku-Juhani O. Saarinen <mj...@iki.fi>
+
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/43aea96a-98bd-46cb-a7e1-0b11d094d40cn%40list.nist.gov.
+Aparna Gupte
+Aug 18, 2026, 1:20:54 PMAug 18
+
+
+
+to pqc-forum, Markku-Juhani O. Saarinen, pqc-forum, Cong Ling
+Hi all,
+In this paper https://eprint.iacr.org/2026/1693.pdf, Seyoon Ragavan, Mark Zhandry, and I showed that the proposed algorithm by Simon does not solve DCP. We argue that quite early on in the algorithm, it discards information that makes the secret we want to recover statistically hidden.
+Thanks,
+Aparna
+
+Blumenthal, Uri - 0553 - MITLL
+Sep 9, 2026, 10:43:58 AMSep 9
+
+
+
+to Damien Robert, pqc-forum
+Damien,
+Could you please share the state of your team’s work on the ​MIKE NIKE? Specifically, I’d love to know
+What are the NIST parameter sets, specifically for Level 5?
+Do you have an implementation (I assume you do 😉) that you can share, ideally — open source reference code?
+Did you benchmark your application with NIST Level 5 for the full key exchange?
+Are your proofs published, or could they be made available offliine?
+Thanks!
+--
+V/R,
+Uri
+There are two ways to design a system. One is to make it so simple there are obviously no deficiencies.
+The other is to make it so complex there are no obvious deficiencies.
+C. A. R. Hoare
+From: pqc-...@list.nist.gov <pqc-...@list.nist.gov> on behalf of Damien Robert <damien.oli...@gmail.com>
+Date: Friday, July 31, 2026 at 08:23
+To: pqc-forum <pqc-...@list.nist.gov>
+Cc: Steve Weis <sw...@anthropic.com>
+Subject: [EXT] [pqc-forum] Re: HAWK-n Key Recovery Reduces to SVP in Dimension n/2 + 1
+This Message Is From an External Sender
+This message came from outside the Laboratory.
+
+--
+
+Damien Robert
+Sep 9, 2026, 3:29:35 PMSep 9
+
+
+
+to Blumenthal, Uri - 0553 - MITLL, pqc-forum
+Hi all,
+sorry for the delay in publishing MIKE! As an excuse, until recently many
+of us were busy with SQIsign's round 3 NIST submission. We are currently
+striving very hard to hit the Eurocrypt deadline next week.
+To answer your questions:
+1) the paper will be published on eprint, and our Rust implementation be
+made available through an open source license
+2) the recent attack by Wesolowski (https://eprint.iacr.org/2026/1486) made
+us reevaluate our parameter sets, as SQIsign did. Using roughly the same
+bit size for our primes $p$ as for SQIsign round 3, our keys will be
+roughly at around 80B, 120B and 160B at NIST level 1, 3 and 5.
+3) Our benchmarks on an AMD Ryzen 7 PRO 7840U, @3.3GHz give a (constant
+time) key exchange in 7.5 ms, 30 ms and 65 ms respectively.
+(You might have seen better timings in the last Eurocrypt rump session, but
+this was with the smaller parameters from SQIsign round 2...)
+Regards,
+Damien Robert
+
+signature.asc
+
+Demi Marie Obenour
+Sep 9, 2026, 4:45:27 PMSep 9
+
+
+
+to Damien Robert, Blumenthal, Uri - 0553 - MITLL, pqc-forum
+On 9/9/26 16:29, Damien Robert wrote:
+> Hi all,
+>
+> sorry for the delay in publishing MIKE! As an excuse, until recently many
+> of us were busy with SQIsign's round 3 NIST submission. We are currently
+> striving very hard to hit the Eurocrypt deadline next week.
+No worries 🙂. I was a bit scared that you found MIKE to be broken
+or something bad like that. I’m not at all surprised that the MIKE
+and SQIsign teams have a lot of overlap.
+> To answer your questions:
+>
+> 1) the paper will be published on eprint, and our Rust implementation be
+> made available through an open source license
+Nice!
+> 2) the recent attack by Wesolowski (https://eprint.iacr.org/2026/1486) made
+> us reevaluate our parameter sets, as SQIsign did. Using roughly the same
+> bit size for our primes $p$ as for SQIsign round 3, our keys will be
+> roughly at around 80B, 120B and 160B at NIST level 1, 3 and 5.
+How conservative do you consider these parameters?
+> 3) Our benchmarks on an AMD Ryzen 7 PRO 7840U, @3.3GHz give a (constant
+> time) key exchange in 7.5 ms, 30 ms and 65 ms respectively.
+> (You might have seen better timings in the last Eurocrypt rump session, but
+> this was with the smaller parameters from SQIsign round 2...)
+Looks like the cost is cubic in the key size, which is what I would
+have expected from (pre-quantum) elliptic curve cryptography.
+
+
+OpenPGP_signature.asc
+
+Bo Lin
+Sep 21, 2026, 6:11:20 AMSep 21
+
+
+
+to Damien Robert, Blumenthal, Uri - 0553 - MITLL, pqc-forum
+For "3) Our benchmarks on ...", it will be useful to have a comparison with RSA performance in the same security level. This figure will indicate its applicability in real-world applications. It does not to "beat" RSA, but to give a relative performance range, for performance just one aspect for feasibility of a scheme. For example, large certificates and ciphertexts challenge communication protocols.
+
+
+--
+You received this message because you are subscribed to the Google Groups "pqc-forum" group.
+To unsubscribe from this group and stop receiving emails from it, send an email to pqc-forum+...@list.nist.gov.
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/aqHA7EHqSOvnpzgf%40tumladen.
+John Mattsson
+Sep 21, 2026, 7:09:30 AMSep 21
+
+
+
+to Bo Lin, Damien Robert, Blumenthal, Uri - 0553 - MITLL, pqc-forum
+A bit difficult to compare, since MIKE is a quantum-resistant NIKE, whereas RSA is a quantum-vulnerable PKE/signature scheme.
+For ephemeral key exchange at classical 128-bit security level, MIKE is much faster than RSA-3072, since RSA key exchange is relatively slow. For static key exchange, I think current RSA implementations are faster. My estimate is that RSA-3072 signing/decryption
+is about 3–4x faster on a modern x86. However, this compares highly optimized RSA implementations with a relatively new MIKE implementation.
+For ephemeral key exchange, the MIKE key shares are only 80 bytes, compared with 384 bytes for RSA-3072.
+Cheers,
+John Preuß Mattsson
+
+
+
+To view this discussion visit
+https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/CAL3OXVyycRrc%2BgLD%3De03vqMAWVd%3D5oNX34Mk4wKs-RJrOsF_pw%40mail.gmail.com.
+Blumenthal, Uri - 0553 - MITLL
+Sep 21, 2026, 9:42:21 PMSep 21
+
+
+
+to John Mattsson, Bo Lin, Damien Robert, pqc-forum
+I have one concern with MIKE — its performance. All currently existing evidence suggests that complete key establishments would take tens of seconds, on par with CDITH. MIKE publications (as I recall?) claim milliseconds even for NIST Level 5 — with no support for that claim offered. Also, to preserve the NIKE property, the size of the public key (for Level 5 — that’s the only level I’m interested in, so didn’t look at the lower ones) would be in ballpark of 140-200 bytes. Still beats 1600 of ML-KEM size-wise, but completing the exchange in up to half a minute will be a deal-breaker for all of my use cases.
+If anybody has a demonstrable evidence of MIKE completing a NIKE exchange in less than, say, 100 ms — please, please post it here. Otherwise, I’m considering it a semi-good April Fools joke, as the Ixtios publication seemed to imply.
+--
+V/R,
+Uri
+From: 'John Mattsson' via pqc-forum <pqc-...@list.nist.gov>
+Date: Monday, September 21, 2026 at 08:09
+To: Bo Lin <boli...@gmail.com>; Damien Robert <damien.oli...@gmail.com>
+Cc: Blumenthal, Uri - 0553 - MITLL <u...@ll.mit.edu>; pqc-forum <pqc-...@list.nist.gov>
+Subject: [EXT] Re: [pqc-forum] Re: Q: Status of MIKE proofs and implementation?
+This Message Is From an External Sender
+This message came from outside the Laboratory.
+
+
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/AS4PR07MB882590C631AC29F39BC3FC9189842%40AS4PR07MB8825.eurprd07.prod.outlook.com.
+John Mattsson
+Sep 22, 2026, 2:41:24 AMSep 22
+
+
+
+to Blumenthal, Uri - 0553 - MITLL, Bo Lin, Damien Robert, pqc-forum
+>All currently existing evidence suggests that complete key establishments would take tens of seconds, on par with CDITH.
+I guess we just have to wait until the MIKE team publishes the new specification and implementation. It makes sense to be sceptical of performance claims for new cryptosystems, but I don't see any particular reason to doubt the reported measurements.
+Your argument above makes very little sense to me. Your argument is essentially as if someone claimed that all code-based cryptography must have megabyte-sized keys because Classic McEliece does. The performance and key sizes of different constructions within the same broad family can be very different.
+SQISign is fast, with signing taking tens of milliseconds and verification a few milliseconds. I don't see any fundamental reason why an isogeny-based key-exchange scheme could not achieve similarly good performance. Isogeny-based cryptography has improved a lot since CSIDH was published in 2018.
+Cheers,
+John Preuß Mattsson
+
+Blumenthal, Uri - 0553 - MITLL
+Sep 22, 2026, 4:00:49 PMSep 22
+
+
+
+to John Mattsson, Bo Lin, Damien Robert, pqc-forum
+>>All currently existing evidence suggests that complete key establishments would take tens of seconds . . .
+>
+> I guess we just have to wait until the MIKE team publishes the new specification and implementation.
+I guess.
+> It makes sense to be skeptical of performance claims for new cryptosystems, but I don't see any particular reason to doubt the reported measurements.
+I have a very particular reason — my Rust-based implementation consistently performs in the ballpark of 15-30 seconds, after several obviously-stupid slowdowns were addressed.
+> Your argument above makes very little sense to me.
+Maybe above clarification helps.
+> Your argument is essentially as if someone
+> claimed that all code-based cryptography must have megabyte-sized keys because Classic McEliece does.
+> The performance and key sizes of different constructions within the same broad family can be very different.
+My argument is: I tried to implement it, and performance of my implementation sucks. If somebody who codes better and/or understands isogenies better, has better numbers — please show them, including how you got them, so that others can reproduce the results. At this point, there’s no rush of implementations or implementers disproving my poor numbers.
+Also, I repeat for the n-th time: I am only interested in NIST Level 5 parameters and performance. If NIST Level 1 code completes the exchange in 1 microsecond — it’s of no help to me (though I rather doubt it would that fast).
+> I don't see any fundamental reason why an isogeny-based key-exchange scheme could not achieve similarly
+> good performance. Isogeny-based cryptography has improved a lot since CSIDH was published in 2018.
+Because computations and their scale are somewhat different? I can probably post my accumulated notes. With the caveat that I’m not an expert in isogenies-based crypto — which is one reason why I hoped that the MIKE team would share more than an April Fools publication about their implementation. My personal (off-list) email to the MIKE team was not answered.
+You seem to have nothing more but conjectures — “there are no obvious reasons why MIKE should be slow”. I started from the same hopeful point — SIKE was slower than Kyber, but still within the reasonable/usable bounds.
+
+Dustin Ray
+Sep 22, 2026, 8:15:54 PMSep 22
+
+
+
+to Blumenthal, Uri - 0553 - MITLL, John Mattsson, Bo Lin, Damien Robert, pqc-forum
+Uri,
+Here are some numbers from things we've actually run, in case you find them helpful: Is the question whether isogeny operations at round-3 prime sizes are milliseconds or seconds?) We maintain a pure Rust SQIsign and have ported it to the round 3 parameters.
+Medians over 1000 runs on a 2.8 GHz Xeon VM, one session, C and Rust interleaved:
+- SQIsign v3 C reference (the-sqisign, nist-v3 tag), level I: verify 19.0 Mcycles (about 6.8 ms), sign 144 Mcycles (about 51 ms). Level V verify 103 Mcycles (about 37 ms).
+- Our Rust port, level I: verify 22.3 Mcycles. Within about 20% of the C.
+- salt-PRISM in Rust on the same round-3 primes, level I: verify 26 Mcycles (about 9 ms), sign 90 Mcycles.
+On a Mac mini with an M4 Pro, our dimension-4 SQIsignHD verifier runs in 13.4 ms at level I on round-2 parameters. Dimension 4 is the expensive end of this family and it still takes tens of milliseconds.
+A constant-time exchange in 7.5 ms at a 326-bit prime is in the same range as one SQIsign verification at that prime.
+Whatever MIKE does internally, I think that is the cost of a couple of 2D isogeny chains at that field size, and we measure those in single-digit milliseconds.
+If I'm guessing here, the tens-of-seconds figures are likely from class group action schemes at much larger primes.
+
+
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/SA1P110MB16486AB3CF01E82853F1D9959083A%40SA1P110MB1648.NAMP110.PROD.OUTLOOK.COM.
+--
+Dustin Ray
+Security Engineering - Cryptography Lead
+anchorage.com
+This message is intended only for the named recipient(s) above. It may contain legally privileged or confidential information. If you are not the intended recipient, you are hereby notified that any use, dissemination, distribution or copying of this e-mail and any attachment(s) is strictly prohibited. If you have received this message in error, please notify the sender by replying to this e-mail with a copy to le...@anchorage.com, and deleting the message and any attachment(s) from your system. Please refer to https://www.anchorage.com/privacy-policy
+Blumenthal, Uri - 0553 - MITLL
+Sep 22, 2026, 10:23:49 PMSep 22
+
+
+
+to Dustin Ray, John Mattsson, Bo Lin, Damien Robert, pqc-forum
+> Here are some numbers from things we've actually run, in case you find them helpful:
+> Is the question whether isogeny operations at round-3 prime sizes are milliseconds
+> or seconds?) We maintain a pure Rust SQIsign and have ported it to the round 3 parameters.
+It appears that you’re working with NIST Sec Level 1?
+> Medians over 1000 runs on a 2.8 GHz Xeon VM, one session, C and Rust interleaved:
+>
+> - SQIsign v3 C reference (the-sqisign, nist-v3 tag), level I: verify 19.0 Mcycles
+> (about 6.8 ms), sign 144 Mcycles (about 51 ms). Level V verify 103 Mcycles (about 37 ms).
+But even for your Level 5 the amount of operations is different between MIKE and SQIsign, and so are the parameters, right?
+See below.
+> On a Mac mini with an M4 Pro, our dimension-4 SQIsignHD verifier runs in 13.4 ms at level I
+> on round-2 parameters. Dimension 4 is the expensive end of this family and it still takes
+> tens of milliseconds.
+Milliseconds, even with dimension-4? Impressive. But it’s still Level 1?
+> A constant-time exchange in 7.5 ms at a 326-bit prime is in the same range as
+> one SQIsign verification at that prime.
+What do you mean by “exchange”? Not “Key Exchange”?
+For MIKE Level 5 the prime used is p = 131 ・ 2778 — 1 . Aka, 786-bit prime.
+> Whatever MIKE does internally, I think that is the cost of a couple of 2D isogeny chains
+> at that field size, and we measure those in single-digit milliseconds.
+“Whatever MIKE does internally” hides substantial work. For NIST Level 5, it’s not “just” 2D, and far more than “a couple of chains":
+Public-key generation first uses a dimension-1 elliptic-curve 2-isogeny walk.
+Shared-secret computation constructs a dimension-4 principally polarized abelian variety (A12), represented by 16 theta coordinates over $\(F_{p^2}\)$.
+The implementation uses dimension-2 gluing formulas as building blocks, but the resulting protocol object and chain are dimension 4.
+Why: MIKE’s shared secret is formed from a tensor/product construction roughly of the form
+A12 = A22/K’,
+which is a dimension-4 quotient. A standalone dimension-2 isogeny would not represent that common codomain or provide the required J(A12) invariant. The reason is dimensionality. In the MIKE construction, each party first obtains a Scholten object A2, which is already dimension 2. The shared-secret step then uses (A2)2 / K’, where (A2)2 is a product of two dimension-2 abelian varieties. Therefore: dim(A22) = 2 + 2 = 4, and quotienting by an isogeny kernel preserves dimension. The result A12 is consequently dimension 4.
+MIKE Level 5 parameter set changes the field size and chain length—not the dimension: it runs approximately e=775 chain levels at the 786-bit prime.
+More specifically, the current implementation’s full NIST_FIVE path includes:
+approximately 775 chain levels;
+dimension-4 theta arithmetic;
+secret-dependent kernel setup;
+a special first gluing step;
+frame correction;
+carried-image evaluation;
+exact canonicalization of J(A12).
+> If I'm guessing here, the tens-of-seconds figures are likely from class group action schemes at much larger primes.
+Yes. I’d call it not a guess, but a well-founded reasoning. Because smaller primes won’t cut the required security level.
+I’m attaching what AI considers to be the reasons your team’s numbers differ by orders of magnitude from mine.
+Comments are welcome.
+
+
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/CAMjP4z1JkoCTiLpYemQ%2BdMv2LfWXMOnamNuuBrnYtkK3PfZBCw%40mail.gmail.com.
+
+why-mike-pub-claims-dont-match.pdf
+
+John Mattsson
+Sep 23, 2026, 2:15:38 AMSep 23
+
+
+
+to Blumenthal, Uri - 0553 - MITLL, Dustin Ray, Bo Lin, Damien Robert, pqc-forum
+Hi Uri,
+It is very hard to understand what you have implemented and why you think it is relevant to the current, unpublished research work by the MIKE team. It makes sense to me that they want to get their specification and implementation into good shape before publishing them.
+A lot of other people are likely interested in security levels other than Level 5. It therefore makes perfect sense for people to report performance numbers for several security levels.
+Unless you can wait 5–10 years before starting your PQC migration, isogeny-based cryptography is not an option. And even if standardized, it will be a compliment to lattice-based cryptography.
+FYI, the NGCC competition includes several isogeny-based signature, KEM, and NIKE candidates (SQIsign2D2, SQIsign2D-push1/2, SQIsignTriangle, QIMEN-PIKE, and NIIKE), but I am not sure they tell you much more about MIKE's performance than SQISign already does.
+Cheers,
+John Preuß Mattsson
+
+Damien Robert
+Sep 23, 2026, 7:07:08 AMSep 23
+
+
+
+to Blumenthal, Uri - 0553 - MITLL, Dustin Ray, John Mattsson, Bo Lin, pqc-forum
+Hi Uri,
+thank you for your interest in MIKE, and sorry for not responding to your
+earlier email, the Eurocrypt submission kept us very busy :)
+We will of course release the paper and code in a short while, please bear
+with us a little while longer: we still need to finish our C
+implementation, which we unfortunately did not have time to get in decent
+shape for the EC submission.
+Regarding timings: your p = 131 ・ 2^778 — 1 is quite a bit longer than the
+level V prime used in the round 3 submission of SQIsign. We also use a
+smaller prime for our NIST V level.
+I don't have timings for your prime, but I do have benchmarks for
+p=41・2^758 — 1, via our Rust implementation, on an AMD Ryzen 7 PROP 7840U
+with turboboost disabled: 17ms for key generation and 150ms for the shared
+secret, for a total time of 167ms for one party's full shared key exchange.
+(This prime is part of our "very conservative" parameter list; the paper
+contains a detailed explanation of our different parameter choices.)
+In your shared document, I am slightly surprised that your implementation
+takes ~1s for key generation: this is a simple dimension 1 isogeny
+computation.
+Once we release the code (hopefully in < two weeks), you'll be able to make
+your own benchmark to see if MIKE fulfill your usecase or not.
+Note that in any case the status of MIKE is that of a 'research paper', we
+will need community feedback before thinking about specification.
+Regards,
+Damien, on behalf of the MIKE team
+From Blumenthal, Uri - 0553 - MITLL, mer. 23 sept. 2026 at 03:23:20 (+0000) :
+> ﻿> Here are some numbers from things we've actually run, in case you find them helpful:
+> > Is the question whether isogeny operations at round-3 prime sizes are milliseconds
+> > or seconds?) We maintain a pure Rust SQIsign and have ported it to the round 3 parameters.
+>
+>
+> It appears that you’re working with NIST Sec Level 1?
+>
+> > Medians over 1000 runs on a 2.8 GHz Xeon VM, one session, C and Rust interleaved:
+> >
+> > - SQIsign v3 C reference (the-sqisign, nist-v3 tag), level I: verify 19.0 Mcycles
+> > (about 6.8 ms), sign 144 Mcycles (about 51 ms). Level V verify 103 Mcycles (about 37 ms).
+>
+> But even for your Level 5 the amount of operations is different between MIKE and SQIsign, and so are the parameters, right?
+> See below.
+>
+> > On a Mac mini with an M4 Pro, our dimension-4 SQIsignHD verifier runs in 13.4 ms at level I
+> > on round-2 parameters. Dimension 4 is the expensive end of this family and it still takes
+> > tens of milliseconds.
+>
+> Milliseconds, even with dimension-4? Impressive. But it’s still Level 1?
+>
+> > A constant-time exchange in 7.5 ms at a 326-bit prime is in the same range as
+> > one SQIsign verification at that prime.
+>
+>
+> What do you mean by “exchange”? Not “Key Exchange”?
+>
+> For MIKE Level 5 the prime used is p = 131 ・ 2778 — 1 . Aka, 786-bit prime.
+>
+> > Whatever MIKE does internally, I think that is the cost of a couple of 2D isogeny chains
+> > at that field size, and we measure those in single-digit milliseconds.
+>
+>
+> “Whatever MIKE does internally” hides substantial work. For NIST Level 5, it’s not “just” 2D, and far more than “a couple of chains":
+>
+> * Public-key generation first uses a dimension-1 elliptic-curve 2-isogeny walk.
+> * Shared-secret computation constructs a dimension-4 principally polarized abelian variety (A12), represented by 16 theta coordinates over $\(F_{p^2}\)$.
+> * The implementation uses dimension-2 gluing formulas as building blocks, but the resulting protocol object and chain are dimension 4.
+>
+> Why: MIKE’s shared secret is formed from a tensor/product construction roughly of the form
+> A12 = A22/K’,
+> which is a dimension-4 quotient. A standalone dimension-2 isogeny would not represent that common codomain or provide the required J(A12) invariant. The reason is dimensionality. In the MIKE construction, each party first obtains a Scholten object A2, which is already dimension 2. The shared-secret step then uses (A2)2 / K’, where (A2)2 is a product of two dimension-2 abelian varieties. Therefore: dim(A22) = 2 + 2 = 4, and quotienting by an isogeny kernel preserves dimension. The result A12 is consequently dimension 4.
+> MIKE Level 5 parameter set changes the field size and chain length—not the dimension: it runs approximately e=775 chain levels at the 786-bit prime.
+> More specifically, the current implementation’s full NIST_FIVE path includes:
+>
+> * approximately 775 chain levels;
+> * dimension-4 theta arithmetic;
+> * secret-dependent kernel setup;
+> * a special first gluing step;
+> * frame correction;
+> * carried-image evaluation;
+> * exact canonicalization of J(A12).
+> > If I'm guessing here, the tens-of-seconds figures are likely from class group action schemes at much larger primes.
+>
+>
+> Yes. I’d call it not a guess, but a well-founded reasoning. Because smaller primes won’t cut the required security level.
+>
+>
+> I’m attaching what AI considers to be the reasons your team’s numbers differ by orders of magnitude from mine.
+>
+>
+> Comments are welcome.
+>
+>
+>
+>
+>
+>
+> On Tue, Sep 22, 2026 at 2:00 PM Blumenthal, Uri - 0553 - MITLL <u...@ll.mit.edu <2101b18f-e6d2-4654-b217-f97b2cd8a8cd>> wrote:
+> >>All currently existing evidence suggests that complete key establishments would take tens of seconds . . .
+> >
+> > I guess we just have to wait until the MIKE team publishes the new specification and implementation.
+>
+>
+> I guess.
+>
+>
+> > It makes sense to be skeptical of performance claims for new cryptosystems, but I don't see any particular reason to doubt the reported measurements.
+>
+>
+> I have a very particular reason — my Rust-based implementation consistently performs in the ballpark of 15-30 seconds, after several obviously-stupid slowdowns were addressed.
+>
+>
+> > Your argument above makes very little sense to me.
+>
+>
+> Maybe above clarification helps.
+>
+>
+> > Your argument is essentially as if someone
+> > claimed that all code-based cryptography must have megabyte-sized keys because Classic McEliece does.
+> > The performance and key sizes of different constructions within the same broad family can be very different.
+>
+>
+> My argument is: I tried to implement it, and performance of my implementation sucks. If somebody who codes better and/or understands isogenies better, has better numbers — please show them, including how you got them , so that others can reproduce the results. At this point, there’s no rush of implementations or implementers disproving my poor numbers.
+
+> 2) the recent attack by Wesolowski (https://eprint.iacr.org/2026/1486 <b9c43fa9-6920-42f3-8f1f-2689f0feda5e>) made
+> us reevaluate our parameter sets, as SQIsign did. Using roughly the same
+> bit size for our primes $p$ as for SQIsign round 3, our keys will be
+> roughly at around 80B, 120B and 160B at NIST level 1, 3 and 5.
+>
+> 3) Our benchmarks on an AMD Ryzen 7 PRO 7840U, @3.3GHz give a (constant
+> time) key exchange in 7.5 ms, 30 ms and 65 ms respectively.
+> (You might have seen better timings in the last Eurocrypt rump session, but
+> this was with the smaller parameters from SQIsign round 2...)
+>
+> Regards,
+> Damien Robert
+>
+> --
+> You received this message because you are subscribed to the Google Groups "pqc-forum" group.
+> To unsubscribe from this group and stop receiving emails from it, send an email to pqc-forum+...@list.nist.gov <30dbf2a4-33ed-4cdd-bc93-13472a936876>.
+> To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/aqHA7EHqSOvnpzgf%40tumladen <a0a34ead-976d-446a-a512-6f6dc35a2133>.
+> --
+> You received this message because you are subscribed to the Google Groups "pqc-forum" group.
+> To unsubscribe from this group and stop receiving emails from it, send an email to pqc-forum+...@list.nist.gov <fff61688-0a16-40ff-b8c2-48c5dd52313d>.
+> To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/CAL3OXVyycRrc%2BgLD%3De03vqMAWVd%3D5oNX34Mk4wKs-RJrOsF_pw%40mail.gmail.com <f4726783-7b97-46a6-8ee8-d415415c4a7f>.
+>
+>
+> --
+> You received this message because you are subscribed to the Google Groups "pqc-forum" group.
+> To unsubscribe from this group and stop receiving emails from it, send an email to pqc-forum+...@list.nist.gov <1ac220d7-7dd6-45d0-b843-9ccccdcf4b8a>.
+> To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/AS4PR07MB882590C631AC29F39BC3FC9189842%40AS4PR07MB8825.eurprd07.prod.outlook.com <feb8ccfa-5099-4d03-af51-38b75a5c5070>.
+>
+>
+>
+>
+>
+>
+> --
+> You received this message because you are subscribed to the Google Groups "pqc-forum" group.
+> To unsubscribe from this group and stop receiving emails from it, send an email to pqc-forum+...@list.nist.gov <a5294e29-cc41-46c4-8091-022119ecaeeb>.
+> To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/SA1P110MB16486AB3CF01E82853F1D9959083A%40SA1P110MB1648.NAMP110.PROD.OUTLOOK.COM <aa77c322-47b2-4270-9cd0-608acfe6c1f1>.
+>
+>
+>
+>
+> --
+> Dustin Ray
+> Security Engineering - Cryptography Lead
+>
+>
+>
+>
+>
+> anchorage.com <color: rgb(17, 85, 204); margin-top: 0px; margin-bottom: 0px;>
+>
+> This message is intended only for the named recipient(s) above. It may contain legally privileged or confidential information. If you are not the intended recipient, you are hereby notified that any use, dissemination, distribution or copying of this e-mail and any attachment(s) is strictly prohibited. If you have received this message in error, please notify the sender by replying to this e-mail with a copy to le...@anchorage.com <52b8257b-5a8e-47e9-97bf-64440ed27ac6>, and deleting the message and any attachment(s) from your system. Please refer to https://www.anchorage.com/p rivacy-policy <6a9238b5-657a-4272-8122-a5077aa1d2ad>
+> --
+> You received this message because you are subscribed to the Google Groups "pqc-forum" group.
+> To unsubscribe from this group and stop receiving emails from it, send an email to pqc-forum+...@list.nist.gov <ec7633e5-2b24-498e-814c-2480a2b6c2b3>.
+> To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/CAMjP4z1JkoCTiLpYemQ%2BdMv2LfWXMOnamNuuBrnYtkK3PfZBCw%40mail.gmail.com <a5d6c21a-e947-4e5d-ab6a-065b1215945c>.
+>
+>
+--
+Damien Robert
+http://www.normalesup.org/~robert/pro
+
+signature.asc
+
+Blumenthal, Uri - 0553 - MITLL
+Sep 23, 2026, 10:28:49 AMSep 23
+
+
+
+to Damien Robert, Dustin Ray, John Mattsson, Bo Lin, pqc-forum
+On 9/23/26, 08:07, "Damien Robert" <damien.oli...@gmail.com> wrote:
+Hi Uri,
+thank you for your interest in MIKE, and sorry for not responding to your
+earlier email, the Eurocrypt submission kept us very busy :)
+Understood. 😉
+We will of course release the paper and code in a short while, please bear
+with us a little while longer: we still need to finish our C
+implementation, which we unfortunately did not have time to get in decent
+shape for the EC submission.
+Understood. At this time I’m looking for anything working to compare my numbers and logic against.
+Regarding timings: your p = 131 ・ 2^778 — 1 is quite a bit longer than the
+level V prime used in the round 3 submission of SQIsign. We also use a
+smaller prime for our NIST V level.
+But SQIsign is not MIKE (NIKE), though they do share foundations. As far as I understand, SQIsign mostly stays with 1D curves (with occasional 2D temp mappings). MIKE requires 4-dimensional varieties, with all the extra implied complexity. SQIsign limits its state parameters to j-invariants and standard points on 1D curves. MIKE must define and compute over the coordinates of theta characteristics in a 4D projective space to recover the shared secret variety.
+I don't have timings for your prime, but I do have benchmarks for
+p=41・2^758 — 1, via our Rust implementation, on an AMD Ryzen 7 PROP 7840U
+with turboboost disabled: 17ms for key generation and 150ms for the shared
+secret, for a total time of 167ms for one party's full shared key exchange.
+(This prime is part of our "very conservative" parameter list; the paper
+contains a detailed explanation of our different parameter choices.)
+Our choice was a crate-local, deliberately conservative response to the recent p(1/3) attack, not a MIKE-team parameter and not a reviewed NIST-V parameter.
+Does your current design (e.g., parameters choice) accommodate for this attack, BTW?
+In your shared document, I am slightly surprised that your implementation
+takes ~1s for key generation: this is a simple dimension 1 isogeny
+computation.
+Well, the egg here is on my face. Our reported local_keygen boundary was not only the dimension-one isogeny walk: our latest path also re-ran a 16-point receiver-side supersingularity probe on its own freshly generated curve and prepared gluing torsion. The supersingularity probe is redundant for a curve just obtained from the fixed supersingular base through a checked isogeny chain, so I've removed it from sender key generation while retaining special-invariant rejection, gluing-torsion checks, and full validation of every received wire key.
+On the current Apple host (Silicon M4 Max), after the sender-side validation correction, five public-key derivations took 222 ms for the first sample and 60–61 ms for the warm samples (92.5 ms mean).
+Note: we’re enforcing everything (code- and benchmark-wise) to run single-threaded. Still not 17ms, but not 1s either — and a lot closer to what’s acceptable in practice.
+The much larger discrepancy is shared-secret derivation. Our latest committed Intel campaign measured roughly 10.9 seconds in the dimension-four theta stage and 1.3 seconds in exact canonicalization, versus your reported 150 ms shared secret at the 764-bit conservative prime. A 22-bit field-width difference and 20 additional two-adic levels cannot plausibly explain an approximately two-order-of-magnitude gap by themselves. Our operation census shows about 20.1 million base-field multiplications, 11.2 million squarings, and 4,037 inversions in the theta-chain body. Obviously, our crate-local formulas, scheduling, representation, benchmark boundaries, etc. differ from your implementation. Which is why I’m eager to see what formulas you implemented, and how — to arrive at the timing scale you posted.
+Once we release the code (hopefully in < two weeks), you'll be able to make
+your own benchmark to see if MIKE fulfill your usecase or not.
+Note that in any case the status of MIKE is that of a 'research paper', we
+will need community feedback before thinking about specification.
+If your timing turns out to be accurate — then most likely MIKE will fit my use case. We need to resolve the prime sizes and such — whether yours is sufficient for Level V, given the current (and possibly new) attacks, or whether my size is more prudent (or maybe even my prime size is not prudent enough? 😉 no pun intended 😊).
+Good luck at EC, and looking forward to reading your finished formulas and trying your implementation.
+Thanks!
+
+Demi Marie Obenour
+Sep 23, 2026, 5:30:12 PMSep 23
+
+
+
+to John Mattsson, Blumenthal, Uri - 0553 - MITLL, Dustin Ray, Bo Lin, Damien Robert, pqc-forum
+One doesn't have to wait for a scheme to be standardized before deploying it. The OpenSSH developers didn't wait for ML-KEM to be standardized in FIPS 203. They shipped Streamlined NTRU Prime first. The only requirement is that one controls all communicating entities, or at least can get other entities to also ship a nonstandard scheme.
+Even regulated applications can use nonstandard cryptosystems, so long as they can persuade regulators that the application is secure even if they are broken. As long as it is not broken, *any* post-quantum asymmetric cryptography is strictly better than *no* post-quantum asymmetric cryptography.
+From your earlier posts, Ericsson has applications where isogeny-based cryptography is the only option for post-quantum asymmetric encryption. Everything else requires public keys and ciphertexts that are too big to transmit in a reasonable amount of time. As long as Ericsson controls both client and server, it can ship isogeny-based cryptography on top of the existing ECDH on its own, without waiting for anyone else. Presumably, Ericsson has (or can hire) staff cryptographers who can write a custom implementation that meets Ericsson's needs.
+In the case of Ericsson's products, I would hybridize MIKE with Kerberos-style symmetric cryptography and ECDH. The scheme is secure if any of these is secure. The first provides the desirable cryptographic properties. The second is there for regulatory compliance and as a fallback in case MIKE gets broken.
+I admit that this could be a consequence of me working in the desktop/laptop/server space, where automatic and frequent updates are the norm. The embedded space might be different. That said, I'd be tempted to use ML-KEM for rekeys, which can be done in the background. You have several days or more to transmit rekey messages.
+Sincerely,
+Demi Marie Obenour
+
+> * Public-key generation first uses a dimension-1 elliptic-curve 2-isogeny walk.
+> * Shared-secret computation constructs a dimension-4 principally polarized abelian variety (A12), represented by 16 theta coordinates over $\(F_{p^2}\)$.
+> * The implementation uses dimension-2 gluing formulas as building blocks, but the resulting protocol object and chain are dimension 4.
+>
+> Why: MIKE’s shared secret is formed from a tensor/product construction roughly of the form
+> A12 = A22/K’,
+> which is a dimension-4 quotient. A standalone dimension-2 isogeny would not represent that common codomain or provide the required J(A12) invariant. The reason is dimensionality. In the MIKE construction, each party first obtains a Scholten object A2, which is already dimension 2. The shared-secret step then uses (A2)2 / K’, where (A2)2 is a product of two dimension-2 abelian varieties. Therefore: dim(A22) = 2 + 2 = 4, and quotienting by an isogeny kernel preserves dimension. The result A12 is consequently dimension 4.
+> MIKE Level 5 parameter set changes the field size and chain length—not the dimension: it runs approximately e=775 chain levels at the 786-bit prime.
+> More specifically, the current implementation’s full NIST_FIVE path includes:
+>
+> * approximately 775 chain levels;
+> * dimension-4 theta arithmetic;
+> * secret-dependent kernel setup;
+> * a special first gluing step;
+> * frame correction;
+> * carried-image evaluation;
+> * exact canonicalization of J(A12).
+>> If I'm guessing here, the tens-of-seconds figures are likely from class group action schemes at much larger primes.
+>
+>
+> Yes. I’d call it not a guess, but a well-founded reasoning. Because smaller primes won’t cut the required security level.
+>
+>
+> I’m attaching what AI considers to be the reasons your team’s numbers differ by orders of magnitude from mine.
+>
+>
+> Comments are welcome.
+>
+>
+>
+>
+>
+>
+> On Tue, Sep 22, 2026 at 2:00 PM Blumenthal, Uri - 0553 - MITLL <u...@ll.mit.edu <e9f9a19a-4127-48fe-9b8f-3dc09affcd2e>> wrote:
+>>> All currently existing evidence suggests that complete key establishments would take tens of seconds . . .
+>>
+>> I guess we just have to wait until the MIKE team publishes the new specification and implementation.
+>
+>
+> I guess.
+>
+>
+>> It makes sense to be skeptical of performance claims for new cryptosystems, but I don't see any particular reason to doubt the reported measurements.
+>
+>
+> I have a very particular reason — my Rust-based implementation consistently performs in the ballpark of 15-30 seconds, after several obviously-stupid slowdowns were addressed.
+>
+>
+>> Your argument above makes very little sense to me.
+>
+>
+> Maybe above clarification helps.
+>
+>
+>> Your argument is essentially as if someone
+>> claimed that all code-based cryptography must have megabyte-sized keys because Classic McEliece does.
+>> The performance and key sizes of different constructions within the same broad family can be very different.
+>
+>
+> My argument is: I tried to implement it, and performance of my implementation sucks. If somebody who codes better and/or understands isogenies better, has better numbers — please show them, including how you got them , so that others can reproduce the results. At this point, there’s no rush of implementations or implementers disproving my poor numbers.
+
+> 2) the recent attack by Wesolowski (https://eprint.iacr.org/2026/1486 <3c300429-8e64-4581-9cca-c9cdf4435171>) made
+
+
+OpenPGP_signature.asc
+
+Bas Westerbaan
+Sep 24, 2026, 7:40:27 AMSep 24
+
+
+
+to Demi Marie Obenour, John Mattsson, Blumenthal, Uri - 0553 - MITLL, Dustin Ray, Bo Lin, Damien Robert, pqc-forum
+On Thu, Sep 24, 2026 at 12:30 AM Demi Marie Obenour <demio...@gmail.com> wrote:
+One doesn't have to wait for a scheme to be standardized before deploying it.
+I have a graph to illustrate
+.
+si...@hoerder.net
+Sep 24, 2026, 7:46:23 AMSep 24
+
+
+
+to pqc-forum
+Good point but looks odd to have ‘human’ > ‘all’.
+Best regards ,
+Simon Hoerder
+On 24 Sep 2026, at 14:40, 'Bas Westerbaan' via pqc-forum <pqc-...@list.nist.gov> wrote:
+﻿
+
+--
+You received this message because you are subscribed to the Google Groups "pqc-forum" group.
+To unsubscribe from this group and stop receiving emails from it, send an email to
+pqc-forum+...@list.nist.gov.
+To view this discussion visit
+https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/CAMjbhoXsNu_znoXLwEX0WoN73bTn4%3D5Pw0eq%3DS7yXkauqECcsg%40mail.gmail.com.
+Bas Westerbaan
+Sep 24, 2026, 7:56:08 AMSep 24
+
+
+
+to si...@hoerder.net, pqc-forum
+And also human + bot ≠ 100%. It's because the y-axis denotes the fraction of PQ in the given group.
+
+
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/000C921F-0C7C-4A25-9275-5EFC63BF23F0%40hoerder.net.
+FRACTAL AI for KPITAPP CEO
+Oct 2, 2026, 3:18:05 PMOct 2
+
+
+
+to pqc-...@list.nist.gov
+One small data point in support of Bas's graph (bots ahead of humans in PQ adoption), from the far low-volume end of the spectrum.
+Disclosure: I run FractalAI. We sell HTTP endpoints to autonomous agents over the x402 payment protocol (the agent pays a few cents in USDC per call), and every response carries an ML-DSA-65 (FIPS 204) signature plus a published, epoch-chained key directory so the agent can verify offline.
+Nobody asked the buyers to care about post-quantum signatures, and the standards for agent receipts do not require them. Yet, in our (tiny) sample, 100% of external callers are machines, none has ever refused a response for being PQ-signed, and the one thing they did exercise was the key directory when we rotated keys this week. Humans, by contrast, ask us first whether we are "FIPS validated" (we are not; we use a FIPS-204 algorithm via an audited library, not a CMVP module) before touching anything.
+So at least in machine-to-machine payments the constraint Demi describes — "you only need to control both ends" — is already met: the client library and the server ship together, and the client does not wait for a standard.
+John Edward Romo Sánchez
+FractalAI (https://www.google.com/url?q=http://fractalai.net.co&source=gmail&ust=1790612232301000&sa=E)
+
+
+--
+You received this message because you are subscribed to the Google Groups "pqc-forum" group.
+To unsubscribe from this group and stop receiving emails from it, send an email to pqc-forum+unsubscribe@list.nist.gov.
+
+Dustin Ray
+Oct 4, 2026, 4:09:42 PMOct 4
+
+
+
+to Damien Robert, pqc-...@list.nist.gov
+Hi Damien,
+Dustin Ray here, I maintain sqisign-rs and just implemented PRISM's prime-degree variant on the round-3 primes (dim-4 note is https://eprint.iacr.org/2026/2221, the PRISM one is in the queue).
+One question ahead of your paper, and I'll happily wait if it's premature: is a MIKE public key a bare F_p2 curve whose holder knows its endomorphism ring via a walk from a known base?
+If there's anything in the key format or the static-key security model I should know before then, I'd be grateful for a pointer.
+Thanks,
+Dustin
+
+
+
+
+To unsubscribe from this group and stop receiving emails from it, send an email to pqc-forum+...@list.nist.gov.
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/CAMjbhoXsNu_znoXLwEX0WoN73bTn4%3D5Pw0eq%3DS7yXkauqECcsg%40mail.gmail.com.
+--
+You received this message because you are subscribed to the Google Groups "pqc-forum" group.
+To unsubscribe from this group and stop receiving emails from it, send an email to pqc-forum+...@list.nist.gov.
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/CAJ7m-PenJkxhLvDiWsWycYQCD%3DSTejz8WXEUNZA8OjscwL2D%3DQ%40mail.gmail.com.
+--
+Dustin Ray
+Security Engineering - Cryptography Lead
+anchorage.com
+This message is intended only for the named recipient(s) above. It may contain legally privileged or confidential information. If you are not the intended recipient, you are hereby notified that any use, dissemination, distribution or copying of this e-mail and any attachment(s) is strictly prohibited. If you have received this message in error, please notify the sender by replying to this e-mail with a copy to le...@anchorage.com, and deleting the message and any attachment(s) from your system. Please refer to https://www.anchorage.com/privacy-policy
+Reply all
+Reply to author
+Forward
+
+0 new messages
+
+Search
+Clear search
+Close search
+Google apps
+Main menu

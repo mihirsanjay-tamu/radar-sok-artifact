@@ -1,0 +1,590 @@
+[[C407]]
+META
+dc.identifier = 10.1007/978-3-031-22972-5_3
+dc.description = We propose the signature scheme Hawk, a concrete instantiation of proposals to use the Lattice Isomorphism Problem (LIP) as a foundation for cryptography that focuses on simplicity. This simplicity stems from LIP, which allows the use of lattices such as...
+citation_pdf_url = https://link.springer.com/content/pdf/10.1007/978-3-031-22972-5_3.pdf
+citation_fulltext_html_url = https://link.springer.com/chapter/10.1007/978-3-031-22972-5_3
+citation_abstract_html_url = https://link.springer.com/chapter/10.1007/978-3-031-22972-5_3
+citation_inbook_title = Advances in Cryptology – ASIACRYPT 2022
+citation_title = Hawk: Module LIP Makes Lattice Signatures Fast, Compact and Simple
+citation_publication_date = 2022
+citation_firstpage = 65
+citation_lastpage = 94
+citation_language = en
+citation_doi = 10.1007/978-3-031-22972-5_3
+citation_issn = 1611-3349
+citation_isbn = 978-3-031-22972-5
+citation_conference_series_id = springer/asiacrypt, dblp/asiacrypt
+citation_conference_title = International Conference on the Theory and Application of Cryptology and Information Security
+citation_conference_abbrev = ASIACRYPT
+citation_author = Ducas, Léo
+citation_author_institution = CWI, Cryptology Group
+citation_author_institution = Leiden University
+citation_author = Postlethwaite, Eamonn W.
+citation_author_institution = CWI, Cryptology Group
+citation_author = Pulles, Ludo N.
+citation_author_institution = CWI, Cryptology Group
+citation_author = Woerden, Wessel van
+citation_author_institution = CWI, Cryptology Group
+citation_publisher = Springer, Cham
+citation_springer_api_url = http://api.springer.com/xmldata/jats?q=doi:10.1007/978-3-031-22972-5_3&api_key=
+TEXT
+ 
+ Hawk: Module LIP Makes Lattice Signatures Fast, Compact and Simple | Springer Nature Link 
+ Skip to main content 
+ Advertisement
+ Log in 
+ Menu 
+ Find a journal
+ Publish with us
+ Track your research
+ Search 
+ Saved research 
+ Cart 
+ Home 
+ Advances in Cryptology – ASIACRYPT 2022 
+ Conference paper 
+ Hawk : Module LIP Makes Lattice Signatures Fast, Compact and Simple
+ Conference paper
+ First Online: 25 January 2023 
+ pp 65–94 
+ Cite this conference paper 
+ Save conference paper 
+ View saved research 
+ Advances in Cryptology – ASIACRYPT 2022 
+ (ASIACRYPT 2022) 
+ Hawk : Module LIP Makes Lattice Signatures Fast, Compact and Simple
+ Léo Ducas 
+ ORCID: orcid.org/0000-0003-2510-4829 9 , 10 , 
+ Eamonn W. Postlethwaite 
+ ORCID: orcid.org/0000-0003-2984-1332 9 , 
+ Ludo N. Pulles 
+ ORCID: orcid.org/0000-0002-8014-9221 9 & 
+ …
+ Wessel van Woerden 
+ ORCID: orcid.org/0000-0002-5565-4015 9 
+ Show authors 
+ Part of the book series: 
+ Lecture Notes in Computer Science ((LNCS,volume 13794))
+ Included in the following conference series:
+ International Conference on the Theory and Application of Cryptology and Information Security 
+ 3331 Accesses 
+ 70 Citations 
+ Abstract
+ We propose the signature scheme Hawk , a concrete instantiation of proposals to use the Lattice Isomorphism Problem (LIP) as a foundation for cryptography that focuses on simplicity. This simplicity stems from LIP, which allows the use of lattices such as \(\mathbb Z^n\) , leading to signature algorithms with no floats, no rejection sampling, and compact precomputed distributions. Such design features are desirable for constrained devices, and when computing signatures inside FHE or MPC. The most significant change from recent LIP proposals is the use of module lattices, reusing algorithms and ideas from NTRUSign and Falcon . Its simplicity makes Hawk competitive. We provide cryptanalysis with experimental evidence for the design of Hawk and implement two parameter sets, Hawk -512 and Hawk -1024. Signing using Hawk -512 and Hawk -1024 is four times faster than Falcon on x86 architectures, produces signatures that are about 15% more compact, and is slightly more secure against forgeries by lattice reduction attacks. When floating-points are unavailable, Hawk signs 15 times faster than Falcon .
+ We provide a worst case to average case reduction for module LIP. For certain parametrisations of Hawk this applies to secret key recovery and we reduce signature forgery in the random oracle model to a new problem called the one more short vector problem.
+ You have full access to this open access chapter, 
+ Download conference paper PDF 
+ Similar content being viewed by others
+ An Improvement of the Congruence Solver of Lattice Isomorphism Problem over Totally Real Number Fields and Applications
+ Chapter 
+ © 2026 
+ Logarithmic-Size (Linkable) Ring Signatures from Lattice Isomorphism Problems
+ Chapter 
+ © 2024 
+ A Comparative Study of LWE and LIP-Based Post-Quantum Signature Schemes
+ Chapter 
+ © 2026 
+ Explore related subjects
+ Discover the latest articles, books and news in related subjects, suggested using machine learning. 
+ Modularity 
+ Algorithms 
+ Cryptology 
+ Discrete Mathematics in Computer Science 
+ Register-Transfer-Level Implementation 
+ Computational Complexity 
+ Security Protocols for Networked Systems 
+ 1 Introduction
+ Background. Currently the most efficient lattice based signature scheme, and more generally, one of the most efficient post-quantum signature schemes, is Falcon [ 32 ]. Like its predecessor NTRUsign it has a hash-then-sign design, but fixes the issue of signature transcript leakage [ 27 ] via Discrete Gaussian Sampling (DGS) [ 19 ].
+ Since its introduction much progress has been made into making DGS more efficient [ 11 , 12 , 18 ], in particular by exploiting ideal or module structures [ 14 , 28 ] such as those of NTRU lattices. Nonetheless, DGS remains particularly difficult to implement securely and efficiently, especially on constrained devices, and even more so when side-channel attacks are a concern. In particular, DGS involves high precision floating-point linear algebra and the evaluation of transcendental functions. A decade of research has not provided an entirely satisfactory solution to such issues.
+ Recently an idea emerged: use a simple lattice, maybe as simple as \(\mathbb {Z}^n\) [ 7 , 15 ]. More precisely, use a hidden rotation of it. The idea is to base security on the problem of finding isometries between lattices, i.e. the Lattice Isomorphism Problem (LIP). While this is not only motivation for LIP based cryptography, it was noted in [ 15 ] that this avoids the difficult DGS step above: sampling from the \(\mathbb {Z}^n\) lattice is much easier.
+ This work. The work [ 15 ], introducing the LIP based cryptography framework, mostly focused on theoretical and asymptotic results. In our work we give a concrete instantiation of their approach, based on simple module lattices, to see if it is practical and competitive. An attractive choice would be to consider the most structured option, namely modules of rank one (ideal lattices) over number fields, however this restricted version of LIP is known to be solvable in classical polynomial time [ 20 , 24 ].
+ Instead we work with rank two modules, for which the LIP problem has already received some cryptanalytic attention [ 33 ]. It was quickly noted that NTRUsign signatures [ 22 ] were leaking the Gram matrix of the secret key; recovering the secret key from this Gram matrix is precisely LIP. While the NTRUsign scheme was ultimately broken, it was only by exploiting a stronger form of leakage, not by solving LIP. In conclusion this module LIP problem is plausibly hard and is clear and simple to state, and therefore appears as a legitimate basis for cryptography.
+ We consider the ring \(R = \mathbb {Z}[X] / (X^n + 1)\) for \(n\) a power of two, that is the ring of integers for some power of two cyclotomic field. This ring is naturally viewed as an orthogonal lattice. We must then generate a basis of \(R^2\) following some distribution, which we achieve by mimicking NTRUsign key generation and setting the modulus \(q = 1\) . This allows us to make use of efficient techniques from the literature [ 22 , 29 , 32 ]. Following the ideas presented in [ 15 ] we are able to show that sampling our keys in this manner gives a worst case to average case reduction for module LIP. However, this reduction is limited to a large choice of the parameter that determines the sampling of the public key. In Hawk we make more aggressive choices based on heuristic and experimental cryptanalysis.
+ The original design of [ 15 ] hashed a message to \({\{ 0, \frac{1}{q}, \dots , \frac{q-1}{q} \}}^{2n}\) for some \(q = \textsf{poly}\!\!\left( n\right) \) . Another optimisation we propose is to hash the message to a smaller target space \({\{ 0, \frac{1}{2} \}}^{2n}\) to further simplify Gaussian sampling. For this variant we provide a reduction in the programmable random oracle model to a new problem: one more (approximate) SVP. This reduction also requires a specific choice of parameters, and again Hawk makes more aggressive choices. This problem is similar to the recently introduced one more inhomogenous short integer solution problem [ 1 ] used to design blind signature schemes from lattices.
+ We also propose efficient encodings for the public key and signatures of our scheme. Decoding the keys is cheap and recovering redundant parts is done efficiently with a few number theoretic or fast Fourier transforms. Moreover, we significantly compress the signature by dropping half of it, which is effectively computationally free. Decompressing a signature uses Babai’s round-off algorithm [ 4 ]. This decompression uses public data during verification, so it is not a target for side-channel or statistical attacks and does not require masking. Its use of rounding also allows us to avoid the need for high precision floats.
+ Performance and comparison. Following Falcon , we propose a reference implementation and an AVX2 optimised implementation. The reference implementation makes no use of floating-points (though it emulates them during key generation), whereas the AVX2 version uses floating-points.
+ On AVX2 CPUs, Hawk -512 outperforms Falcon -512 by a factor of about 2 for key generation and verification and a factor of 4 for signing. The situation is similar for Hawk -1024. Without floats, Hawk signs 15 times faster than Falcon , because Hawk uses number theoretic transforms in signing while Falcon emulates floating-points. The verification contains a fast decompression that uses fixed-point arithmetic but uses two number theoretic transforms making it slightly slower than Falcon . Because the numbers are smaller in Hawk ’s secret key, key generation is faster with Hawk .
+ Regarding compactness, Hawk -512 signatures are about 110 bytes shorter, but public keys about 110 bytes larger, than Falcon -512; this puts Hawk -512 on par for certificate chain applications, and should be advantageous for other applications. Additionally, secret keys are 128 bytes smaller. In Hawk -1024 we save a little on signatures, but our keys are larger.
+ Table 1. Performance of Falcon and Hawk for \(n = 512, 1024\) on an Intel ® Core TM i5-4590 @3.30GHz processor with TurboBoost disabled. Hawk was compiled with -O2 and Falcon with -O3 . The \(\textsf{Sign}\) timings correspond to batch usage; “Gain” is more favourable for Hawk in unbatched usage, see Sect. 5.4 . Full size table 
+ We also note that Hawk resists forgery attacks a little better than Falcon . This is a direct result of being able to use the secret key to efficiently sample slightly smaller signatures in \(\mathbb {Z}^{2n}\) than is possible in an NTRU lattice.
+ The recent variant of Falcon named Mitaka [ 17 ] also aims to make the signing procedure simpler and free from floating-point arithmetic. They achieve this with some loss in the signing quality compared to Falcon which makes signature forgeries somewhat easier, but their floating-point implementation signs twice as fast. In contrast, by using \(\mathbb {Z}^{2n}\) we obtain an even simpler sampler while simultaneously improving the signing quality, efficiency and signature size.
+ Simplicity as a circuit. We claim that our signature scheme is simpler as a circuit than Falcon and therefore expect the performance gap to be larger on constrained architectures. In fact, we hope that Hawk or a variant of Hawk may be simple enough to be implemented within a Fully Homomorphic Encryption scheme for applications such as blind or threshold signatures [ 2 ]. It might also be easier to mask against side-channel attacks, similarly to how the lack of floating-points in the sampler simplifies the masking of Mitaka \(_\mathbb {Z}\) [ 17 , Sec. 7.3].
+ Implementation and source c. Our constant-time C implementation and auxiliary scripts are open source. Footnote 1 Included is a SageMath implementation of Hawk .
+ Roadmap. Section 2 introduces some preliminaries. Section 3 introduces the signature scheme Hawk . Section 4 details our concrete cryptanalytic model for Hawk . Section 5 details the parameters for Hawk , its estimated security, and explains implementation and performance details. Section 6 provides a worst case to average case reduction for \(\textsf{smLIP}\) , the search module LIP problem that underlies our key generation design. Throughout references to appendices can be found in the full version of this report [ 16 ], where we provide more information on formal reductions and our implementation.
+ 2 Preliminaries
+ We use bold lowercase letters \(\textbf{v}\) to denote column vectors. Bold uppercase letters \(\textbf{B}\) represent matrices, and \(\textbf{B}^\textsf{T}\) is the transpose. For a real matrix \(\textbf{B}\) let \(\tilde{\textbf{B}}\) denote the related Gram–Schmidt matrix. Let \([n] = \{1, \dots , n\}\) for \(n \in \mathbb {Z}_{\ge 1}\) . Let \(\log \) without subscript denote the natural logarithm.
+ Lattices and quadratic forms. A full rank, n dimensional lattice \(\varLambda \) is a discrete subgroup of \(\mathbb {R}^n\) and is given by a basis \(\textbf{B} \in \mathbb {R}^{n \times n}\) of \(\mathbb {R}\) -linearly independent column vectors. A lattice defined by \(\textbf{B}\) is \(\varLambda (\textbf{B}) = \{\textbf{B} \cdot \textbf{x} :\textbf{x} \in \mathbb {Z}^n\}\) . Denote by \(\lambda _i(\varLambda )\) the \(i^\textrm{th}\) minima of \(\varLambda \) . This is the smallest radius of a centred and closed ball such that its intersection with \(\varLambda \) contains \(i\) linearly independent vectors. Two bases \(\textbf{B}, \textbf{B}'\) generate the same lattice if there exists a unimodular matrix \(\textbf{U} \in \text {GL}_{n}(\mathbb {Z})\) such that \(\textbf{B} \cdot \textbf{U} = \textbf{B}'\) . Two lattices \(\varLambda , \varLambda '\) are isomorphic if there exists an orthonormal transformation \(\textbf{O} \in O_n(\mathbb {R})\) such that \(\textbf{O} \cdot \varLambda = \varLambda '\) . Recovering this transformation is the Lattice Isomorphism Problem (LIP).
+ Definition 1 (Lattice Isomorphism Problem)
+ Given two isomorphic lattices \(\varLambda , \varLambda '\) , find \(\textbf{O} \in O_n(\mathbb {R})\) such that \(\textbf{O} \cdot \varLambda = \{\textbf{O} \cdot \textbf{v} :\textbf{v} \in \varLambda \} = \varLambda '\) .
+ If \(\varLambda , \varLambda '\) are generated by \(\textbf{B}, \mathbf {B'}\) respectively, then they are isomorphic if there exists an orthonormal transformation \(\textbf{O} \in O_n(\mathbb {R})\) and a unimodular matrix \(\textbf{U} \in \text {GL}_{n}(\mathbb {Z})\) such that \(\textbf{O} \cdot \textbf{B} \cdot \textbf{U} = \textbf{B}'\) . We can remove the real valued orthonormal transformation by moving to quadratic forms. A quadratic form is a positive definite real symmetric matrix \(\textbf{Q} \in \mathcal {S}_{n}^{>0}(\mathbb {R})\) . For any lattice basis \(\textbf{B}\) the Gram matrix \(\textbf{B}^\textsf{T}\textbf{B}\) , consisting of all pairwise inner products, is a quadratic form. Conversely, given a quadratic form \(\textbf{Q}\) , Cholesky decomposition finds a basis \(\textbf{B}_{\textbf{Q}}\) such that \(\textbf{B}_{\textbf{Q}}^\textsf{T}\cdot \textbf{B}_{\textbf{Q}} = \textbf{Q}\) and \(\textbf{B}_{\textbf{Q}}\) is an upper triangular matrix. Two quadratic forms \(\textbf{Q}, \mathbf {Q'} \in \mathcal {S}_{n}^{>0}(\mathbb {R})\) are equivalent if there exists a unimodular \(\textbf{U} \in \text {GL}_{n}(\mathbb {Z})\) such that \(\textbf{U}^\textsf{T}\cdot \textbf{Q} \cdot \textbf{U} = \mathbf {Q'}\) . We have that two lattices are isomorphic if and only if their Gram matrices are equivalent; this allows us to restate LIP.
+ Definition 2 (LIP, restated)
+ Given two equivalent forms \(\textbf{Q}, \mathbf {Q'}\) , find \(\textbf{U} \in \text {GL}_{n}(\mathbb {Z})\) such that \(\textbf{U}^\textsf{T}\cdot \textbf{Q} \cdot \textbf{U} = \mathbf {Q'}\) .
+ The inner product with respect to \(\textbf{Q} \in \mathcal {S}_{n}^{>0}(\mathbb {R})\) is defined as \(\left\langle \,\cdot \,,\cdot \,\right\rangle _{\textbf{Q}} :\mathbb {R}^n \times \mathbb {R}^n \rightarrow \mathbb {R},\, (\textbf{x}, \textbf{y}) \mapsto \textbf{x}^\textsf{T}\cdot \textbf{Q} \cdot \textbf{y} \) . The norm with respect to \(\textbf{Q} \in \mathcal {S}_{n}^{>0}(\mathbb {R})\) is defined as \(\left\| \textbf{x} \right\| _{\textbf{Q}} = \sqrt{ \langle \textbf{x}, \textbf{x} \rangle _{\textbf{Q}} }\) . Note that for a basis \(\textbf{B}\) and vectors \(\textbf{x}, \textbf{y} \in \mathbb {R}^n\) we have
+ $$ \left\langle \textbf{B} \textbf{x}, \textbf{B} \textbf{y} \right\rangle = \textbf{x}^\textsf{T}\textbf{B}^\textsf{T}\textbf{B} \textbf{y} = \left\langle \textbf{x}, \textbf{y} \right\rangle _{\textbf{B}^\textsf{T}\textbf{B}}, $$ 
+ and thus the geometry of \(\varLambda (\textbf{B})\) is fully described by \(\textbf{Q} = \textbf{B}^\textsf{T}\textbf{B}\) . Moving from lattices to quadratic forms can be viewed as forgetting about the specific embedding of the lattice in \(\mathbb {R}^n\) , while maintaining all geometric information. Throughout the paper we will talk about lattices and quadratic forms interchangeably.
+ Discrete gaussian sampling and smoothing. Given a parameter \(\sigma \in \mathbb {R}_{>0}\) , we define the Gaussian mass \( \rho _{\sigma } :\mathbb {R}^n \rightarrow \mathbb {R},\, \textbf{x} \mapsto \exp \left( - \left\| \textbf{x} \right\| ^2 / 2 \sigma ^2 \right) . \) For any \(\textbf{c} \in \mathbb {R}^n\) we denote the discrete Gaussian distribution on \(\varLambda + \textbf{c}\) with parameter \(\sigma \) by \(D_{\varLambda + \textbf{c}, \sigma }\) which assigns the probability \( \rho _{\sigma }\left( \textbf{x} \right) /\sum _{\textbf{y} \in \varLambda + \textbf{c}} \rho _{\sigma }\left( \textbf{y} \right) \) to a point \(\textbf{x} \in \varLambda + \textbf{c}\) , and zero otherwise. We also define a Gaussian mass with respect to \(\textbf{Q} \in \mathcal {S}_{n}^{>0}(\mathbb {R})\) as \( \rho _{\textbf{Q}, \sigma }:\mathbb {R}^n \rightarrow \mathbb {R}, \textbf{x} \mapsto \exp \left( - \left\| \textbf{x} \right\| _{\textbf{Q}}^2 / 2 \sigma ^2 \right) . \) For any \(\textbf{c} \in \mathbb {R}^n\) we denote the discrete Gaussian distribution on \(\mathbf {\mathbb {Z}}^n + \textbf{c}\) with respect to \(\textbf{Q}\) and parameter \(\sigma \) by \(D_{\textbf{Q}, \mathbb {Z}^n + \textbf{c}, \sigma }\) , which assigns a probability \( \rho _{\textbf{Q}, \sigma }\left( \textbf{x} \right) / \sum _{\textbf{y} \in \mathbb {Z}^n + \textbf{c}} \rho _{\textbf{Q},\sigma }\left( \textbf{y} \right) \) to a point \(\textbf{x} \in \mathbb {Z}^n + \textbf{c}\) , and zero otherwise. If \(\textbf{c} \in \mathbb {Z}^n\) we write \(D_{\textbf{Q}, \sigma }\) . If \(\textbf{Q} = \textbf{B}^\textsf{T}\cdot \textbf{B}\) , note that \(D_{\textbf{Q}, \mathbb {Z}^n + \textbf{c}, \sigma }(\textbf{x}) = \textbf{B}^{-1} \cdot D_{\varLambda (\textbf{B}) + \textbf{B} \cdot \textbf{c}, \sigma }(\textbf{B} \cdot \textbf{x}) \) , as \(\rho _{\textbf{Q}, \sigma }(\textbf{x}) = \rho _{\sigma }(\textbf{B} \cdot \textbf{x})\) . When \(\sigma \) is large enough compared to the maximum length of a Gram–Schmidt basis vector, we can efficiently sample a discrete Gaussian.
+ Lemma 1
+ [ 8 , Lem. 2.3 ] , adapted). There is a PPT algorithm that on input a quadratic form \(\textbf{Q} \in \mathcal {S}_{n}^{>0}(\mathbb {R})\) , \(\textbf{c} \in \mathbb {R}^n\) and parameter \(\sigma \ge \left\| \tilde{\textbf{B}}_{\textbf{Q}}\right\| \cdot (1/\pi ) \cdot \sqrt{\log (2n + 4) / 2}\) outputs a sample according to \(D_{\textbf{Q}, \mathbb {Z}^n + \textbf{c}, \sigma }\) .
+ A discrete Gaussian has a similar tail bound to a continuous Gaussian.
+ Lemma 2
+ ( [ 6 , Lem. 1.5(ii) ] ). For any lattice \(\varLambda \subset \mathbb {R}^n\) , point \(\textbf{c} \in \mathbb {R}^n\) and \(\tau \ge 1\) , we have
+ $$ \mathop {\text {Pr}}\limits _{\textbf{x} \sim D_{\varLambda + \textbf{c}, \sigma }}\Big [ \left\| \textbf{x}\right\| > \tau \sigma \sqrt{n} \, \Big ] \le 2 \frac{\rho _{\sigma }\left( \varLambda \right) }{\rho _{\sigma }\left( \varLambda + \textbf{c} \right) } \cdot \tau ^{n} e^{-\frac{n}{2} \left( \tau ^2 - 1 \right) }. $$ 
+ Definition 3
+ Let \(\hat{\varLambda }\) denote the dual of \(\varLambda \) . For \(\varepsilon > 0\) we define the smoothing parameter \(\eta _{\varepsilon }\!\left( \varLambda \right) \) as the smallest \(\sigma \in \mathbb {R}_{>0}\) such that \(\rho _{1/(2\pi \sigma )}\!\left( \hat{\varLambda } \setminus \!\!\left\{ \textbf{0} \right\} \right) \le \varepsilon \) .
+ Note that \(\eta _\varepsilon \) is usually defined with respect to a width \(s = \sqrt{2\pi }\sigma \) . Here its value is a factor \(\sqrt{2\pi }\) smaller than usual. If \(\sigma \ge \eta _{\varepsilon }\!\left( \varLambda \right) \) then \(D_{\varLambda + \textbf{c}, \sigma }\) exhibits several useful properties. For example, \(\sigma \) is close to the standard deviation of \(D_{\varLambda + \textbf{c}, \sigma }\) , with the closeness parametrised by \(\varepsilon \) , see [ 26 , Lem. 4.3], and cosets have similar weights. We may say \(\sigma \) is ‘above smoothing’ to refer to \(\sigma \ge \eta _{\varepsilon }\!\left( \varLambda \right) \) for some implicit appropriate \(\varepsilon \) .
+ Lemma 3
+ ( [ 26 , Proof of Lem. 4.4 ] ). For any lattice \(\varLambda \subset \mathbb {R}^n\) , point \(\textbf{c} \in \mathbb {R}^n\) , and \(\varepsilon \in (0, 1)\) , \(\sigma \ge \eta _{\varepsilon }\!\left( \varLambda \right) \) , we have
+ $$ (1 - \varepsilon ) \cdot \frac{{\left( \sqrt{2\pi } \cdot \sigma \right) }^n}{\det (\varLambda )} \le \rho _\sigma (\varLambda + \textbf{c}) = \rho _{\textbf{Q}, \sigma }(\mathbb {Z}^n + \textbf{c}') \le (1 + \varepsilon ) \cdot \frac{{\left( \sqrt{2\pi } \cdot \sigma \right) }^n}{\det (\varLambda )}, $$ 
+ where \(\textbf{Q} = \textbf{B}^\textsf{T}\textbf{B}\) and \(\textbf{c}' = \textbf{B}^{-1} \textbf{c}\) for any basis \(\textbf{B}\) of \(\varLambda \) .
+ Module lattices and Hermitian forms. A number field \(\mathbb {K}\) is an algebraic extension of \(\mathbb {Q}\) of finite degree \(n = \left[ \mathbb {K}\,:\mathbb {Q}\right] \) . We write \(\mathcal {O}_\mathbb {K}\) for the ring of integers of a general number field. In this work, we consider the cyclotomic field \(\mathbb {K}= \mathbb {Q}\left( \zeta _{2n} \right) = \mathbb {Q}\left( e^{-2\pi i/2n} \right) \cong \mathbb {Q}[X] / (X^n + 1)\) where \(n \ge 2\) is a power of two. This is a CM field and has conductor \(m = 2n\) . Many of the facts below are not true for general number fields. The ring of integers \(R \cong \mathbb {Z}[X] / (X^n + 1)\) of \(\mathbb {K}\) , or any ideal of it, is a rank n lattice. Indeed, consider its image under the embedding \(\sigma :\mathbb {K}\rightarrow \mathbb {C}^n,\ x\mapsto (\sigma _1(x), \dots , \sigma _n(x))\) . Here \(\sigma _1, \sigma _2, \dots , \sigma _n\) are the n embeddings of \(\mathbb {K}\) into \(\mathbb {C}\) , ordered such that \(\sigma _{i + n/2} = \overline{\sigma _i}\) for \(i \in [n/2]\) (for \(m \ge 3\) cyclotomic fields have no real embeddings). The subset \(\left\{ (x_1, \dots , x_n) \in \mathbb {C}^n :\forall i \in [n/2], x_{i + n/2} = \overline{x}_i\right\} \subset \mathbb {C}^n\) is isomorphic as an inner product space to \(\mathbb {R}^n\) [ 25 , Sec. 2.1]. We implicitly use this isomorphism and write \(\sigma :\mathbb {K}\rightarrow \mathbb {R}^n\) . We also have the coefficient embedding \( \textsf{vec} :\mathbb {K}\rightarrow \mathbb {Q}^n,\, a_0 + a_1 X + \cdots + a_{n-1} X^{n-1} \mapsto {\left( a_0, a_1, \dots , a_{n-1} \right) }^\textsf{T}, \) which is an additive group isomorphism.
+ The algebraic norm and trace are given by \(\text {N}\!\left( x \right) = \prod _{i=1}^n \sigma _i(x)\) and \(\text {Tr}\!\left( x \right) = \sum _{i=1}^n \sigma _i(x)\) for \(x \in \mathbb {K}\) . Since the \(\sigma _i\) are ring homomorphisms the algebraic norm is multiplicative and the trace is additive. If \(x \in R\) then \(\text {N}\!\left( x \right) , \text {Tr}\!\left( x \right) \in \mathbb {Z}\) . The embeddings enable us to view \(\mathbb {K}\) as an inner product space over \(\mathbb {Q}\) by defining \(\left\langle \,\cdot \,,\cdot \,\right\rangle :\mathbb {K}\times \mathbb {K}\rightarrow \mathbb {Q}\) as
+ $$ \left\langle f,g\right\rangle = \frac{1}{n} \cdot \displaystyle \sum \limits _{i = 1}^n{\overline{\sigma _i(f)} \cdot \sigma _i(g)}. $$ 
+ We renormalise by \(\frac{1}{n}\) as there is an isometry, up to a scaling factor of n , from the complex embedding to the coefficient embedding, i.e. we have \(\left\langle f,g\right\rangle = \left\langle \textsf{vec}(f),\textsf{vec}(g)\right\rangle \) with the right hand inner product over \(\mathbb {R}^n\) . This gives a (geometric) norm on \(\mathbb {K}\) as \(\left\| \,\cdot \,\right\| :\mathbb {K}\rightarrow \mathbb {Q},\, f \mapsto \sqrt{\left\langle f,f\right\rangle }\) , which agrees with the Euclidean norm of \(\textsf{vec}(f)\) . As \(\mathbb {K}\) is a CM field, it has an automorphism \({\,\cdot \,}^* :\mathbb {K}\rightarrow \mathbb {K}\) that acts as complex conjugation on its embeddings, which we call the adjoint operator. It is the unique automorphism satisfying \(\sigma _i(x^*) = \overline{\sigma _i(x)}\) for all \(x \in \mathbb {K}\) and \(i \in [n]\) . Therefore, we have \(\left\langle f,g\right\rangle = \text {Tr}\!\left( f^* g \right) / n\) .
+ For any \(\ell \in \mathbb {Z}_{\ge 1}\) , we define \(\mathbb {K}^\ell = \overbrace{\mathbb {K}\oplus \cdots \oplus \mathbb {K}}^{\ell \mathrm {\, times}}\) (and similarly \(R^\ell \) , which is an \(R\) -module). Extend \(\textsf{vec} :\mathbb {K}^\ell \rightarrow \mathbb {Q}^{n\ell }\) in the natural way. We extend the inner product and norm to vectors \(\textbf{f}, \textbf{g} \in \mathbb {K}^\ell \) by
+ $$ \left\langle \textbf{f},\textbf{g}\right\rangle = \displaystyle \sum \limits _{i = 1}^\ell {\left\langle f_i,g_i\right\rangle } \qquad \text {and} \qquad \left\| \textbf{f}\right\| = \sqrt{\left\langle \textbf{f},\textbf{f}\right\rangle }. $$ 
+ We write \(\textsf{rot}(f) = \left( \textsf{vec}(f), \textsf{vec}(X f), \dots , \textsf{vec}(X^{n-1} f) \right) \in \mathbb {Q}^{n \times n}\) for \(f \in \mathbb {K}\) , which is a basis for the lattice \(\sigma (f)\) given by the (possibly fractional) ideal \((f)\) , and extend this to matrices \(\textbf{B} \in \mathbb {K}^{k \times \ell }\) in the natural way,
+ $$ \textsf{rot}(\textbf{B}) = \begin{pmatrix} \textsf{rot}(\textbf{B}_{11}) &{} \cdots &{} \textsf{rot}(\textbf{B}_{1\ell }) \\ \vdots &{} \ddots &{} \vdots \\ \textsf{rot}(\textbf{B}_{k1}) &{} \cdots &{} \textsf{rot}(\textbf{B}_{k\ell }) \\ \end{pmatrix}. $$ 
+ We now define a module lattice. Since \(R\) is the ring of integers of a number field, it is a Dedekind domain and the notion of rank is well defined for \(R\) -modules.
+ Definition 4
+ Let \(M \subset \mathbb {K}^k\) be an \(R\) -module of rank \(\ell \le k\) and define the map \(\boldsymbol{\sigma }= (\sigma , \dots , \sigma ) :\mathbb {K}^k \rightarrow \mathbb {R}^{nk},\, (x_1, \dots , x_k) \mapsto (\sigma (x_1), \dots , \sigma (x_k))\) . The image \(\boldsymbol{\sigma }(M)\) is a rank \(n\ell \) lattice in \(\mathbb {R}^{nk}\) which we call a module lattice.
+ We may refer to ‘the module lattice \(M\) ’ to mean \(\boldsymbol{\sigma }(M)\) . If \(\textbf{B} \in \mathbb {K}^{k \times \ell }\) is a basis for an \(R\) -module \(M\) then \(\textsf{rot}(\textbf{B}) \in \mathbb {Q}^{nk \times n\ell }\) is a basis for the module lattice \(\boldsymbol{\sigma }(M)\) . For \(\textbf{B} \in \mathbb {K}^{k \times \ell }\) we write \(\textbf{B}^*\) to denote the adjoint transpose, and given a vector \(\textbf{f} \in \mathbb {K}^\ell \) we write \(\textbf{f}^*\) for the adjoint transpose row vector.
+ Definition 5
+ For \(\ell \ge 1\) , the set of Hermitian forms \(\mathcal {H}_{\ell }^{>0}(\mathbb {K})\) consists of all \(\textbf{Q} \in \mathbb {K}^{\ell \times \ell }\) such that \(\textbf{Q}^* = \textbf{Q}\) and \(\text {Tr}\!\left( \textbf{v}^* \textbf{Q} \textbf{v} \right) > 0\) for all \(\textbf{v} \in \mathbb {K}^\ell \setminus \!\!\left\{ \textbf{0} \right\} \) .
+ Equivalently, \(\textbf{Q}\) is a Hermitian form whenever \(\textsf{rot}(\textbf{Q})\) is a quadratic form. For \(\textbf{B} \in \mathbb {K}^{\ell \times \ell }\) the Gram matrix \(\textbf{B}^* \textbf{B}\) is a Hermitian form. Similar to the general case, we define an inner product with respect to a Hermitian form \(\textbf{Q}\) as
+ $$ \left\langle \textbf{f},\textbf{g}\right\rangle _{\textbf{Q}} = \frac{1}{n}\cdot \text {Tr}\!\left( \textbf{f}^* \textbf{Q} \textbf{g} \right) \qquad \text {and} \qquad \left\| \textbf{f}\right\| _{\textbf{Q}} = \sqrt{\left\langle \textbf{f},\textbf{f}\right\rangle _{\textbf{Q}}}. $$ 
+ Once again, observe that for any \(\textbf{B}\) we have \(\left\langle \textbf{B} \textbf{f},\textbf{B} \textbf{g}\right\rangle = \left\langle \textbf{f},\textbf{g}\right\rangle _{\textbf{B}^* \textbf{B}}\) and \(\left\| \textbf{B} \textbf{f}\right\| = \left\| \textbf{f}\right\| _{\textbf{B}^* \textbf{B}}\) . We use the above to define a discrete Gaussian over Hermitian forms. For some \(\textbf{Q} \in \mathcal {H}_{\ell }^{>0}(\mathbb {K})\) and \(\textbf{x} \in \mathbb {K}^\ell \) set \(D_{\textbf{Q}, \sigma }(\textbf{x}) = D_{\textsf{rot}(\textbf{Q}), \sigma }(\textsf{vec}(\textbf{x}))\) . Due to our choice of \(\mathbb {K}\) and the definition of our norm, this is equivalent to the natural definition that follows from \(\rho _{\textbf{Q}, \sigma } :\mathbb {K}^\ell \rightarrow \mathbb {R},\, \textbf{x} \mapsto \exp (-\left\| \textbf{x}\right\| _{\textbf{Q}}^2 / 2\sigma ^2)\) . Note that the normalised trace satisfies \(\left\langle 1,z\right\rangle = \text {Tr}\!\left( z \right) / n\) , which evaluates a polynomial \(z = z_0 + z_1 X + \cdots + z_{n-1} X^{n-1}\) to its constant coefficient \(z_0\) .
+ Signature scheme. A signature scheme is a triple of \(\textsf{PPT}\) algorithms \(\varPi = (\textsf{KGen}, \textsf{Sign}, \textsf{Vf})\) such that \(\textsf{Vf}\) is deterministic. On input \(1^n\) , \(\textsf{KGen}\) outputs a public and secret key \((\textsf{pk}, \textsf{sk})\) . We assume \(n\) can be determined from either key. On input \(\textsf{sk}\) and a message \(\textsf {m}\) from a message space that may depend on \(\textsf{pk}\) , \(\textsf{Sign}\) outputs a signature \(\textsf{sig}\) . On input \(\textsf{pk}\) , a message \(\textsf {m}\) and a signature \(\textsf{sig}\) , \(\textsf{Vf}\) outputs a bit \(b \in \{0, 1\}\) . We say \(\textsf{sig}\) is a valid signature on \(\textsf {m}\) if and only if \(b = 1\) .
+ In our practical cryptanalysis of Sect. 4 we discuss two types of forgery an adversary may produce, strong and weak. A strong forgery is a signature on a message for which an adversary does not know a signature, whereas a weak forgery is a signature on a message for which an adversary may know signatures. We call a signature scheme \(\varPi \) for which an adversary cannot produce a weak forgery strongly unforgeable, and a signature scheme for which an adversary cannot produce a strong forgery weakly unforgeable. In Appendix B of the full version [ 16 ] we consider signature security in a formal game based model.
+ 3 Scheme
+ In this section we present Hawk . Footnote 2 We first give a version of Hawk that performs no compression on its signatures for simplicity, we call this uncompressed Hawk . We then introduce (compressed) Hawk and discuss how the security of Hawk directly reduces to that of the uncompressed Hawk .
+ 3.1 Uncompressed Hawk 
+ The uncompressed version of our signature scheme is based on the scheme presented in [ 15 , Sec. 6], but is adapted to number rings for efficiency. The scheme uses the number ring \(R = \mathbb {Z}[X] / (X^n + 1)\) with \(n \ge 2\) a power of two, the ring of integers of the number field \(\mathbb {Q}(\zeta _{2n})\) . We use the simplest rank 2 module lattice, \(R^2 \cong \mathbb {Z}^{2n}\) . We implicitly move between \(R^2\) and \(\mathbb {Z}^{2n}\) via the coefficient embedding. The secret key is some basis \(\textbf{B} \in \text {SL}_{2}(R)\) where \(\textbf{B}\) (resp. \(\textsf{rot}(\textbf{B})\) ) generates \(R^2\) (resp. \(\mathbb {Z}^{2n}\) ). In the context of [ 15 , Sec. 6] this matrix represents a basis transformation applied to the trivial basis \(\textbf{I}_2(\mathbb {K})\) of \(R^2\) . The public key is the Hermitian form \(\textbf{Q} = \textbf{B}^* \cdot \textbf{B}\) associated to the basis \(\textbf{B}\) . A signature for a message \(\textsf {m}\) is generated by first hashing \(\textsf {m}\) and a salt \(\textsf {r}\) to a point \(\textbf{h} = {(h_0, h_1)}^\textsf{T}\in \!\!\left\{ 0, 1\right\} ^{2n}\) . Applying the transformation \(\textbf{B}\) to \(\frac{1}{2} \textbf{h}\) gives us a target \(\frac{1}{2} \textbf{B} \cdot \textbf{h}\) . We then sample a short element \(\textbf{x}\) in the target’s coset \(R^2 + \frac{1}{2} \textbf{B} \cdot \textbf{h}\) via discrete Gaussian samples on \(\mathbb {Z}\) and \(\mathbb {Z}+ 1/2\) . By applying the inverse transformation \(\textbf{B}^{-1}\) we compute the signature \(\textbf{s} = \frac{1}{2} \textbf{h} \pm \textbf{B}^{-1} \textbf{x} \in R^2\) . This is close to \(\frac{1}{2} \textbf{h}\) with respect to \(\left\| \,\cdot \,\right\| _{\textbf{Q}}\) , and the sign is chosen to prevent weak forgeries, see Algorithm 2 and below. See Fig. 1 for a visualisation when \(n = 1\) . Verification checks if the distance \(\left\| \frac{1}{2} \textbf{h} - \textbf{s}\right\| _{\textbf{Q}}\) between \(\textbf{s}\) and \(\frac{1}{2} \textbf{h}\) is not too large, which only requires the public key \(\textbf{Q} = \textbf{B}^*\textbf{B}\) and not the secret key \(\textbf{B}\) . We have the following parameters: 
+ 1. 
+ \(\sigma _{\textsf{pk}}\) : controls the length of \({(f, g)}^\textsf{T}\) , the first basis vector of \(\textbf{B}\) ,
+ 2. 
+ \(\sigma _\textsf{sec}\) : controls the lower bound on the acceptable length of \({(f, g)}^\textsf{T}\) ,
+ 3. 
+ \(\sigma _\textsf{sign}\) : controls the length of of a short coset vector,
+ 4. 
+ \(\sigma _\textsf{ver}\) : controls the acceptable distance between signatures and halved hashes,
+ 5. 
+ \(\textsf{saltlen}\) : controls the probability of hash collisions.
+ Fig. 1. 
+ Illustration of signing. First \(\textbf{h}\) is sampled (left), then \(\textbf{B}\) is applied, a short lattice point \(\textbf{x}\) is sampled from a discrete Gaussian on \(\mathbb {Z}^{2n} + \frac{1}{2} \textbf{B} \cdot \textbf{h}\) (right). Finally \(\textbf{B}^{-1}\) applied to \(\textbf{x}\) is subtracted from \(\frac{1}{2} \textbf{h}\) to obtain a lattice point \(\textbf{s}\) close to \(\textbf{h} / 2\) in \(\left\| \,\cdot \,\right\| _{\textbf{Q}}\) . We then add \(\textbf{h} - 2\textbf{s}\) to ensure we satisfy \(\texttt {sym\hbox {-}break}(h_1 - 2s_1)\) .
+ Full size image 
+ For uncompressed Hawk we present \(\textsf{KGen}\) in Algorithm 1, \(\textsf{Sign}\) in Algorithm 2 and \(\textsf{Vf}\) in Algorithm 3. The security parameter \(n\) is a power of two and we assume the internal parameters can be computed from it. We use previous work [ 29 , Alg. 4] to generate the unimodular transformation \(\textbf{B}\) efficiently, by sampling the first basis vector \({(f, g)}^\textsf{T}\) , and then completing it (if possible) with a second basis vector \({(F, G)}^\textsf{T}\) such that \(\det \textbf{B} = 1\) . We combine this with the fast Babai reduction of [ 14 ] to obtain a shorter second basis vector \({(F, G)}^\textsf{T}\) . In \(\textsf{KGen}\) checks are performed prior to completing the basis \(\textbf{B}\) . In TowerSolveI [ 29 ] it is necessary for \(\text {N}\!\left( f \right) \) or \(\text {N}\!\left( g \right) \) to be an odd integer. We require both to be odd to use an optimised constant-time greatest common divisor algorithm, identical to the Falcon reference implementation. Also, we require the squared norm of \({(f, g)}^\textsf{T}\) to be longer than \(\sigma _\textsf{sec}^2 \cdot 2n\) for our concrete cryptanalysis, see Sect. 4 . Note that the signer has \(\textbf{B}^{-1} = \begin{pmatrix} G &{} -F \\ -g &{} f \end{pmatrix}\) since \(fG - gF = \det {\textbf{B}} = 1\) .
+ In \(\textsf{Sign}\) and \(\textsf{Vf}\) we check the condition \(\texttt {sym\hbox {-}break}(h_1 - 2 s_1)\) , which is required for strong unforgeability. Without it \(\textsf{sig}' = (\textsf {r}, \textbf{h} - \textbf{s})\) , which can be constructed from public values, is another valid signature on \(\textsf {m}\) if \(\textsf{sig}= (\textsf {r}, \textbf{s})\) is. Given \(e \in R\) , we define \(\texttt {sym\hbox {-}break}(e)\) to be True if and only if \(e \ne 0\) and the first non zero coefficient of \(\textsf{vec}(e)\) is positive. Checking this condition on \(h_1 - 2 s_1\) in \(\textsf{Vf}\) prevents a weak forgery attack.
+ Signature correctness. Assume \(\textsf{Sign}\) is called with message \(\textsf {m}\) and outputs \(\textsf{sig}= (\textsf {r}, \textbf{s})\) . First, note \(\textbf{B}^{-1} \textbf{x} \in R^2 + \frac{1}{2} \textbf{h}\) and \(\frac{1}{2} \textbf{h} \pm \frac{1}{2} \textbf{h} \in R^2\) , so \(\textbf{s} = \frac{1}{2} \textbf{h} \pm \textbf{B}^{-1}\textbf{x} \in R^2\) . Second, suppose \(\texttt {sym\hbox {-}break}(h_1 - 2 s_1)\) is not satisfied during verification. By lines 8 and 9 of Algorithm 2, this means \(\texttt {sym\hbox {-}break}(h_1 - 2 s_1)\) and \(\texttt {sym\hbox {-}break}(2 s_1 - h_1)\) are both False , therefore \(h_1 = 2 s_1\) . Since \(\textbf{h} \in {\{0, 1\}}^{2n}\) , this implies \(h_1 = 0\) , i.e. we have found a preimage of \({(h_0, 0)}^\textsf{T}\) for \(\textsf{H}\) . By choosing a preimage resistant \(\textsf{H}\) or modelling it as a random oracle, this happens with \(\textsf{negl}\!\!\left( n\right) \) probability. We allow this failure probability to simplify (compressed) Hawk .
+ The signing algorithm terminates only if the condition on line 5 is False . Therefore \(\left\| \textbf{x}\right\| ^2 \le \sigma _\textsf{ver}^2 \cdot 2n\) . Thus during verification \( \left\| \frac{\textbf{h}}{2} - \textbf{s}\right\| _{\textbf{Q}}^2 = \left\| \textbf{B} \! \left( \frac{\textbf{h}}{2} - \textbf{s} \right) \right\| ^2 = \left\| \pm \textbf{x}\right\| ^2 \le \sigma _\textsf{ver}^2 \cdot 2n, \) with \(-\textbf{x}\) given by line 9 of \(\textsf{Sign}\) .
+ Storing \(\textsf{pk}\) and \(\textsf{sk}\) . We now consider how to efficiently store \(\textsf{pk}\) and \(\textsf{sk}\) , that is,
+ $$ \textbf{Q} = \begin{pmatrix} q_{00} &{} q_{01} \\ q_{10} &{} q_{11} \end{pmatrix} = \textbf{B}^* \cdot \textbf{B} \quad \text { and } \quad \textbf{B} = \begin{pmatrix} f &{} F \\ g &{} G \end{pmatrix} $$ 
+ respectively. For \(\textbf{B}\) it is sufficient to only store f and g , but this requires the computationally expensive recovery of F and G in \(\textsf{Sign}\) . We note that computing \(F, G\) is the most expensive part of \(\textsf{KGen}\) . Instead, one stores f , g and F since G can be recovered efficiently from \(fG - gF = 1\) . The coefficients of f , g and F are small so we use a simple encoding with constant-time decoding for them.
+ For \(\textbf{Q}\) by construction we have \(q_{10} = q_{01}^*\) so one may simply drop \(q_{10}\) . Moreover, since \(\det (\textbf{B}) = 1\) we have \(q_{00} q_{11} - q_{01} q_{10} = \det {\textbf{Q}} = \det (\textbf{B}^*) \det (\textbf{B}) = 1\) , therefore \(q_{11}\) can be dropped and reconstructed as \(q_{11} = \frac{1 + q^{*}_{01} \cdot q_{01}}{q_{00}}\) . In addition, \(q_{00}\) is self-adjoint and therefore only the first half of its coefficients need to be encoded. More details are given in Sect. 5.2 .
+ 3.2 (Compressed) Hawk 
+ Hawk is obtained by dropping \(s_0\) from a signature \(\textbf{s} = {(s_0, s_1)}^\textsf{T}\) in \(\textsf{Sign}\) and then reconstructing it in \(\textsf{Vf}\) using public values \(\textbf{Q}\) and \(\textbf{h}\) . There is a probability that \(s_0\) is not correctly recovered, but it is kept small by rejecting ‘bad’ key pairs in \(\textsf{KGen}\) . In \(\textsf{Vf}\) , \(s_0\) is recovered by finding a value that makes \(\frac{1}{2} \textbf{h} - {(s_0, s_1)}^\textsf{T}\) short with respect to \(\left\| \,\cdot \,\right\| _{\textbf{Q}}\) . Two ways to reconstruct \(s_0\) are Babai’s round-off algorithm and Babai’s Nearest Plane Algorithm [ 4 ]. Given that we work with respect to the norm induced by \(\textbf{Q}\) , we must adapt one of these algorithms to quadratic forms. Because of its simplicity and good performance, we use round-off for Hawk . Specifically, we use the following to reconstruct \(s_0\) .
+ $$\begin{aligned} s_0' = \left\lceil \frac{h_0}{2} + \frac{q_{01}}{q_{00}} \left( \frac{h_1}{2} - s_1 \right) \right\rfloor , \end{aligned}$$ 
+ (1)
+ where the rounding is coefficientwise and \(\lceil x \rfloor = z\) for \(x \in \left( z - \frac{1}{2}, z + \frac{1}{2} \right] \) and \(z \in \mathbb {Z}\) . Hence \(\textsf{Vf}{}\) is adapted to read a signature \(\textsf{sig}= (\textsf {r}, s_1)\) and reconstruct \(s_0'\) using ( 1 ), before setting \(\textbf{s} = {(s_0', s_1)}^\textsf{T}\) . Observe that \(s_0' = s_0\) if and only if
+ $$ \left\lceil \frac{ q_{00} \left( \frac{h_0}{2} - s_0 \right) + q_{01} \left( \frac{h_1}{2} - s_1 \right) }{q_{00}} \right\rfloor = 0. $$ 
+ The fraction inside the rounding function can be rewritten using \(\left( q_{00}, q_{01} \right) = \left( f^*, g^* \right) \cdot \textbf{B}\) and \(\textbf{B} \cdot \left( \frac{\textbf{h}}{2} - \textbf{s} \right) = {\left( x_0, x_1 \right) }^\textsf{T}\) as \(\frac{f^* x_0 + g^* x_1}{f^* f + g^* g}\) . Thus, we certainly recover the correct \(s_0\) from \(\textbf{Q}\) , \(\textbf{h}\) and \(s_1\) if
+ $$\begin{aligned} \frac{f^* x_0 + g^* x_1}{f^* f + g^* g} \in {\left( - \frac{1}{2}, \frac{1}{2} \right) }^n. \end{aligned}$$ 
+ (2)
+ Intuitively, when ( f , g ) is sampled such that the Euclidean norm of \((f^*/q_{00}, g^*/q_{00})\) is sufficiently small, this recovery works almost always. Note
+ $$\begin{aligned} \left\| \left( \frac{f^*}{q_{00}}, \frac{g^*}{q_{00}} \right) \right\| ^2 = \frac{1}{n} \text {Tr}\!\left( \frac{f^* f + g^* g}{q_{00}^2} \right) = \frac{1}{n} \text {Tr}\!\left( q_{00}^{-1} \right) = \langle 1, q_{00}^{-1} \rangle . \end{aligned}$$ 
+ (3)
+ Hence we choose a bound \(\nu _\textsf{dec}\) such that decompression works almost always for keys satisfying \(\langle 1, q_{00}^{-1} \rangle < \nu _\textsf{dec}\) . We provide a computation and value for \(\nu _\textsf{dec}\) in Sect. 5.1 . In summary, Algorithms 1 , 2 and 3 are changed as follows for Hawk .
+ 1. 
+ In \(\textsf{KGen}\) , restart if \(\langle 1, q_{00}^{-1} \rangle \ge \nu _\textsf{dec}\) .
+ 2. 
+ In \(\textsf{Sign}\) , restart if \(\textbf{x} = {(x_0, x_1)}^\textsf{T}\) does not satisfy ( 2 ).
+ 3. 
+ In \(\textsf{Sign}\) , return a signature as \((\textsf {r}, s_1)\) instead of \((\textsf {r}, \textbf{s}) = (\textsf {r}, {(s_0, s_1)}^\textsf{T})\) .
+ 4. 
+ In \(\textsf{Vf}\) , given a signature \((\textsf {r}, s_1)\) reconstruct \(s_0'\) with ( 1 ) and set \(\textbf{s} = {(s_0', s_1)}^\textsf{T}\) .
+ Given the above, a reconstructed signature is correct. In practice we choose \(\nu _\textsf{dec}\) such that ( 2 ) is also satisfied except with small probability and forego item 2. in the list, see Sect. 5.3 .
+ Security relation to the uncompressed variant. Note that an adversary that can create a forgery (strong or weak) against Hawk can also create a forgery (strong or weak) against uncompressed Hawk . Indeed, if \(\textsf{sig}= (\textsf {r}, s_1)\) is a forgery against Hawk then this implies \(\textsf{sig}= (\textsf {r}, {(s_0', s_1)}^\textsf{T})\) is a forgery against uncompressed Hawk . Only public quantities are required to recover \(s_0'\) . Therefore, throughout we consider the security of uncompressed Hawk . In Appendix B of the full version [ 16 ] we further reduce the forgery security of uncompressed Hawk to an assumption called the one more short vector problem, or \(\textsf{omSVP}\) .
+ 4 Cryptanalysis
+ In this section we provide a concrete cryptanalysis of Hawk . Whereas the formal security arguments we make in Sect. 6 and Appendix B of the full version [ 16 ] increase our confidence in the design of Hawk , our results here aid us in choosing parameter sets that are efficient. Throughout we consider uncompressed Hawk . We consider recovering the secret key from public information and forging a new signature given at most \(q_s = 2^{64}\) signatures. We report the various parameters, probabilities and blocksizes output by our cryptanalysis in Table 2 .
+ We express the constraints on various quantities in our scheme in terms of Gaussian parameters \(\sigma _\bullet \) , even if they are not quantities sampled from a distribution. This allows us to present necessary relationships between these quantities as in Fig. 2 . In particular for \(\textbf{x} \leftarrow D_{\mathbb {Z}^d, \sigma }\) , with \(\sigma \) above smoothing, \(\mathbb {E}[\left\| \textbf{x}\right\| ] \approx \sigma \sqrt{d}\) [ 26 , Sec. 4]. For example, the verification of signatures is determined by a distance, say \(\ell \) . Instead of referring to \(\ell \) , we use the shorthand \(\sigma _\textsf{ver}= \ell / \sqrt{d}\) .
+ Fig. 2. 
+ A summary of the necessary relationships between the various \(\sigma _\bullet \) .
+ Full size image 
+ We stress that the relations of Fig. 2 are necessary, under our experimental analysis, conditions for security – any selection must also satisfy the concrete cryptanalysis below. As a short introduction, \(\sigma _\textsf{sign}\) is our fundamental parameter, and we select it first. It ensures that our scheme does not suffer from learning attacks [ 13 , 27 ] if an adversary is given access to signature transcripts. We then choose \(\sigma _{\textsf{pk}}\) which controls key generation in Algorithm 1. It must be large enough that recovering the secret key is hard, and also that the cost of computing a sufficiently good basis to aid with signature forgeries is hard. To this end we heuristically estimate and verify experimentally \(\sigma _\textsf{sec}\) , a parameter that represents the shortest a public basis can be before one recovers the secret key. Finally, \(\sigma _{\textsf{pk}}\) and \(\sigma _\textsf{ver}\) are chosen to ensure various rejection steps, in key generation and signing respectively, do not occur too frequently, see Sect. 5.1 . The condition \(\sigma _\textsf{ver}^2 < \sigma _\textsf{sec}^2 + \sigma _\textsf{sign}^2\) encodes the requirement for a good basis to not help with signature forgeries.
+ 4.1 Choosing \(\sigma _\textsf{sign}\) 
+ We choose \(\sigma _\textsf{sign}\) large enough to avoid signatures leaking information about a secret key. Following [ 32 , Sec. 2.6], for security parameter \(\lambda \) in the face of an adversary allowed \(q_s\) signatures, it is enough to set
+ $$ \sigma _\textsf{sign}\ge \frac{1}{\pi } \cdot \sqrt{\frac{\log (4n(1 + 1/\varepsilon ))}{2}} \ge \eta _\varepsilon (\mathbb {Z}^{2n}), $$ 
+ for \(\varepsilon = 1/\sqrt{q_s \cdot \lambda }\) to lose a small constant number of bits of security. We note that since we sample from \(\mathbb {Z}^{2n}\) we may use the orthogonal basis \(\textbf{I}_{2n}(\mathbb {Z})\) , and thus the above inequality is also sufficient for efficient sampling via Lemma 1 . We ensure that, following the analysis of Falcon [ 32 , Sec. 3.9.3], our probability distribution tables have a Rényi divergence at order \(513\) from their ideal distributions of less than \(1 + 2^{-79}\) . Footnote 3 
+ 4.2 Key Recovery
+ In Hawk , the problem of recovering the secret key \(\textbf{B} \in \text {SL}_{2}(\mathcal {O}_\mathbb {K})\) from the public key \(\textbf{Q} = \textbf{B}^* \cdot \textbf{B}\) is a (module) Lattice Isomorphism Problem. For the lattice \(R^2 \cong \mathbb {Z}^{2n}\) it is equivalent to finding a \(\textbf{U} \in \text {SL}_{2}(\mathcal {O}_\mathbb {K})\) such that \(\textbf{U}^* \cdot \textbf{Q} \cdot \textbf{U} = \textbf{I}_2(\mathbb {K})\) , i.e. reducing (any lattice basis corresponding to) \(\textbf{Q}\) to an orthonormal basis. As mentioned in [ 15 ], all known algorithms to solve LIP for modules of rank at least two require finding at least one shortest vector. Therefore we assume that the best key recovery attack requires one to find a single shortest vector.
+ Unusual-SVP. The shortest vectors in \(R^2\) have length 1, which is a factor of order \(\varTheta (\sqrt{n})\) shorter than predicted by the Gaussian heuristic. Recovering such ‘unusually’ short vectors is easier than generic shortest vectors, and can be achieved by running the BKZ lattice reduction algorithm with blocksize \(\beta \) much lower than the full dimension 2 n . Given that for current cryptanalysis there are no significant speed-ups for solving the structured variant of this unusual-SVP, we treat the problem by considering the unstructured version (i.e. as the form \(\textsf{rot}(\textbf{Q})\) or some rotation of \(\mathbb {Z}^{2n}\) ). The problem of finding an unusually short vector has received much cryptanalytic attention. This has lead to accurate estimates for the required BKZ blocksize, see [ 3 ] for a survey. As an estimate, given that our lattice has unit volume and we search for a vector of unit length, we require a blocksize \(\beta \) such that
+ $$\begin{aligned} \sqrt{\beta / d} \approx \delta _\beta ^{2\beta - d - 1}, \end{aligned}$$ 
+ (4)
+ where \(\delta _\beta \approx {(\beta /2\pi e)}^{1/2(\beta - 1)}\) . Asymptotically this is satisfied for some \(\beta \in d/2 + o(d)\) . Concrete estimates also simulate the Gram–Schmidt profile, use probabilistic models for the lengths of projected vectors and account for the presence of multiple shortest vectors [ 5 , 9 , 10 , 30 ].
+ In Fig. 4 we plot the estimate given by ( 4 ) where the \(o(d)\) term is concretised to some constant, the estimate given by the leaky-LWE-estimator [ 10 ], which applies the concrete improvements mentioned above, and experimental data. These experiments apply the BKZ2.0 algorithm with lattice point enumeration as implemented in [ 34 ] to the public form \(\textbf{Q}\) , reporting the BKZ block size required to find a shortest vector. For dimensions which are not powers of two, the experimental data uses a form sampled by [ 15 , Alg. 1], the unstructured generation procedure upon which our key generation is based. For some small power of two dimensions we generate bases via Algorithm 1. We see that below approximately dimension \(80\) instances can be solved with LLL reduction, and that afterwards the required blocksize approximately increments by one when the dimension increases by two, as ( 4 ) would suggest. We also see that above approximately blocksize \(70\) the model of [ 10 ] appears especially accurate. We therefore use this model to determine \(\beta _{\text {key}}\) in Table 2 . We use a simple progressive strategy where the blocksize increments by one after each tour, which we expect to require a blocksize perhaps two or three larger than a more optimal progressive strategy.
+ Decreasing \(\sigma _{\textsf{pk}}\) . For the experiments of Fig. 4 we took a large \(\sigma _{\textsf{pk}}\) as an attempt to find a ground truth. We would like to minimise \(\sigma _{\textsf{pk}}\) to minimise the size of our keys and the complexity of computing with them, but without significantly reducing security. To this end we perform a similar experiment where we fix a set of dimensions and reduce forms of these dimensions using various \(\sigma _{\textsf{pk}}< 20\) . The results of these experiments are presented in Fig. 3 .
+ Fig. 3. 
+ Blocksize required to recover a shortest vector via lattice reduction as a function of the standard deviation \(\widetilde{\sigma _{\textsf{pk}}}\) .
+ Full size image 
+ For \(\sigma _{\textsf{pk}}\) below a certain threshold instances can be solved by LLL, then as \(\sigma _{\textsf{pk}}\) increases past this threshold the instances become harder, before reaching an empirical “maximum hardness” (at least with respect to these experiments) where further increases in \(\sigma _{\textsf{pk}}\) appear to give no extra security.
+ When running BKZ one encounters shorter vectors as \(\beta \) grows. In a random lattice of unit volume one expects to encounter vectors of length \(\delta _\beta ^{d - 1} \in \varTheta (d)\) when \(\beta = d/2 + o(d)\) , but for \(\mathbb {Z}^d\) this is also the moment that a vector of length 1 is found. In fact, the model of [ 10 ] predicts that we suddenly jump from finding vectors of length \(\ell _0 = \varTheta (d)\) to finding a shortest vector of length 1. This threshold behaviour was observed and discussed in [ 7 , Sec. 6.2]. In our notation the authors observe the threshold effect once vectors of length approximately \(\sqrt{d} / 2\) are discovered. Our model and experiments suggest the threshold length is \(\varTheta (d)\) but with a constant smaller than 1. We verified this behaviour for \(\mathbb {Z}^d\) experimentally. In Fig. 5 we plot \(\sigma _\textsf{sec}= \ell _0 / \sqrt{d}\) where \(\ell _0\) is the length of the shortest basis vector after the penultimate tour concludes.
+ We see that for large enough dimensions the behaviour matches the unusual-SVP predictions, and we obtain \(\sigma _\textsf{sec}= \varTheta (\sqrt{d})\) . For Table 2 we take \(\sigma _\textsf{sec}\) as the output from the prediction of [ 10 ]. We assume the value \(\sigma _\textsf{sec}\) represents a lower bound for \(\sigma _{\textsf{pk}}\) such that our public forms exhibit maximum hardness. In practice we take \(\sigma _{\textsf{pk}}> \sigma _\textsf{sec}\) and reject keys where the length of \({(f, g)}^\textsf{T}\) is shorter than \(\ell _0\) . If we allow shorter \({(f, g)}^\textsf{T}\) then the public key may give information to an adversary that she would not have unless she had already recovered the secret key.
+ We note that the prediction of [ 10 ] in Fig. 5 is inaccurate for \(d \le 180\) , similarly (but more noticeably) to Fig. 4 . One can improve the accuracy of estimates for these dimensions by using the geometric series assumption, and performing several tours so that basis profiles match it, for small blocksizes (say up to \(\beta = 20\) ). Since our estimates converge in the range of feasible experiments, we choose simplicity instead.
+ Note that even if the statistical arguments of Sect. 4.1 allow it, we cannot take \(\sigma _\textsf{sign}< \sigma _\textsf{sec}/ 2\) . Indeed, \(2 \cdot (\frac{1}{2} \textbf{h} - \textbf{s}) \in \mathbb {Z}^{2n}\) and if \(\sigma _\textsf{sign}< \sigma _\textsf{sec}/ 2\) then \(\left\| 2 \cdot (\frac{1}{2} \textbf{h} - \textbf{s})\right\| _{\textbf{Q}} = 2\left\| \textbf{x}\right\| \approx 2\sigma _\textsf{sign}\sqrt{d} < \sigma _\textsf{sec}\sqrt{d}\) . Therefore, doubling a public quantity given by a signature may describe a shorter lattice vector than those seen just before secret key recovery.
+ Fig. 4. 
+ Blocksize required to recover a shortest vector via lattice reduction as a function of dimension d .
+ Full size image 
+ Fig. 5. 
+ Shortest basis vector length before the recovery of a length one vector, given in terms of \(\sigma _\textsf{sec}\) .
+ Full size image 
+ 4.3 Signature Forgery
+ Strong Forgery. We consider the general problem of forging a signature for some unsigned message. Specifically, given a target \(\frac{1}{2}\textbf{h}\) for some \(\textbf{h} \in {\{0, 1\}}^{2n}\) , return an \(\textbf{s} \in \mathbb {Z}^{2n}\) such that \(\left\| \frac{1}{2} \textbf{h} - \textbf{s}\right\| _{\textbf{Q}} \le \sigma _\textsf{ver}\sqrt{d}\) . We use the heuristic that solving such an approximate CVP instance is at least as hard as solving an approximate SVP instance with the same approximation factor over the same lattice. we determine the expected blocksize \(\beta \) using the BKZ simulator [ 10 ] such that our first basis vector has norm less than \(\sigma _\textsf{ver}\sqrt{d}\) , and report it as \(\beta _{\text {forge}}\) in Table 2 . Note that since we use the BKZ simulator of [ 10 ] to estimate both \(\beta _{\text {key}}\) and \(\beta _{\text {forge}}\) , if \(\sigma _\textsf{ver}= \sigma _\textsf{sec}\) then \(\beta _{\text {key}} = \beta _{\text {forge}}\) . Our approach mandates that \(\sigma _\textsf{ver}\le \sigma _\textsf{sec}\) . We make this design decision because in our model it means an adversary should not be able to produce a strong forgery unless the secret key is recovered. Indeed, when \(\sigma _\textsf{ver}\le \sigma _\textsf{sec}\) our assumption on approximate CVP says forging a signature is as hard as finding a vector as short as those found just before key recovery.
+ Weak Forgery. We consider a weak forgery attack consisting of adding a short lattice vector to an existing signature for some message, and hoping that it remains a valid signature for the same message. This vector might come from the public key, or from lattice reduction effort on it. Its length is assumed to be at least \(\ell _0 = \sigma _\textsf{sec}\cdot \sqrt{d}\) , see Sect. 4.2 . We give arbitrarily many such length \(\ell _0\) vectors to the adversary for free. We estimate the probability the attack succeeds, i.e. that \(\left\| \textbf{x} + \textbf{v}\right\| ^2 \le d \cdot \sigma _\textsf{ver}^2\) for \(\textbf{x} \leftarrow D_{\mathbb {Z}^{2n}, \sigma _\textsf{sign}}\) and \(\textbf{v}\) of length \(\ell _0\) . Footnote 4 If \(\textbf{x}\) were sampled from a spherical continuous Gaussian, then considering any such \(\textbf{v}\) would give the same distribution of squared lengths. We examine the distribution of \(\left\| \textbf{x} + \textbf{v}\right\| ^2\) for two “extremal” choices of \(\textbf{v}\) ; the first has all its weight in one coordinate, \(\textbf{v} = (\lfloor \ell _0 \rfloor , 0, \dots , 0)\) , and the second is as balanced as possible, e.g. \(\textbf{v} = (1, \dots , 1, 2, \dots , 2)\) for \(\left\| \textbf{v}\right\| = \lfloor \ell _0 \rfloor \) . Note that the distribution of \(\left\| \textbf{x} + \textbf{v}\right\| ^2\) is invariant under signed permutations of \(\textbf{v}\) . We report our estimate for the success probability of this attack as \(\Pr [\) weak forgery \(]\) in Table 2 .
+ This attack implies the requirement \(\sigma _\textsf{ver}^2 < \sigma _\textsf{sec}^2 + \sigma _\textsf{sign}^2\) . Even if a vector from a reduced public key is orthogonal to a given signature, then if \(\sigma _\textsf{ver}^2 \ge \sigma _\textsf{sec}^2 + \sigma _\textsf{sign}^2\) adding it will likely be sufficient for a weak forgery.
+ Comparison with Falcon . Falcon uses a different cryptanalytic model to determine the blocksizes reported in Table 2 . Our model makes use of recent improvements [ 10 ] and enjoys the experimental evidence above. The unusually short vectors in \(\mathbb {Z}^d\) are a factor about 1.17 shorter than the NTRU lattice of Falcon , after appropriate renormalisation, and thus key recovery for Hawk will be slightly easier than Falcon in either model. On the other hand, our verification bound \(\sigma _\textsf{ver}\) is a factor about 1.15 ( Hawk -512) to 1.06 ( Hawk -1024) shorter than Falcon after renormalisation, and thus obtaining strong forgeries is slightly harder than in Falcon in either model. In both Hawk -512 and Falcon -512 key recovery is harder than signature forgery, and thus hardening the latter, as we do, gives a slightly more secure scheme overall. For Hawk -1024 and Falcon -1024 key recovery is easier than signature forgery, and in the Falcon model we obtain a slightly less secure scheme overall. See Appendix D of the full version [ 16 ] for more detail on Falcon ’s security methodology, and a comparison to Hawk under it. We also argue there that part of the key recovery methodology of Falcon is overconservative.
+ 5 Parameters and Performance
+ In Table 2 we list parameters and the output of our concrete cryptanalysis for Hawk . Footnote 5 Section 5.1 explains how these parameters were chosen. We explain the encoding used for public keys and signatures, and the simple encoding used for secret keys, in Sect. 5.2 . In Sect. 5.3 we explain the design choices made in our constant-time implementation of Hawk , written in C. Finally, Sect. 5.4 contains the details behind Table 1 . More details can be found in Appendix C of the full version [ 16 ].
+ 5.1 Parameter Selection
+ In Hawk we set \(\textsf{saltlen}= \lambda + \log _2 q_s\) , where \(q_s = 2^{64}\) is the limit on the signature transcript size. The probability of a hash collision is then less than \(q_s \cdot 2^{-\lambda }\) [ 32 , Section 2.2.2]. Allowing \(\textsf{saltlen}\) to depend on \(\lambda \) implies one must know \(\lambda \) before computing \(\textsf{H}(\textsf {m}\Vert \textsf {r})\) , which is commonly the case. For simplicity Falcon choose a fixed salt length of 320 bits. This is not optimal for \(\lambda = 128\) . Here Hawk -512 saves 16 bytes on signatures, though this saving is also available to Falcon -512.
+ The value of \(\sigma _{\textsf{pk}}\) for Hawk -512 listed in Table 2 is such that the probability of \(\left\| (f, g) \right\| ^2 > \sigma _\textsf{sec}^2 \cdot 2n\) is greater than \(99.5\%\) for \(f, g\) both with odd algebraic norm and sampled as in \(\textsf{KGen}\) . For Hawk -1024, the probability that \(\left\| (f, g) \right\| ^2 > \sigma _\textsf{sec}^2 \cdot 2n\) holds for similar f , g is greater than \(80\%\) .
+ There are two failures that may occur during signing in Hawk . Firstly, \(\left\| \textbf{x}\right\| ^2\) may be too large. Secondly, ( 2 ) may be violated, i.e. decompressing \(\textsf{sig}= (\textsf {r}, s_1)\) may return \(s_0' \ne s_0\) , the original first component of the signature. We choose parameters \(\sigma _\textsf{ver}\) and \(\nu _\textsf{dec}\) to make such failures unlikely.
+ For Hawk -512, \(\textbf{x}\) is too large with a probability of around \(2^{-22}\) , determined by convolving the necessary distributions together. Footnote 6 To obtain a strict upper bound on this probability one can use a looser tail bound analysis via Lemma 2 and Lemma 3 , with \(\varepsilon = 1 / \sqrt{q_s \lambda }\) and \(\tau = \sigma _\textsf{ver}/ \sigma _\textsf{sign}\) , which gives \(2^{-17}\) . Similarly for Hawk -1024, \(\textbf{x}\) is too large with a probability of around \(2^{-128}\) and the tail bound gives a probability of at most \(2^{-121}\) .
+ Given a fixed secret key \(\textsf{sk}= \textbf{B}\) , we provide a heuristic upper bound on the probability of decompression ( 1 ) giving \(s_0' \ne s_0\) , which is upper bounded by the probability that ( 2 ) does not hold. This also upper bounds the probability a compressed signature is correct although \(s_0 \ne s_0'\) . Heuristically, we assume that \(x_0, x_1\) are independently sampled from a normal distribution on \(\mathbb {R}^n\) with mean 0 and standard deviation \(\sigma _\textsf{sign}\) . Following Sect. 3.2 the decompression succeeds if \(\frac{ f^* x_0 + g^* x_1}{q_{00}} \in {(-\frac{1}{2}, \frac{1}{2})}^n\) . Since \(\textbf{B}\) is fixed, each coefficient is normally distributed with mean 0 and variance \( \left\| \left( f^* / q_{00}, g^* / q_{00} \right) \right\| ^2 \cdot \sigma _\textsf{sign}^2 = \langle 1, q_{00}^{-1} \rangle \cdot \sigma _\textsf{sign}^2, \) using ( 3 ). Hence the probability that one of the n coefficients is not in the interval \((-\frac{1}{2}, \frac{1}{2})\) is \( \textrm{erfc}\!\left( \frac{1}{2} / \left( {\sqrt{2 \cdot \langle 1, 1/q_{00}} \rangle } \cdot \sigma _\textsf{sign}\right) \right) , \) where \(\textrm{erfc}\) is the complementary error function. By a union bound, the probability that decompression fails is heuristically bounded from above by \(n \cdot \textrm{erfc}\!\left( 1/(\sqrt{8 \cdot \langle 1, 1/q_{00}} \rangle \cdot \sigma _\textsf{sign}) \right) \) . By rejecting keys for which \(\langle 1, q_{00}^{-1} \rangle \ge \nu _\textsf{dec}\) , decompression fails for any \(\textbf{B}\) heuristically with probability at most \(n \cdot \textrm{erfc}\!\left( 1 / \left( \sqrt{8 \nu _\textsf{dec}} \cdot \sigma _\textsf{sign}\right) \right) \) .
+ Taking \(\nu _\textsf{dec}= 1/1000\) in Hawk -512 this upper bound is \(2^{-105}\) . This condition on ( f , g ) in \(\textsf{KGen}\) fails in about \(9\%\) of cases. We empirically determined this by sampling f and g with odd algebraic norm \(100,\!000\) times. Combining this with the small probability that \(\left\| (f,g)\right\| \) is too small, one can efficiently sample ( f , g ) until all requirements, before TowerSolveI is invoked, are met.
+ In Hawk -1024 we take \(\nu _\textsf{dec}= 1/3000\) and decompression fails on a signature with probability less than \(2^{-315}\) for a key satisfying \(\langle 1, q_{00}^{-1} \rangle < \nu _\textsf{dec}\) . This condition fails in about \(0.9\%\) of the cases during sampling of ( f , g ) inside \(\textsf{KGen}\) .
+ Parametrisations for formal reductions. The parameters above are determined by concrete cryptanalysis and do not follow our formal reductions. In Sect. 6 we give a worst case to average case reduction for \(\textsf{smLIP}\) , and in Appendix A of the full version [ 16 ] show how it applies to the \(\textsf{KGen}\) of Hawk . For this reduction to be efficient \(\sigma _{\textsf{pk}}\) must grow exponentially in \(n\) . We discuss this in final paragraph of Sect. 6 . In Appendix B of the full version [ 16 ] we reduce the strong signature forgery security of Hawk ’s design to \(\textsf{omSVP}\) . To ensure the parametrisation of the \(\textsf{omSVP}\) problem we reduce to is not easy we require \(\sigma _\textsf{ver}< \sqrt{2} \sigma _\textsf{sign}\) and \(2\sigma _\textsf{sign}< \sigma _{\textsf{pk}}\) . The existence of plausibly hard parametrisations of \(\textsf{omSVP}\) encourages us that there is no inherent flaw in our design. We take \(\sigma _{\textsf{pk}}\) smaller than this requirement and discuss this further in Appendix B of the full version [ 16 ].
+ 5.2 Encoding
+ In Hawk both the secret key and \(\textbf{x}\) in \(\textsf{Sign}\) are sampled from a discrete Gaussian. As a consequence, the coefficients of the public key and the signature roughly follow a normal distribution. Therefore, it is beneficial to use the Golomb–Rice coding [ 21 ]. This encoding is used for the signatures in Falcon [ 32 ].
+ For the coding, we use an altered absolute value \(\left|\,\cdot \, \right|' :\mathbb {Z}\rightarrow [0, \infty ),\, x \mapsto x\) for \(x \ge 0\) and \(x \mapsto -x - 1\) for \(x < 0\) . The map that sends x to its sign and \(\left|x \right|'\) gives a bijection \(\mathbb {Z}\rightarrow \!\!\left\{ 0,1\right\} \times \mathbb {Z}_{\ge 0}\) . Given a quantity that is sampled from a discrete Gaussian distribution with (an above smoothing) parameter \(\sigma \) , take an integer k close to \(\log _2(\sigma )\) . To encode a value \(x \in \mathbb {Z}\) , first output the sign of x and the lowest k bits of \(\left|x \right|'\) in binary. Then output \(\lfloor \left|x \right|' / 2^k \rfloor \) in unary, i.e. \(\lfloor \left|x \right|' / 2^k \rfloor \) zeros followed by a one. Note that Falcon uses \(\left|\,\cdot \, \right|\) where we use \(\left|\,\cdot \, \right|'\) , but their decoding fails when negative zero is encountered to ensure unique encodings [ 32 , Section 3.11.2]. An advantage of this altered absolute value is that it sometimes saves one bit and is easy to implement: \(\left|\texttt{x} \right|'\) is the XOR of x and -(x > > 15) when x has 16 bits.
+ Table 2. Parameter sets and their estimated security are given. The dimension, bit security and transcript size are used to determine \(\sigma _\textsf{sign}\) . Other standard deviations are determined in Sect. 4 . We then estimate the probability that a signature fails for being too long. The estimated required blocksizes \(\beta \) for BKZ reduction to achieve key recovery and signature forgery are then given. Finally, we give the estimated probability of finding a weak forgery via the attack in Sect. 4.3 . Full size table 
+ We use the Golomb–Rice coding on \(\textsf{pk}\) and \(s_1\) . In particular, for \(\textsf{pk}\) the coefficients of \(q_{01}\) and coefficients 1 up to and including \(n/2 - 1\) of \(q_{00}\) are encoded, with \(k = 9\) and \(k = 5\) respectively for Hawk -512 and \(k = 10\) and \(k = 6\) for Hawk -1024. The constant coefficient of \(q_{00}\) is output with 16 bits as its size is much larger than the other coefficients. The second half of \(q_{00}\) can be deduced from its self-adjointedness. For \(s_1\) we use \(k = 8\) and \(k = 9\) in our implementation for Hawk -512 and Hawk -1024 respectively.
+ For the secret key, we note the sampler in our implementation of Hawk -512 generates coefficients for f and g with an absolute value at most \(13 < 2^4\) , we encode these with 5 bits, one of which is the sign. For the remaining polynomial F of the secret key, we encode with one byte per coefficient (recall G can be reconstructed). We use this simple encoding and decoding for our secret key as it is constant-time. Hawk -1024 requires \(6\) bits for coefficients of \(f\) and \(g\) since the sampler generates values of absolute value at most \(18 < 2^5\) .
+ 5.3 Implementation Details
+ We implemented Hawk -512 and Hawk -1024 in the C programming language, together with an AVX2 optimised implementation. Due to the many algorithmic similarities between Hawk and Falcon , we were able to reuse a significant portion of the public implementation of Falcon . The code for key generation and signing is isochronous; all is constant-time except the encoding of the public quantities \(\textsf{pk}\) and \(\textsf{sig}\) . Verification is trivially isochronous as it only uses public information.
+ Babai reduction. In \(\textsf{KGen}\) we perform another reduction step to make \({(F, G)}^\textsf{T}\) smaller than the output of TowerSolveI . TowerSolveI returns an element \({(F, G)}^\textsf{T}\) whose projection onto the module lattice \(M = {(f, g)}^\textsf{T}\cdot R\) , i.e. the rank \(n\) real lattice with basis \(\textbf{C} = \textsf{rot}({(f, g)}^\textsf{T})\) , lies in the fundamental parallelepiped defined by \(\textbf{C}\) . If this projection is uniformly distributed here, the expectation of its squared norm is \(\frac{n}{12} \cdot 2n \sigma _{\textsf{pk}}^2\) . However, line 6 in Algorithm 1 implies the projection of \({(F, G)}^\textsf{T}\) onto M lies in the fundamental domain generated by the Gram–Schmidt orthogonalisation of the rotations of \({(f, g)}^\textsf{T}\) in bit reversed order. By [ 31 , Lemma 6.9], the \(i^\textrm{th}\) vector has an expected norm of \(\sqrt{\frac{2n + 1 - i}{2n}} \cdot \left\| (f,g)\right\| \) for \(i \in [n]\) . Therefore, the expected squared norm of a point sampled uniformly from this fundamental domain will be
+ $$ \frac{1}{12} \cdot \frac{(3n + 1) n/2}{2n} \cdot 2n \sigma _{\textsf{pk}}^2 = \frac{3n + 1}{48} \cdot 2n\sigma _{\textsf{pk}}^2 \le \frac{n}{12} \cdot 2n\sigma _{\textsf{pk}}^2. $$ 
+ We observe that the squared norm of ( F , G ) is reduced by a factor of 4/3 by line 6 of Algorithm 1. This shrinks the Hawk -512 public key size from 1027 bytes on average to 1006.
+ Sampling and pseudorandomness. We use the SHAKE256 extendable output function to seed a pseudorandom number generator (PRNG) based on ChaCha20 during sampling in \(\textsf{KGen}\) and \(\textsf{Sign}\) . As the Gaussian parameters used in the scheme are fixed, DGS can be performed efficiently with precomputed probability tables and this PRNG. \(\textsf{KGen}\) uses a sampler that requires 64 bits of randomness. For sampling in \(\textsf{Sign}\) we implement DGS for \(\mathbb {Z}+ \frac{1}{2} t\) with \(t \in \!\!\left\{ 0, 1\right\} \) that is constant-time over input t and that uses 80 bits of randomness, sufficient for Sect. 4.1 . This sampler uses a reverse cumulative distribution table scaled by a factor of \(2^{78}\) similar to [ 32 , Section 3.9.3]. Almost half of the time of \(\textsf{Sign}\) is spent on sampling.
+ Fast polynomial arithmetic. We want all computations to be performed in time \(O(n \log n)\) . Addition of two polynomials in \(R = \mathbb {Z}[X] / (X^n + 1)\) is in \(O(n)\) , but naïve multiplication in R requires \(O(n^2)\) integer multiplications. There are two ways to achieve \(O(n \log n)\) via the specific structure of the used number ring. First, one can use the fast Fourier transform ( fft ) to perform a multiplication in \(O(n \log n)\) . Alternatively, one can perform multiplications with the number theoretic transform ntt , which works with a (sufficiently large) prime modulus \(p \equiv 1 \pmod {2n}\) and an element \(\omega \in \mathbb {F}_p^\times \) of order 2 n . Then, as \(\mathbb {F}_{p}^\times \) is a cyclic group of order \(p-1\) the ntt computes \(f(\omega ^i) \in R\) for all \(i \in {(\mathbb {Z}/2n\mathbb {Z})}^{\times }\) in time \(O(n \log n)\) . When polynomials are transformed with the fft or ntt , multiplication is coefficientwise. We only use ntt in the reference implementation. Multiplications in \(R\) could also be implemented with Karatsuba or Toom–Cook style multiplication. For certain applications such as masking this may have comparable performance for the given parameters. We leave the trade-off between masking techniques and alternative multiplication methods as future work.
+ For the ntt , multiplying two polynomials a ( X ), b ( X ) requires p to be twice larger than the absolute value of any coefficient of a ( X ), b ( X ) or \(a(X) \cdot b(X)\) . This allows one to recover the correct result in \(\mathbb {Z}\) via the inverse transformation. In Hawk -512 and Hawk -1024, \(p = 12289\) is sufficient for signing. In the reference implementation we use \(p = 2^{16} + 1\) since this Fermat prime allows a faster multiplication procedure than using Montgomery reduction with \(p = 12289\) . Signing using \(p = 2^{16} + 1\) is \(17\%\) faster than using \(p = 12289\) . If one wants to reduce memory usage from 15 kB to 8 kB for Hawk -512, one can safely use the prime \(p = 18433\) such that values fit in the 16 bits instead of 32.
+ By demanding coefficients of \(\textbf{s}\) and \(\textbf{Q}\) are within 6 standard deviations of their means, we can bound the integer \(\left\| \textbf{h} - 2\textbf{s} \right\| _{\textbf{Q}}\) by a product of two 31 bit primes. Hence, in the reference implementation of \(\textsf{Vf}\) , we can compute the norm of a signature by computing it with the ntt modulo these two primes.
+ The fft in our implementation uses double precision floating-point numbers ( double ). When a processor has a floating-point unit and AVX2 support, this fft is much faster than the ntt , but also requires more RAM.
+ Divisions and signature decompression. During decoding we require a polynomial division in \(\mathbb {K}\) to recover \(G = (1 + gF) / f\) and \(q_{11} = (1 + q_{10} q_{01}) / q_{00}\) . Since these exact divisions have output in R , they can be computed with either the fft or ntt , by performing a division coefficientwise in the transformed domain. In \(\textsf{KGen}\) , it should be checked that all ntt coefficients of f and \(q_{00}\) are nonzero.
+ The signature decompression requires a division with rounding to the closest integral point in R , which can be done efficiently with the fft . One can do this with fixed-point arithmetic: it is highly unlikely that the numerical error yields an incorrect rounding. Especially, when we require that the quantity in ( 2 ) has to be in \({(-0.49, 0.49)}^n\) , an absolute error of 0.01 is tolerated.
+ Failure checks. By default we catch invalid signatures before they are issued. The first failure check is line 5 of Algorithm 2. A decompression may also output an incorrect \(s_0' \ne s_0\) . To catch this we could check with fft if ( 2 ) holds, and restart if not. We remove this decompression check, because it is extremely unlikely that it restarts over the lifetime of a key (see Sect. 5.1 ).
+ Omitting the first check might be necessary when implementing Hawk as a circuit inside an FHE scheme, where while loops are impractical. This comes at the cost of a rare but non negligible probability (see Sect. 5.1 ) of an invalid signature, which might be mitigated by reparametrising the scheme.
+ In contrast to Falcon , we sample a new salt whenever \(\textsf{Sign}\) restarts as we do not see how reusing the same target can be made compatible with the security argument of [ 19 ]. Reusing the salt may lead to a statistical leak for Falcon , though it may be hard to exploit as failures in signing are rare. Nevertheless, we choose to be cautious when it comes to statistical leaks.
+ 5.4 Performance
+ We report on the performance of our implementation of Hawk -512 and compare it to that of Falcon -512 in Table 1 . Hawk was compiled with the gcc compiler (version 12.1.0) and compilation flag -O2 (and -mavx2 for AVX2), as -O3 actually made the performance worse. The code for Falcon was taken from the ‘Extra’ folder in the Round 3 submission package https://falcon-sign.info/falcon-round3.zip , and was compiled with the same gcc but had compilation flags -O3 -march=native .
+ Memory usage. The reference implementation of Hawk -512 uses 24kB, 15kB and 18kB of RAM for \(\textsf{KGen}\) , \(\textsf{Sign}\) and \(\textsf{Vf}\) respectively, versus 16kB, 40kB and 4kB for Falcon -512 respectively. Hawk requires more RAM for \(\textsf{KGen}\) compared to Falcon to execute line 6 of Algorithm 1. RAM usage of Falcon ’s KeyGen is more than reported on https://falcon-sign.info as we took the RAM usage of the API functions, which takes sizes of decoded keys into account. The AVX2 optimised implementation of Hawk requires 27kB and 24kB for \(\textsf{Sign}\) and \(\textsf{Vf}\) respectively, prioritising speed over memory usage. For Hawk -1024 and Falcon -1024 memory usage roughly doubles.
+ Table 3. Performance of dynamic signing for Falcon and Hawk on same PC with same compilation flags as in Table 1 . Full size table 
+ Batched vs. dynamic signing. For consistency with the Falcon report [ 32 ], Table 1 reports signing speeds for batched usage, that is, after some precomputation expanding the secret key (called expand_seckey ). If one needs to start from the secret key without expanding it, the performance of Falcon is significantly affected while the precomputation is much lighter for Hawk . The timings for dynamic signing are given in Table 3 .
+ 6 Module LIP Self Reduction
+ In this section we give a worst to average case reduction for the search module LIP problem, which underlies secret key recovery in Hawk . The average case distribution we give does not match Algorithm 1 exactly, as it does not include some conditions which may cause a restart. We also replace TowerSolveI , which ‘completes’ \(f\) and \(g\) into a basis with determinant one via \(F\) and \(G\) , with HermiteSolve . HermiteSolve fails if and only if it is impossible to complete a particular \(f, g\) . We show that the distribution of public keys output by Algorithm 1 after the above changes enjoys a worst to average case reduction. In Appendix A of the full version [ 16 ] we discuss the unaltered public key distribution of Hawk and show that the reduction is still applicable to Hawk .
+ Throughout we are concerned with asymptotic security, in contrast to the main body of the paper where we find efficient parameters that are supported by concrete cryptanalysis. In particular, the choice of \(\sigma _{\textsf{pk}}\) required to make the reduction efficient is larger than is chosen in our parametrisations for Hawk .
+ 6.1 Module Lattice Isomorphism Problem
+ Here we introduce a generalisation of the Lattice Isomorphism Problem (LIP) to module lattices. Given the Hermitian inner product, the correct generalisation of orthonormal transformations for the module version is to that of unitary matrices. To avoid confusion with \(\textbf{U}\) , which is often used for \(\textbf{U} \in \text {GL}_{\ell }(\mathcal {O}_{\mathbb {K}})\) in lattice based cryptography, we will use \(\textbf{O} \in \text {U}_{\ell }(\mathbb {K}_\mathbb {R}) = \{\textbf{O} \in \mathbb {K}_\mathbb {R}^{\ell \times \ell } :\textbf{O}^* \cdot \textbf{O} = \textbf{I}_\ell (\mathbb {K})\}\) for unitary matrices.
+ Definition 6 (Module Lattice Isomorphism Problem)
+ Given two \(\mathcal {O}_{\mathbb {K}}\) -modules \(M, M' \subset \mathbb {K}^\ell \) find \(\textbf{O} \in \text {U}_{\ell }(\mathbb {K}_\mathbb {R})\) such that \(\textbf{O} \cdot M = \{\textbf{O} \cdot m :m \in M\} = M'\) .
+ Moving to Hermitian forms, the natural translation becomes equivalence under the action of \(\text {GL}_{\ell }(\mathcal {O}_{\mathbb {K}})\) . However, for simplicity we restrict ourselves to equivalence under the action of \(\text {SL}_{\ell }(\mathcal {O}_{\mathbb {K}})\) , and we denote the equivalence class by \({[\textbf{Q}]}_{\text {sl}} = \{\textbf{U}^* \cdot \textbf{Q} \cdot \textbf{U} :\textbf{U} \in \text {SL}_{2}(\mathcal {O}_{\mathbb {K}})\}\) . Throughout we implicitly restrict to \(\mathbb {K}\) that are CM fields, e.g. all cyclotomic fields. Using (generalisations of) the Gentry–Szydlo algorithm [ 20 , 23 , 24 ], solving LIP under both actions is equivalent for such fields. We can now define the worst case module LIP variant. Note that our worst case and average case problems are within a particular class.
+ Definition 7
+ (Worst case \(\textsf{smLIP}\) ). Given \(\mathbb {K}\) and \(\textbf{Q} \in \mathcal {H}_{\ell }^{>0}(\mathbb {K})\) an instance of \(\textsf{wc}{-}\textsf{smLIP}^{\textbf{Q}}_{\mathbb {K}, \ell }\) , the worst case search module Lattice Isomorphism Problem, is given by \(\textbf{Q}\) and any \(\textbf{Q}' \in {[\textbf{Q}]}_{\text {sl}}\) . A solution is \(\textbf{U} \in \text {SL}_{\ell }(\mathcal {O}_{\mathbb {K}})\) such that \(\textbf{Q}' = \textbf{U}^* \textbf{Q} \textbf{U}\) .
+ We now define an average case version of \(\textsf{smLIP}\) relevant to \(\textsc {Hawk}\) . It is less general than the worst case version in that we implicitly fix \(\ell = 2\) and consider only power of two cyclotomics with conductor \(m = 2^\kappa = 2n\) for \(\mathbb {K}\) . We define our average case distribution for any class \({[\textbf{Q}]}_{\text {sl}}\) , but note that the average case distribution over \({[\textbf{I}_2(\mathbb {K})]}_{\text {sl}}\) relates to our key generation in Algorithm 1. Finally, we define our average case distribution \(\textsf{AC}_{\sigma }({[\textbf{Q}]}_{\text {sl}}, \mathbb {K})\) algorithmically, see Algorithm 6. This algorithm takes as input a particular form \(\textbf{Q}\) and a parameter \(\sigma \) that controls an internal discrete Gaussian sampling procedure, and outputs a sample from \({[\textbf{Q}]}_{\text {sl}}\) . One can think of \(\sigma = \sigma _{\textsf{pk}}\) in the case of Hawk .
+ A subroutine of Algorithm 6 must ‘complete’ a vector \({(f, g)}^\textsf{T}\in \mathcal {O}_{\mathbb {K}}^2\) , if possible, into a basis \(\textbf{Y} \in \mathcal {O}_{\mathbb {K}}^{2 \times 2}\) with second column \({(F, G)}^\textsf{T}\) and determinant one. To perform this operation we define a subroutine called HermiteSolve . This is an algorithm that outputs \(\bot \) if and only if the particular vector cannot be completed, and otherwise outputs such a completion.
+ We also define a procedure Reduce with respect to the form \(\textbf{Q}\) . This is a simpler, but less efficient, version of ffNP used in Algorithm 1. It serves two purposes; from a theoretical perspective it ensures that the distribution is well defined, i.e. that the distribution of the output form is independent of the input form being used to sample, and from a practical perspective it ensures the second column of the completed basis is relatively short.
+ Algorithm 4 uses the Hermite Normal Form over the integers. If there exist \(F, G\) such that \(fG - gF = 1\) in \(\mathcal {O}_{\mathbb {K}}\) , i.e. such that \(\det (\textbf{Y}) = 1\) , then the ideal \((f, g) = \mathcal {O}_{\mathbb {K}}\) , and this is equivalent to the Hermite Normal Form of \((\textsf{rot}(f) \ \textsf{rot}(g))\) being \((\textbf{I}_n(\mathbb {Z}) \ \textbf{0}) \in \mathbb {Z}^{n \times 2n}\) . One can then check that setting \(F, G\) as in Algorithm 4 satisfies \(fG - gF = 1\) . Given \(F, G\) we use Algorithm 5 to find a short, and canonical with respect to \(\textbf{Q}\) , pair \(F_{\textbf{Q}}, G_{\textbf{Q}}\) that also satisfy \(fG_{\textbf{Q}} - gF_{\textbf{Q}} = 1\) . Note that in Algorithm 5 we require a rounding function that partitions \(\mathbb {R}\) , i.e. \(\lceil \,\cdot \,\rfloor :\mathbb {R}\rightarrow \mathbb {Z}\) that rounds \(a + 1 / 2\) to \(a + 1\) so the preimage of integer \(a\) is \([a - 1/2, a+ 1/2)\) . This rounding is applied coefficientwise.
+ The following lemma ensures that a sample \(\textbf{R} \in {[\textbf{Q}]}_{\text {sl}}\) output by Algorithm 6 only depends on the class \({[\textbf{Q}]}_{\text {sl}}\) , and not on the input representative \(\textbf{Q}\) . As a result the distribution \(\textsf{AC}_{\sigma }({[\textbf{Q}]}_{\text {sl}}, \mathbb {K})\) is well defined. We can then define our average case module LIP.
+ Lemma 4
+ For any power of two cyclotomic \(\mathbb {K}\) , \(\textbf{Q} \in \mathcal {H}_{2}^{>0}(\mathbb {K})\) , \(\textbf{Q}' \in {[\textbf{Q}]}_{\text {sl}}\) and \(\sigma > 0\) the distributions of \((\textbf{R},\cdot ) \leftarrow \texttt{ac}_\sigma \left( \textbf{Q}, \mathbb {K}\right) \) and \((\mathbf {R'}, \cdot ) \leftarrow \texttt{ac}_\sigma \left( \mathbf {Q'}, \mathbb {K}\right) \) are equal.
+ Proof
+ For \(\textbf{Q}' \in {[\textbf{Q}]}_{\text {sl}}\) there exists a \(\textbf{U} \in \text {SL}_{2}(\mathcal {O}_{\mathbb {K}})\) such that \(\textbf{Q}' = \textbf{U}^* \cdot \textbf{Q} \cdot \textbf{U}\) . It is sufficient to show that for any \(\textbf{Y}\) created during \(\texttt{ac}_\sigma ({\textbf{Q}}, \mathbb {K})\) , \(\textbf{Y}' = \textbf{U}^{-1} \cdot \textbf{Y}\) is created within \(\texttt{ac}_\sigma (\textbf{Q}', \mathbb {K})\) with the same probability. Having shown this, since \(\textbf{Y}^* \cdot \textbf{Q} \cdot \textbf{Y} = {(\textbf{Y}')}^* \cdot \textbf{Q}' \cdot \textbf{Y}'\) , the two distributions are equal. Firstly, letting \(\textbf{y}_1' = \textbf{U}^{-1} \cdot \textbf{y}_1\) we see that \(\rho _{\textbf{Q}', \sigma }(\textbf{y}_1') = \rho _{\textbf{Q}, \sigma }(\textbf{y}_1)\) . Given that the normalisation constant for a given \(\sigma \) will be equal over all forms in \([\textbf{Q}]\) , the probability of sampling \(\textbf{y}_1' \leftarrow D_{\textbf{Q}', \sigma }\) is equal to the probability of sampling \(\textbf{y}_1 \leftarrow D_{\textbf{Q}, \sigma }\) .
+ We must now show that, after completing \(\textbf{y}_1'\) to \(\textbf{y}_2'\) via Algorithm 4 and then reducing it with respect to \(\textbf{y}_1'\) and \(\textbf{Q}'\) using Algorithm 5, we have \(\textbf{y}_2' = \textbf{U}^{-1} \cdot \textbf{y}_2\) . This is precisely the statement that \(\textbf{Y}' = \textbf{U}^{-1} \cdot \textbf{Y}\) . Note that Algorithm 4 finds a solution if one exists. Since \(\textbf{U}^{-1} \cdot \textbf{y}_2\) is such a solution, Algorithm 4 succeeds.
+ We parse \(\textbf{y}_1' = {(f' \ g')}^\textsf{T}\) and \(\textbf{y}_2' = {(F' \ G')}^\textsf{T}\) so that \(f'G' - g'F' = 1\) . For fixed \((f', g')\) , any \(\tilde{F}, \tilde{G}\) such that \(f'\tilde{G} - g'\tilde{F} = 1\) are of the form \(\tilde{F} = F' + \lambda \cdot f'\) , \(\tilde{G} = G' + \lambda \cdot g'\) for some \(\lambda \in \mathcal {O}_{\mathbb {K}}\) . For example, one has
+ $$\begin{aligned} f' \cdot (G' - \tilde{G}) = g' \cdot (F' - \tilde{F})&\Rightarrow G' - \tilde{G} = g' \cdot \left( G' \cdot (F' - \tilde{F}) - F' \cdot (G' - \tilde{G})\right) \\&\Rightarrow \lambda = {-}\left( G' \cdot (F' - \tilde{F}) - F' \cdot (G' - \tilde{G})\right) , \end{aligned}$$ 
+ with the same \(\lambda \) for the \(F' - \tilde{F}\) case. If we let \(\tilde{\textbf{y}} = \textbf{U}^{-1} \cdot \textbf{y}_2\) it is therefore enough to show that \(\tilde{\textbf{y}}\) is the unique reduced completion of \(\textbf{y}_1'\) into \(\textbf{Y}' \in \text {SL}_{2}(\mathcal {O}_{\mathbb {K}})\) , i.e. \(\textbf{y}_2'\) . We have
+ $$ \left\lceil \frac{{\textbf{y}_1'^*} \cdot \textbf{Q}' \cdot {\tilde{\textbf{y}}}}{{\textbf{y}_1'^*} \cdot \textbf{Q}' \cdot {\textbf{y}_1'}}\right\rfloor = \left\lceil \frac{{{(\textbf{U}^{-1} \cdot \textbf{y}_1)}^*} \cdot \textbf{Q}' \cdot {(\textbf{U}^{-1} \cdot \textbf{y}_2)}}{{{(\textbf{U}^{-1} \cdot \textbf{y}_1)}^*} \cdot \textbf{Q}' \cdot {{(\textbf{U}^{-1} \cdot \textbf{y}_1)}}}\right\rfloor = \left\lceil \frac{{\textbf{y}_1^*} \cdot \textbf{Q} \cdot {\textbf{y}_2}}{{\textbf{y}_1^*} \cdot \textbf{Q} \cdot {\textbf{y}_1}}\right\rfloor = 0, $$ 
+ since \(\textbf{y}_2\) is reduced with respect to \(\textbf{y}_1\) and \(\textbf{Q}\) by the construction of \(\textbf{Y}\) in \(\texttt{ac}_s(\textbf{Q}, \mathbb {K})\) . Therefore \(\tilde{\textbf{y}}\) is reduced with respect to \(\textbf{y}_1'\) and \(\textbf{Q}'\) .
+ Definition 8
+ (Average case \(\textsf{smLIP}\) ). Given some power of two cyclotomic \(\mathbb {K}\) and \(\textbf{Q} \in \mathcal {H}_{2}^{>0}(\mathbb {K})\) an instance of \(\textsf{ac}{-}\textsf{smLIP}^{\textbf{Q}}_{\mathbb {K}, \sigma }\) , the average case search module Lattice Isomorphism Problem, is given by \(\textbf{Q}\) and an element \(\textbf{Q}' \in {[\textbf{Q}]}_{\text {sl}}\) sampled from \(\textsf{AC}_{\sigma }({[\textbf{Q}]}_{\text {sl}}, \mathbb {K})\) . A solution is \(\textbf{U} \in \text {SL}_{2}(\mathcal {O}_{\mathbb {K}})\) such that \(\textbf{Q}' = \textbf{U}^* \cdot \textbf{Q} \cdot \textbf{U}\) .
+ We expect the problem to become harder as the parameter \(\sigma \) increases. In fact, following [ 15 ], if \(\sigma \) is large enough we have equivalence with the corresponding worst case problem, assuming that \(\textsf {HermiteSolve}\) does not fail too often.
+ Lemma 5 (Worst case to average case)
+ Given a machine that can solve \(\textsf{ac}{-}\textsf{smLIP}^{\textbf{Q}}_{\mathbb {K}, \sigma }\) in time \(T\) with probability \(\varepsilon > 0\) , for \(\sigma \ge 2^{\varTheta (n)} \cdot \lambda _{2n}([\textsf{rot}(\textbf{Q})])\) , one may solve \(\textsf{wc}{-}\textsf{smLIP}^{\textbf{Q}}_{\mathbb {K}, \ell }\) in expected time \(T + \mathbb {E}_{samples} \cdot \text {poly}(n, \log \sigma )\) with probability \(\varepsilon \) . Here \(\mathbb {E}_{samples}(n,\sigma ) \ge 1\) is the expected number of times \({(f \ g)}^\textsf{T}\) is (re)sampled in Algorithm 6.
+ Proof
+ As input we receive \(\textbf{Q} \in \mathcal {H}_{2}^{>0}(\mathbb {K})\) and some \(\textbf{Q}' \in {[\textbf{Q}]}_{\text {sl}}\) . By first LLL reducing \(\textbf{Q}\) (by considering \(\textsf{rot}(\textbf{Q}) \in \mathbb {Q}^{2n\times 2n}\) ) we can sample efficiently from \(D_{\textbf{Q}, \sigma }\) via Lemma 1 , and thus we can sample \((\mathbf {Q''}, \mathbf {U''}) \leftarrow \texttt{ac}_\sigma \left( \textbf{Q}, \mathbb {K}\right) \) in time \(\mathbb {E}_{samples} \cdot \text {poly}(n, \sigma )\) by Algorithm 6. The sample \(\mathbf {Q''}\) is distributed as \(\textsf{AC}_{\sigma }({[\textbf{Q}]}_{\text {sl}}, \mathbb {K})\) , and we have \(\mathbf {Q''} = \mathbf {U''}^* \textbf{Q} \mathbf {U''}\) . We now have an average case instance between \(\mathbf {Q'}\) and \(\mathbf {Q''}\) , which the machine can solve in time T with probability \(\varepsilon \) . On success we obtain some \(\mathbf {U'}\) such that \(\mathbf {Q''} = \mathbf {U'}^* \mathbf {Q'} \mathbf {U'}\) , and \(\textbf{U} = \mathbf {U''}{(\mathbf {U'})}^{-1}\) gives a solution to the worst case instance, i.e. \(\mathbf {Q'} = \textbf{U}^* \textbf{Q} \textbf{U}\) .
+ Following the same argument as [ 15 , Lem 3.10] we may reduce \(\sigma \) in the reduction at the expense of an additive loss from the cost of stronger lattice reduction. In Appendix A of the full version [ 16 ] we give a heuristic explanation and matching experimental evidence for why \(\textsf {HermiteSolve}\) fails with probability around \(\frac{1}{4}\) , which gives \(\mathbb {E}_{samples} \approx \frac{4}{3}\) , and thus the reduction above is in fact efficient.
+ Notes
+ 1. https://github.com/ludopulles/hawk-aux .
+ 2. See https://github.com/ludopulles/hawk-aux/blob/main/code/hawk.sage .
+ 3. See https://github.com/ludopulles/hawk-aux/blob/main/code/generate_C_tables.sage .
+ 4. See fail_and_forge_probability at https://github.com/ludopulles/hawk-aux/blob/main/code/find_params.sage .
+ 5. See https://github.com/ludopulles/hawk-aux/blob/main/code/find_params.sage .
+ 6. See fail_and_forge_probabilities at https://github.com/ludopulles/hawk-aux/blob/main/code/find_params.sage .
+ References
+ Agrawal, S., Kirshanova, E., Stehle, D., Yadav, A.: Practical, round-optimal lattice-based blind signatures. Cryptology ePrint Archive, Paper 2021/1565 (2021). https://eprint.iacr.org/2021/1565 
+ Agrawal, S., Stehle, D., Yadav, A.: Round-optimal lattice-based threshold signatures, revisited. Cryptology ePrint Archive, Paper 2022/634 (2022). https://eprint.iacr.org/2022/634 
+ Albrecht, M.R., Ducas, L.: Lattice Attacks on NTRU and LWE: A History of Refinements, pp. 15–40. London Mathematical Society Lecture Note Series, Cambridge University Press (2021). https://doi.org/10.1017/9781108854207.004 
+ Babai, L.: On Lovász’ lattice reduction and the nearest lattice point problem. Combinatorica 6 (1), 1–13 (1986)
+ Article 
+ MATH 
+ Google Scholar 
+ Bai, S., Stehlé, D., Wen, W.: Measuring, simulating and exploiting the head concavity phenomenon in BKZ. In: Peyrin, T., Galbraith, S. (eds.) ASIACRYPT 2018. LNCS, vol. 11272, pp. 369–404. Springer, Cham (2018). https://doi.org/10.1007/978-3-030-03326-2_13 
+ Chapter 
+ Google Scholar 
+ Banaszczyk, W.: New bounds in some transference theorems in the geometry of numbers. Math. Ann. 296 (1), 625–635 (1993)
+ Article 
+ MATH 
+ Google Scholar 
+ Bennett, H., Ganju, A., Peetathawatchai, P., Stephens-Davidowitz, N.: Just how hard are rotations of \(\mathbb{{Z}}^n\) ? algorithms and cryptography with the simplest lattice. Cryptology ePrint Archive, Report 2021/1548 (2021). https://eprint.iacr.org/2021/1548 
+ Brakerski, Z., Langlois, A., Peikert, C., Regev, O., Stehlé, D.: Classical hardness of learning with errors. In: Boneh, D., Roughgarden, T., Feigenbaum, J., (eds.) 45th ACM STOC, pp. 575–584. ACM Press (2013). https://doi.org/10.1145/2488608.2488680 
+ Chen, Y., Nguyen, P.Q.: BKZ 2.0: better lattice security estimates. In: Lee, D.H., Wang, X. (eds.) ASIACRYPT 2011. LNCS, vol. 7073, pp. 1–20. Springer, Heidelberg (2011). https://doi.org/10.1007/978-3-642-25385-0_1 
+ Chapter 
+ Google Scholar 
+ Dachman-Soled, D., Ducas, L., Gong, H., Rossi, M.: LWE with side information: attacks and concrete security estimation. In: Micciancio, D., Ristenpart, T. (eds.) CRYPTO 2020. LNCS, vol. 12171, pp. 329–358. Springer, Cham (2020). https://doi.org/10.1007/978-3-030-56880-1_12 
+ Chapter 
+ Google Scholar 
+ Ducas, L., Durmus, A., Lepoint, T., Lyubashevsky, V.: Lattice signatures and bimodal Gaussians. In: Canetti, R., Garay, J.A. (eds.) CRYPTO 2013. LNCS, vol. 8042, pp. 40–56. Springer, Heidelberg (2013). https://doi.org/10.1007/978-3-642-40041-4_3 
+ Chapter 
+ Google Scholar 
+ Ducas, L., Nguyen, P.Q.: Faster Gaussian lattice sampling using lazy floating-point arithmetic. In: Wang, X., Sako, K. (eds.) ASIACRYPT 2012. LNCS, vol. 7658, pp. 415–432. Springer, Heidelberg (2012). https://doi.org/10.1007/978-3-642-34961-4_26 
+ Chapter 
+ Google Scholar 
+ Ducas, L., Nguyen, P.Q.: Learning a zonotope and more: cryptanalysis of NTRUSign countermeasures. In: Wang, X., Sako, K. (eds.) ASIACRYPT 2012. LNCS, vol. 7658, pp. 433–450. Springer, Heidelberg (2012). https://doi.org/10.1007/978-3-642-34961-4_27 
+ Chapter 
+ Google Scholar 
+ Ducas, L., Prest, T.: Fast Fourier orthogonalization. In: Proceedings of the ACM on International Symposium on Symbolic and Algebraic Computation, ISSAC 2016, Association for Computing Machinery, New York, NY, USA, pp. 191–198 (2016). https://doi.org/10.1145/2930889.2930923 
+ Ducas, L., van Woerden, W.P.J.: On the lattice isomorphism problem, quadratic forms, remarkable lattices, and cryptography. In: Dunkelman, O., Dziembowski, S. (eds.) EUROCRYPT 2022, Part III. LNCS, vol. 13277, pp. 643–673. Springer, Heidelberg (2022). https://doi.org/10.1007/978-3-031-07082-2_23 
+ Chapter 
+ Google Scholar 
+ Ducas, L., Postlethwaite, E.W., Pulles, L.N., van Woerden, W.: Hawk: Module LIP makes lattice signatures fast, compact and simple. Cryptology ePrint Archive, Paper 2022/1155 (2022). https://eprint.iacr.org/2022/1155 
+ Espitau, T., et al.: Mitaka: a simpler, parallelizable, maskable variant of falcon. In: Dunkelman, O., Dziembowski, S. (eds.) EUROCRYPT 2022, Part III. LNCS, vol. 13277, pp. 222–253. Springer, Heidelberg (2022). https://doi.org/10.1007/978-3-031-07082-2_9 
+ Chapter 
+ Google Scholar 
+ Genise, N., Micciancio, D.: Faster Gaussian sampling for trapdoor lattices with arbitrary modulus. In: Nielsen, J.B., Rijmen, V. (eds.) EUROCRYPT 2018. LNCS, vol. 10820, pp. 174–203. Springer, Cham (2018). https://doi.org/10.1007/978-3-319-78381-9_7 
+ Chapter 
+ Google Scholar 
+ Gentry, C., Peikert, C., Vaikuntanathan, V.: Trapdoors for hard lattices and new cryptographic constructions. In: Ladner, R.E., Dwork, C., (eds.) 40th ACM STOC, pp. 197–206. ACM Press (2008). https://doi.org/10.1145/1374376.1374407 
+ Gentry, C., Szydlo, M.: Cryptanalysis of the revised NTRU signature scheme. In: Knudsen, L.R. (ed.) EUROCRYPT 2002. LNCS, vol. 2332, pp. 299–320. Springer, Heidelberg (2002). https://doi.org/10.1007/3-540-46035-7_20 
+ Chapter 
+ Google Scholar 
+ Golomb, S.: Run-length encodings (corresp.). IEEE Trans. Inf. Theory 12 (3), 399–401 (1966). https://doi.org/10.1109/TIT.1966.1053907 
+ Hoffstein, J., Howgrave-Graham, N., Pipher, J., Silverman, J.H., Whyte, W.: NTRUSign: digital signatures using the NTRU lattice. In: Joye, M. (ed.) CT-RSA 2003. LNCS, vol. 2612, pp. 122–140. Springer, Heidelberg (2003). https://doi.org/10.1007/3-540-36563-X_9 
+ Chapter 
+ Google Scholar 
+ Kirchner, P.: Algorithms on ideal over complex multiplication order. Cryptology ePrint Archive, Report 2016/220 (2016). https://eprint.iacr.org/2016/220 
+ Lenstra, H.W., Silverberg, A.: Lattices with symmetry. J. Cryptol. 30 (3), 760–804 (2016). https://doi.org/10.1007/s00145-016-9235-7 
+ Article 
+ MATH 
+ Google Scholar 
+ Lyubashevsky, V., Peikert, C., Regev, O.: On ideal lattices and learning with errors over rings. In: Gilbert, H. (ed.) EUROCRYPT 2010. LNCS, vol. 6110, pp. 1–23. Springer, Heidelberg (2010). https://doi.org/10.1007/978-3-642-13190-5_1 
+ Chapter 
+ Google Scholar 
+ Micciancio, D., Regev, O.: Worst-case to average-case reductions based on Gaussian measures. SIAM J. Comput. 37 (1), 267–302 (2007). https://doi.org/10.1137/S0097539705447360 
+ Article 
+ MATH 
+ Google Scholar 
+ Nguyen, P.Q., Regev, O.: Learning a parallelepiped: cryptanalysis of GGH and NTRU signatures. J. Cryptol. 22 (2), 139–160 (2008). https://doi.org/10.1007/s00145-008-9031-0 
+ Article 
+ MATH 
+ Google Scholar 
+ Peikert, C.: An efficient and parallel Gaussian sampler for lattices. In: Rabin, T. (ed.) CRYPTO 2010. LNCS, vol. 6223, pp. 80–97. Springer, Heidelberg (2010). https://doi.org/10.1007/978-3-642-14623-7_5 
+ Chapter 
+ Google Scholar 
+ Pornin, T., Prest, T.: More efficient algorithms for the NTRU key generation using the field norm. In: Lin, D., Sako, K. (eds.) PKC 2019. LNCS, vol. 11443, pp. 504–533. Springer, Cham (2019). https://doi.org/10.1007/978-3-030-17259-6_17 
+ Chapter 
+ MATH 
+ Google Scholar 
+ Postlethwaite, E.W., Virdia, F.: On the success probability of solving unique SVP via BKZ. In: Garay, J.A. (ed.) PKC 2021. LNCS, vol. 12710, pp. 68–98. Springer, Cham (2021). https://doi.org/10.1007/978-3-030-75245-3_4 
+ Chapter 
+ Google Scholar 
+ Prest, T.: Gaussian sampling in lattice-based cryptography. Ph.D. thesis, Ecole normale supérieure-ENS PARIS (2015)
+ Google Scholar 
+ Prest, T., et al.: FALCON. Technical report, National Institute of Standards and Technology (2020). https://csrc.nist.gov/projects/post-quantum-cryptography/round-3-submissions 
+ Szydlo, M.: Hypercubic lattice reduction and analysis of GGH and NTRU signatures. In: Biham, E. (ed.) EUROCRYPT 2003. LNCS, vol. 2656, pp. 433–448. Springer, Heidelberg (2003). https://doi.org/10.1007/3-540-39200-9_27 
+ Chapter 
+ Google Scholar 
+ T.F. development team: fpylll, a Python wraper for the fplll lattice reduction library, Version: 0.5.6 (2021). https://github.com/fplll/fpylll 
+ Download references 
+ Acknowledgments
+ The authors thank Nick Genise, Shane Gibbons, Thomas Prest, Noah Stephens-Davidowitz and the anonymous reviewers for helpful discussions and useful feedback. W. van Woerden was supported by the ERC-ADG-ALGSTRONGCRYPTO project (no. 740972). The research of L. Ducas and E.W. Postlethwaite was supported by the European Union’s H2020 Programme under PROMETHEUS project (grant 780701). L. Ducas and L.N. Pulles were supported by the ERC-StG-ARTICULATE project (no. 947821).
+ Author information
+ Authors and Affiliations
+ CWI, Cryptology Group, Amsterdam, The Netherlands
+ Léo Ducas, Eamonn W. Postlethwaite, Ludo N. Pulles & Wessel van Woerden
+ Mathematical Institute, Leiden University, Leiden, The Netherlands
+ Léo Ducas
+ Authors Léo Ducas View author publications 
+ Search author on: PubMed Google Scholar 
+ Eamonn W. Postlethwaite View author publications 
+ Search author on: PubMed Google Scholar 
+ Ludo N. Pulles View author publications 
+ Search author on: PubMed Google Scholar 
+ Wessel van Woerden View author publications 
+ Search author on: PubMed Google Scholar 
+ Corresponding author
+ Correspondence to
+ Eamonn W. Postlethwaite .
+ Editor information
+ Editors and Affiliations
+ Indian Institute of Technology Madras, Chennai, India
+ Shweta Agrawal
+ Chinese Academy of Sciences, Beijing, China
+ Dongdai Lin
+ Rights and permissions
+ Reprints and permissions 
+ Copyright information
+ © 2022 International Association for Cryptologic Research
+ About this paper
+ Cite this paper
+ Ducas, L., Postlethwaite, E.W., Pulles, L.N., Woerden, W.v. (2022). Hawk : Module LIP Makes Lattice Signatures Fast, Compact and Simple.
+ In: Agrawal, S., Lin, D. (eds) Advances in Cryptology – ASIACRYPT 2022. ASIACRYPT 2022. Lecture Notes in Computer Science, vol 13794. Springer, Cham. https://doi.org/10.1007/978-3-031-22972-5_3
+ Download citation
+ .RIS 
+ .ENW 
+ .BIB 
+ DOI : https://doi.org/10.1007/978-3-031-22972-5_3 
+ Published : 25 January 2023 
+ Publisher Name : Springer, Cham 
+ Print ISBN : 978-3-031-22971-8 
+ Online ISBN : 978-3-031-22972-5 
+ eBook Packages : Computer Science Computer Science (R0) Springer Nature Proceedings Computer Science 
+ Share this paper
+ Anyone you share the following link with will be able to read this content:
+ Get shareable link Sorry, a shareable link is not currently available for this article.
+ Copy shareable link to clipboard 
+ Provided by the Springer Nature SharedIt content-sharing initiative
+ Keywords
+ Post-Quantum Cryptography 
+ Signatures 
+ Module Lattice Isomorphism Problem 
+ Concrete Design 
+ Quadratic Forms 
+ Publish with us
+ Policies and ethics 
+ Profiles
+ Ludo N. Pulles 
+ View author profile 
+ Search
+ Search by keyword or author 
+ Search 
+ Navigation
+ Find a journal
+ Publish with us
+ Track your research
+ Footer Navigation
+ Discover content
+ Journals A-Z 
+ Books A-Z 
+ Subjects A-Z 
+ Publish with us
+ Journal finder 
+ Publish your research 
+ Language editing 
+ Open access publishing 
+ Products and services
+ Our products 
+ Librarians 
+ Societies 
+ Partners and advertisers 
+ Our brands
+ Springer 
+ Nature Portfolio 
+ BMC 
+ Palgrave Macmillan 
+ Apress 
+ Discover 
+ Corporate Navigation
+ Your privacy choices/Manage cookies 
+ Your US state privacy rights 
+ Accessibility statement 
+ Terms and conditions 
+ Privacy policy 
+ Help and support 
+ Legal notice 
+ Cancel contracts here 
+ 153.33.83.27 
+ Not affiliated
+ © 2026 Springer Nature
+
+
+
+[[C407b]]
+META
+citation_title = Hawk: Module LIP makes Lattice Signatures Fast, Compact and Simple
+citation_author = Léo Ducas
+citation_author = Eamonn W. Postlethwaite
+citation_author = Ludo N. Pulles
+citation_author = Wessel van Woerden
+citation_journal_title = Cryptology ePrint Archive
+citation_publication_date = 2022
+citation_pdf_url = https://eprint.iacr.org/2022/1155.pdf
+TEXT
+
+ Hawk: Module LIP makes Lattice Signatures Fast, Compact and Simple 
+ Cryptology ePrint Archive 
+ Papers
+ Updates from the last: 
+ 7 days 
+ 31 days 
+ 6 months 
+ 365 days 
+ Listing by year 
+ All papers 
+ Compact view 
+ Subscribe 
+ How to cite 
+ Harvesting metadata 
+ Submissions
+ Submit a paper 
+ Revise or withdraw a paper 
+ Acceptance and publishing conditions 
+ About
+ Goals and history 
+ News 
+ Statistics 
+ Contact 
+ Search
+ Advanced search 
+ Paper 2022/1155
+ Hawk: Module LIP makes Lattice Signatures Fast, Compact and Simple 
+ Léo Ducas , Centrum Wiskunde & Informatica , Leiden University 
+ Eamonn W. Postlethwaite , Centrum Wiskunde & Informatica 
+ Ludo N. Pulles , Centrum Wiskunde & Informatica 
+ Wessel van Woerden , Centrum Wiskunde & Informatica 
+ Abstract
+ We propose the signature scheme Hawk, a concrete instantiation of proposals to use the Lattice Isomorphism Problem (LIP) as a foundation for cryptography that focuses on simplicity. This simplicity stems from LIP, which allows the use of lattices such as $\mathbb{Z}^n$ , leading to signature algorithms with no floats, no rejection sampling, and compact precomputed distributions. Such design features are desirable for constrained devices, and when computing signatures inside FHE or MPC. The most significant change from recent LIP proposals is the use of module lattices, reusing algorithms and ideas from NTRUSign and Falcon.
+Its simplicity makes Hawk competitive. We provide cryptanalysis with experimental evidence for the design of Hawk and implement two parameter sets, Hawk-512 and Hawk-1024. Signing using Hawk-512 and Hawk-1024 is four times faster than Falcon on x86 architectures, produces signatures that are about 15% more compact, and is slightly more secure against forgeries by lattice reduction attacks. When floating-points are unavailable, Hawk signs 15 times faster than Falcon.
+We provide a worst case to average case reduction for module LIP. For certain parametrisations of Hawk this applies to secret key recovery and we reduce signature forgery in the random oracle model to a new problem called the one more short vector problem.
+ Metadata
+ Available format(s)
+ PDF 
+ Category
+ Public-key cryptography 
+ Publication info
+ Preprint. 
+ Keywords
+ Post-Quantum Cryptography Signatures Module Lattice Isomorphism Problem Concrete Design Quadratic Forms 
+ Contact author(s)
+ ducas @ cwi nl
+ewp @ cwi nl
+lnp @ cwi nl
+wvw @ cwi nl
+ History
+ 2022-09-05: approved
+ 2022-09-05: received
+ See all versions 
+ Short URL
+ https://ia.cr/2022/1155 
+ License
+ CC BY 
+ BibTeX 
+ Copy to clipboard 
+@misc{cryptoeprint:2022/1155,
+ author = {Léo Ducas and Eamonn W. Postlethwaite and Ludo N. Pulles and Wessel van Woerden},
+ title = {Hawk: Module {LIP} makes Lattice Signatures Fast, Compact and Simple},
+ howpublished = {Cryptology {ePrint} Archive, Paper 2022/1155},
+ year = {2022},
+ url = {https://eprint.iacr.org/2022/1155}
+}
+ Note: In order to protect the privacy of readers, eprint.iacr.org
+ does not use cookies or embedded third party content.
+ 

@@ -1,0 +1,255 @@
+
+Exponential time hypothesis - Wikipedia
+Jump to content
+Main menu
+	Main menu
+	move to sidebar
+	hide
+		Navigation
+			Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+		Contribute
+			Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+				Search
+Appearance
+			Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+	Contents
+	move to sidebar
+	hide
+				(Top)
+				1
+				Definition
+				Toggle Definition subsection
+					1.1
+					Formulation
+				2
+				Claimed disproofs
+				Toggle Claimed disproofs subsection
+					2.1
+					Methods
+				3
+				Implications
+				Toggle Implications subsection
+					3.1
+					Satisfiability
+					3.2
+					Other search problems
+					3.3
+					Communication complexity
+					3.4
+					Structural complexity
+				4
+				See also
+				5
+				Notes
+				6
+				Further reading
+Toggle the table of contents
+					Exponential time hypothesis
+8 languages
+				Italiano
+日本語
+Polski
+Português
+Русский
+Српски / srpski
+Українська
+中文
+			Edit links
+			Article
+Talk
+	English
+			Read
+Edit
+View history
+Save
+Tools
+	Tools
+	move to sidebar
+	hide
+		Actions
+Read
+Edit
+View history
+Save
+		General
+			What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+		Print/export
+			Download as PDF
+Printable version
+		In other projects
+			Wikidata item
+	Appearance
+	move to sidebar
+	hide
+						From Wikipedia, the free encyclopedia
+					Unproven computational hardness assumption
+In computational complexity theory, the exponential time hypothesis (ETH) states that satisfiability of 3-CNF Boolean formulas (3-SAT) cannot be solved in subexponential time, 2o(n). More precisely, the usual form of the hypothesis asserts the existence of a number  0"}}'>s3>0 such that all algorithms that correctly solve 3-SAT require time at least 2s3n. ETH is a computational hardness assumption proposed by Russell Impagliazzo and Ramamohan Paturi in 1999[1][2] and elaborated on, with Francis Zane, in 2001.[3]
+It is known that 3-SAT is NP-complete, therefore, ETH implies P ≠ NP; however, the negation of ETH does not imply P = NP. The hypothesis has been widely used in areas such as parameterized complexity,[4] where it implies optimal or near-optimal time complexity[5] of many known algorithms (including those with lower than exponential time).
+In October 2026, American artificial intelligence companies OpenAI and Anthropic announced separate claimed disproofs of ETH found by internal LLMs, exhibiting explicit algorithms claimed to run in subexponential time. A team of experts, including those who formulated ETH, announced a collaboration to examine this work.[6][7] Many of the lower bounds having a conditional proof under the exponential time hypothesis can be transferred to rely instead on the weaker satisfiability hypothesis, with a lower bound that is weakened by raising its exponent to the power ⁠1−ε⁠ for 0"}},"i":0}}]}'>⁠0"}}'>ε>0⁠.[8]
+Definition
+[edit]
+The k</math>-SAT"}},"i":0}}]}'>k-SAT problem is a version of the Boolean satisfiability problem in which the input to the problem is a Boolean expression in conjunctive normal form (that is, an and of ors of variables and their negations) with at most k variables per clause. The goal is to determine whether this expression can be made to be true by some assignment of Boolean values to its variables. While 2-SAT has a linear time algorithm, 3-SAT is known to be NP-complete; until 2026, all suggested algorithms for larger k take exponential time, with the base of the exponential function depending on k. For instance, the WalkSAT probabilistic algorithm can solve k</math>-SAT"}},"i":0}}]}'>k-SAT in average time (2−2k)nnO(1), where n is the number of variables in the given k</math>-SAT"}},"i":0}}]}'>k-SAT instance.[9] For each k\\ge 3</math>,"}},"i":0}}]}'>integer k≥3, define sk to be the smallest number such that k</math>-SAT"}},"i":0}}]}'>k-SAT can be solved in 2^{s_k n+o(n)}</math>."}},"i":0}}]}'>time 2skn+o(n). This minimum might[when?] not exist, if a sequence of better and better algorithms have correspondingly smaller exponential growth in their time bounds; in that case, define sk to be the infimum of the real numbers δ for which k</math>-SAT"}},"i":0}}]}'>k-SAT can be solved in O(2^{\\delta n})</math>."}},"i":0}}]}'>time O(2δn). Because problems with larger k cannot be easier, these numbers are ordered as s_3\\le s_4\\le \\cdots</math>,"}},"i":0}}]}'>s3≤s4≤⋯, and because of WalkSAT they are at most sk≤log2(2−2k)<1. The exponential time hypothesis is the conjecture that they are all nonzero, or equivalently, that the smallest of them, s_3</math>,"}},"i":0}}]}'>s3, is nonzero.[1][2]
+Some sources define the exponential time hypothesis to be the slightly weaker statement that 3-SAT cannot be solved in 2^{o(n)}</math>."}},"i":0}}]}'>time 2o(n). If there existed an algorithm to solve 3-SAT in 2^{o(n)}</math>,"}},"i":0}}]}'>time 2o(n), then s3 would equal zero.  However, it is consistent with current[when?] knowledge that there could be a sequence of 3-SAT algorithms, each with running time O(2δin) for a sequence of numbers δi tending towards zero, but where the descriptions of these algorithms are so quickly growing that a single algorithm could not automatically select and run the most appropriate one. If this were to be the case, then s3 would equal zero even though there would be no single algorithm running in 2^{o(n)}</math>.{{r|fg}}"}},"i":0}}]}'>time 2o(n).[10] A related variant of the exponential time hypothesis is the non-uniform exponential time hypothesis, which posits that there is no family of algorithms (one for each length of the input, in the spirit of advice) that can solve 3-SAT in 2^{o(n)}</math>.{{r|cef}}"}},"i":0}}]}'>time 2o(n).[11]
+Because the numbers s3,s4,… form a monotonic sequence that is bounded above by one, they must converge to a limit s∞=limk→∞sk. The strong exponential time hypothesis (SETH) is the conjecture s_\\infty=1</math>.{{r|cip}}"}},"i":0}}]}'>that s∞=1.[12]
+Formulation
+[edit]
+In a 2012 lecture, Impagliazzo explained that ETH and SETH are a "principled educated guess" that inform the complexities of various NP-complete problems. "Mohan and I carefully call these hypotheses rather than conjectures, because we really think that it's about a fair coin flip whether they're true or not. But the point is that if it's true, it answers a lot of these questions, and if it's false, it answers a lot of these questions."[13]
+Claimed disproofs
+[edit]
+On October 26, 2026, OpenAI published a manuscript containing a claimed disproof of ETH, produced by an internal LLM.[14][15][16][17][18] The company asked academics to check the work before anyone treated it as settled.[16] As of November 2026,[update] the claim has not gone through academic review. OpenAI stated that future review of the proof would be done in collaboration with complexity researchers Russell Impagliazzo, Ramamohan Paturi, and Ryan Williams,[14][6] who subsequently published a message to the theoretical computer science community asking for input.[6][19] Paturi publicly shared the prompt that OpenAI had used; it asked the model to refute SETH.[20]
+In a statement to The Washington Times, Paturi said, "If it holds up, it would be a major advance in our understanding of the limits of computation."[21] Williams told TechCrunch, "Some parts [of OpenAI’s proof] are, maybe you could say routine, but then yes, there are two or three alien-looking parts, and it’s exactly these parts that I saw that made me think, wow, this is something that the whole community needs to work on together."[22] Computer scientist Fedor Fomin told science magazine New Scientist that "This came as a complete surprise, a shock ... Nobody I know expected it," while computer scientist Leslie Goldberg said, "Assuming that it is confirmed, this is an enormous breakthrough."[23] Mathematician Timothy Gowers called it "very surprising and consequential that it is false."[24]
+Also on October 26, Anthropic announced that an internal Claude model on October 16 had independently disproved ETH and published the details on GitHub.[7][25]
+Both papers were accompanied by formalizations in Lean[26][7] and both papers claim a worst-case runtime of 2O(n(log⁡log⁡n)/log⁡n) for deciding 3-SAT instances with n variables, although OpenAI's formalization only proves a runtime of 2O(n(log⁡log⁡n)2/log⁡n).[26] Because both (log⁡log⁡n)/log⁡n and (log⁡log⁡n)2/log⁡n go to zero as n→∞, the claimed complexity statements imply that 3-SAT can be solved in time faster than  O(cn) for all 1"}}'>c>1, which would refute ETH. However, even if verified to be correct and to run with the claimed time bounds, both algorithms are galactic algorithms because they would only be faster than older algorithms for unphysically large problem instances.
+Methods
+[edit]
+According to computer scientist Ryan O'Donnell, the claimed refutation constructs an algorithm that can be posed as follows. One considers the harder counting problem #3-SAT; any upper bound on the time complexity of #3-SAT immediately applies to the decision problem 3-SAT. But #3-SAT is equivalent to computing the permanent of a certain 0-1 matrix. One can approach this computation via polynomial interpolation over a larger family of matrices, including sums of block matrices with large block size and matrices of low rank, whose permanents are easier to compute. Completing the interpolation involves techniques from Fourier analysis.[27]
+Implications
+[edit]
+Satisfiability
+[edit]
+It is not possible for 0"}}'>sk>0 to equal s∞ for any k</math>:"}},"i":0}}]}'>finite k: as Impagliazzo, Paturi & Zane (2001) showed, there exists a constant α such s_k\\le s_\\infty(1-\\alpha/k)</math>."}},"i":0}}]}'>that sk≤s∞(1−α/k). Therefore, if the exponential time hypothesis is true, there must be infinitely many values of k for which sk differs s_{k+1}</math>.{{r|ipz01}}"}},"i":0}}]}'>from sk+1.[3]
+An important tool in this area is the sparsification lemma of Impagliazzo, Paturi & Zane (2001), which shows that, for \\varepsilon>0</math>,"}},"i":0}}]}'>every 0"}}'>ε>0, any k</math>-CNF"}},"i":0}}]}'>k-CNF formula can be replaced by O(2εn) simpler k</math>-CNF"}},"i":0}}]}'>k-CNF formulas in which each variable appears only a constant number of times, and therefore in which the number of clauses is linear. The sparsification lemma is proven by repeatedly finding large sets of clauses that have a nonempty common intersection in a given formula, and replacing the formula by two simpler formulas, one of which has each of these clauses replaced by their common intersection and the other of which has the intersection removed from each clause. By applying the sparsification lemma and then using new variables to split the clauses, one may then obtain a set of O(2εn) 3-CNF formulas, each with a linear number of variables, such that the original k</math>-CNF"}},"i":0}}]}'>k-CNF formula is satisfiable if and only if at least one of these 3-CNF formulas is satisfiable. Therefore, if 3-SAT could be solved in subexponential time, one could use this reduction to solve k</math>-SAT"}},"i":0}}]}'>k-SAT in subexponential time as well. Equivalently, s_k>0</math>"}},"i":0}}]}'>if 0"}}'>sk>0 for k>0</math>,"}},"i":0}}]}'>any 0"}}'>k>0, then 0"}}'>s3>0 as well, and the exponential time hypothesis would be true.[28][3]
+The limiting value  s∞ of the sequence of numbers sk is at most equal s_{\\operatorname{CNF}}</math>,"}},"i":0}}]}'>to sCNF, where sCNF is the infimum of the numbers δ such that satisfiability of conjunctive normal form formulas without clause length limits can be solved in O(2^{\\delta n})</math>."}},"i":0}}]}'>time O(2δn). Therefore, if the strong exponential time hypothesis is true, then there would be no algorithm for general CNF satisfiability that is significantly faster than a brute-force search over all possible truth assignments. However, if the strong exponential time hypothesis fails, it would still be possible for sCNF to equal one.[29]
+Other search problems
+[edit]
+The exponential time hypothesis implies that many other problems in the complexity class SNP do not have algorithms whose running time is faster than cn for some c</math>."}},"i":0}}]}'>constant c. These problems include graph k-colorability, finding Hamiltonian cycles, maximum cliques, maximum independent sets, and vertex cover on n</math>-vertex"}},"i":0}}]}'>n-vertex graphs. Conversely, if any of these problems has a subexponential algorithm, then the exponential time hypothesis could be shown to be false.[28][3]
+If cliques or independent sets of logarithmic size could be found in polynomial time, the exponential time hypothesis would be false. Therefore, even though finding cliques or independent sets of such small size is unlikely to be NP-complete, the exponential time hypothesis implies that these problems are non-polynomial.[28][30] More generally, the exponential time hypothesis implies that it is not possible to find cliques or independent sets of size k in n^{o(k)}</math>.{{r|chkx}}"}},"i":0}}]}'>time no(k).[31] The exponential time hypothesis also implies that it is not possible to solve the k-SUM problem (given n real numbers, find k of them that add to zero) in n^{o(k)}</math>."}},"i":0}}]}'>time no(k).
+The strong exponential time hypothesis implies that it is not possible to find k</math>-vertex"}},"i":0}}]}'>k-vertex dominating sets more quickly than in n^{k-o(1)}</math>.{{r|pw10}}"}},"i":0}}]}'>time nk−o(1).[29]
+The exponential time hypothesis implies also that the weighted feedback arc set problem on tournaments does not have a parametrized algorithm with running O(2^{o(\\sqrt{\\operatorname{OPT}})}n^{O(1)})</math>."}},"i":0}}]}'>time O(2o(OPT)nO(1)). It does however have a parameterized algorithm with running O(2^{O(\\sqrt{\\operatorname{OPT}})}n^{O(1)})</math>.{{r|ks}}"}},"i":0}}]}'>time O(2O(OPT)nO(1)).[32]
+The strong exponential time hypothesis leads to tight bounds on the parameterized complexity of several graph problems on graphs of bounded treewidth. In particular, if the strong exponential time hypothesis is true, then the optimal time bound for finding independent sets on graphs of w</math>"}},"i":0}}]}'>treewidth w \\bigl(2-o(1)\\bigr)^w n^{O(1)}</math>,"}},"i":0}}]}'>is (2−o(1))wnO(1), the optimal time for the dominating set problem \\bigl(3-o(1)\\bigr)^w n^{O(1)}</math>,"}},"i":0}}]}'>is (3−o(1))wnO(1), the optimum time for maximum cut \\bigl(2-o(1)\\bigr)^w n^{O(1)}</math>,"}},"i":0}}]}'>is (2−o(1))wnO(1), and the optimum time for k</math>-coloring"}},"i":0}}]}'>k-coloring \\bigl(k-o(1)\\bigr)^w n^{O(1)}</math>.{{r|cfk}}"}},"i":0}}]}'>is (k−o(1))wnO(1).[33] Equivalently, any improvement on these running times would falsify the strong exponential time hypothesis.[5] The exponential time hypothesis also implies that any fixed-parameter tractable algorithm for edge clique cover must have double exponential dependence on the parameter.[34]
+Communication complexity
+[edit]
+In the three-party set disjointness problem in communication complexity, three subsets of the integers in some [1,m]</math>"}},"i":0}}]}'>range [1,m] are specified, and three communicating parties each know two of the three subsets. The goal is for the parties to transmit as few bits to each other on a shared communications channel in order for one of the parties to be able to determine whether the intersection of the three sets is empty or nonempty. A trivial m</math>-bit"}},"i":0}}]}'>m-bit communications protocol would be for one of the three parties to transmit a bitvector describing the intersection of the two sets known to that party, after which either of the two remaining parties can determine the emptiness of the intersection. However, if there exists a protocol that solves the problem with o(m)</math> communication"}},"i":0}}]}'>o(m) communication and 2^{o(m)}</math> computation,"}},"i":0}}]}'>2o(m) computation, it could be transformed into an algorithm for solving k</math>-SAT"}},"i":0}}]}'>k-SAT in O(1.74^n)</math>"}},"i":0}}]}'>time O(1.74n) for any fixed k</math>,"}},"i":0}}]}'>constant k, violating the strong exponential time hypothesis. Therefore, the strong exponential time hypothesis implies either that the trivial protocol for three-party set disjointness is optimal, or that any better protocol requires an exponential amount of computation.[29]
+Structural complexity
+[edit]
+If the exponential time hypothesis is true, then 3-SAT would not have a polynomial time algorithm, and therefore it would follow that P ≠ NP. More strongly, in this case, 3-SAT could not even have a quasi-polynomial time algorithm, so NP could not be a subset of QP. However, if the exponential time hypothesis fails, it would have no implication for the P versus NP problem. A padding argument proves the existence of NP-complete problems for which the best known running times have the form O(2nc) c<1</math>,"}},"i":0}}]}'>for c<1, and if the best possible running time for 3-SAT were of this form, then P would be unequal to NP (because 3-SAT is NP-complete and this time bound is not polynomial) but the exponential time hypothesis would be false.
+In parameterized complexity theory, because the exponential time hypothesis implies that there does not exist a fixed-parameter-tractable algorithm for maximum clique, it also implies that W[1] ≠ FPT.[31] It is an important open problem in this area whether this implication can be reversed: does W[1] ≠ FPT imply the exponential time hypothesis? There is a hierarchy of parameterized complexity classes called the M-hierarchy that interleaves the W-hierarchy in the sense that, for i</math>,"}},"i":0}}]}'>all i, \\mathsf{M}[i]\\subseteq\\mathsf{W}[i]\\subseteq\\mathsf{M}[i+1]</math>;"}},"i":0}}]}'>𝖬[i]⊆𝖶[i]⊆𝖬[i+1]; for instance, the problem of finding a vertex cover of size klog⁡n in an n</math>-vertex"}},"i":0}}]}'>n-vertex graph with k</math>"}},"i":0}}]}'>parameter k is complete for M[1]. The exponential time hypothesis is equivalent to the statement that M[1] ≠ FPT, and the question of whether 𝖬[i]⊆𝖶[i] for 1"}}'>i>1 is also open.[10]
+It is also possible to prove implications in the other direction, from the failure of a variation of the strong exponential time hypothesis to separations of complexity classes.
+As Williams (2010) shows, if there exists an algorithm A that solves Boolean circuit satisfiability in time 2n/f(n) for some superpolynomially growing f</math>,"}},"i":0}}]}'>function f, then NEXPTIME is not a subset of P/poly. Williams shows that, if algorithm A exists, and a family of circuits simulating NEXPTIME in P/poly also existed, then algorithm A could be composed with the circuits to simulate NEXPTIME problems nondeterministically in a smaller amount of time, violating the time hierarchy theorem. Therefore, the existence of algorithm A proves the nonexistence of the family of circuits and the separation of these two complexity classes.[35]
+See also
+[edit]
+Orthogonal vectors problem
+Savitch's theorem, showing that a similar exponential gap cannot hold for space complexity
+Notes
+[edit]
+<a href=\"./Exponential_time_hypothesis#cite_note-cef-11\" class=\"mw-selflink-fragment\" id=\"mwBaA\"><span class=\"mw-reflink-text\" id=\"mwBaE\"><span class=\"cite-bracket\" id=\"mwBaI\">[</span>11<span class=\"cite-bracket\" id=\"mwBaM\">]</span></span></a></sup>\n<sup about=\"#mwt334\" class=\"mw-ref reference\" rel=\"dc:references\" typeof=\"mw:Extension/ref\" id=\"mwBaQ\" data-mw='{\"name\":\"ref\",\"attrs\":{\"name\":\"cip\"},\"body\":{\"id\":\"mw-reference-text-cite_note-cip-12\"}}'><a href=\"./Exponential_time_hypothesis#cite_note-cip-12\" class=\"mw-selflink-fragment\" id=\"mwBaU\"><span class=\"mw-reflink-text\" id=\"mwBaY\"><span class=\"cite-bracket\" id=\"mwBac\">[</span>12<span class=\"cite-bracket\" id=\"mwBag\">]</span></span></a></sup>\n<sup about=\"#mwt337\" class=\"mw-ref reference\" rel=\"dc:references\" typeof=\"mw:Extension/ref\" id=\"mwBak\" data-mw='{\"name\":\"ref\",\"attrs\":{\"name\":\"chkx\"},\"body\":{\"id\":\"mw-reference-text-cite_note-chkx-31\"}}'><a href=\"./Exponential_time_hypothesis#cite_note-chkx-31\" class=\"mw-selflink-fragment\" id=\"mwBao\"><span class=\"mw-reflink-text\" id=\"mwBas\"><span class=\"cite-bracket\" id=\"mwBaw\">[</span>31<span class=\"cite-bracket\" id=\"mwBa0\">]</span></span></a></sup>\n<sup about=\"#mwt340\" class=\"mw-ref reference\" rel=\"dc:references\" typeof=\"mw:Extension/ref\" id=\"mwBa4\" data-mw='{\"name\":\"ref\",\"attrs\":{\"name\":\"cfk\"},\"body\":{\"id\":\"mw-reference-text-cite_note-cfk-33\"}}'><a href=\"./Exponential_time_hypothesis#cite_note-cfk-33\" class=\"mw-selflink-fragment\" id=\"mwBa8\"><span class=\"mw-reflink-text\" id=\"mwBbA\"><span class=\"cite-bracket\" id=\"mwBbE\">[</span>33<span class=\"cite-bracket\" id=\"mwBbI\">]</span></span></a></sup>\n<sup about=\"#mwt343\" class=\"mw-ref reference\" rel=\"dc:references\" typeof=\"mw:Extension/ref\" id=\"mwBbM\" data-mw='{\"name\":\"ref\",\"attrs\":{\"name\":\"cpp\"},\"body\":{\"id\":\"mw-reference-text-cite_note-cpp-34\"}}'><a href=\"./Exponential_time_hypothesis#cite_note-cpp-34\" class=\"mw-selflink-fragment\" id=\"mwBbQ\"><span class=\"mw-reflink-text\" id=\"mwBbU\"><span class=\"cite-bracket\" id=\"mwBbY\">[</span>34<span class=\"cite-bracket\" id=\"mwBbc\">]</span></span></a></sup>\n<sup about=\"#mwt346\" class=\"mw-ref reference\" rel=\"dc:references\" typeof=\"mw:Extension/ref\" id=\"mwBbg\" data-mw='{\"name\":\"ref\",\"attrs\":{\"name\":\"fk\"},\"body\":{\"id\":\"mw-reference-text-cite_note-fk-30\"}}'><a href=\"./Exponential_time_hypothesis#cite_note-fk-30\" class=\"mw-selflink-fragment\" id=\"mwBbk\"><span class=\"mw-reflink-text\" id=\"mwBbo\"><span class=\"cite-bracket\" id=\"mwBbs\">[</span>30<span class=\"cite-bracket\" id=\"mwBbw\">]</span></span></a></sup>\n<sup about=\"#mwt349\" class=\"mw-ref reference\" rel=\"dc:references\" typeof=\"mw:Extension/ref\" id=\"mwBb0\" data-mw='{\"name\":\"ref\",\"attrs\":{\"name\":\"fg\"},\"body\":{\"id\":\"mw-reference-text-cite_note-fg-10\"}}'><a href=\"./Exponential_time_hypothesis#cite_note-fg-10\" class=\"mw-selflink-fragment\" id=\"mwBb4\"><span class=\"mw-reflink-text\" id=\"mwBb8\"><span class=\"cite-bracket\" id=\"mwBcA\">[</span>10<span class=\"cite-bracket\" id=\"mwBcE\">]</span></span></a></sup>\n<sup about=\"#mwt352\" class=\"mw-ref reference\" rel=\"dc:references\" typeof=\"mw:Extension/ref\" id=\"mwBcI\" data-mw='{\"name\":\"ref\",\"attrs\":{\"name\":\"ip99\"},\"body\":{\"id\":\"mw-reference-text-cite_note-ip99-1\"}}'><a href=\"./Exponential_time_hypothesis#cite_note-ip99-1\" class=\"mw-selflink-fragment\" id=\"mwBcM\"><span class=\"mw-reflink-text\" id=\"mwBcQ\"><span class=\"cite-bracket\" id=\"mwBcU\">[</span>1<span class=\"cite-bracket\" id=\"mwBcY\">]</span></span></a></sup>\n<sup about=\"#mwt355\" class=\"mw-ref reference\" rel=\"dc:references\" typeof=\"mw:Extension/ref\" id=\"mwBcc\" data-mw='{\"name\":\"ref\",\"attrs\":{\"name\":\"ip01\"},\"body\":{\"id\":\"mw-reference-text-cite_note-ip01-2\"}}'><a href=\"./Exponential_time_hypothesis#cite_note-ip01-2\" class=\"mw-selflink-fragment\" id=\"mwBcg\"><span class=\"mw-reflink-text\" id=\"mwBck\"><span class=\"cite-bracket\" id=\"mwBco\">[</span>2<span class=\"cite-bracket\" id=\"mwBcs\">]</span></span></a></sup>\n<sup about=\"#mwt358\" class=\"mw-ref reference\" rel=\"dc:references\" typeof=\"mw:Extension/ref\" id=\"mwBcw\" data-mw='{\"name\":\"ref\",\"attrs\":{\"name\":\"ipz01\"},\"body\":{\"id\":\"mw-reference-text-cite_note-ipz01-3\"}}'><a href=\"./Exponential_time_hypothesis#cite_note-ipz01-3\" class=\"mw-selflink-fragment\" id=\"mwBc0\"><span class=\"mw-reflink-text\" id=\"mwBc4\"><span class=\"cite-bracket\" id=\"mwBc8\">[</span>3<span class=\"cite-bracket\" id=\"mwBdA\">]</span></span></a></sup>\n<sup about=\"#mwt361\" class=\"mw-ref reference\" rel=\"dc:references\" typeof=\"mw:Extension/ref\" id=\"mwBdE\" data-mw='{\"name\":\"ref\",\"attrs\":{\"name\":\"ks\"},\"body\":{\"id\":\"mw-reference-text-cite_note-ks-32\"}}'><a href=\"./Exponential_time_hypothesis#cite_note-ks-32\" class=\"mw-selflink-fragment\" id=\"mwBdI\"><span class=\"mw-reflink-text\" id=\"mwBdM\"><span class=\"cite-bracket\" id=\"mwBdQ\">[</span>32<span class=\"cite-bracket\" id=\"mwBdU\">]</span></span></a></sup>\n<sup about=\"#mwt364\" class=\"mw-ref reference\" rel=\"dc:references\" typeof=\"mw:Extension/ref\" id=\"mwBdY\" data-mw='{\"name\":\"ref\",\"attrs\":{\"name\":\"lms\"},\"body\":{\"id\":\"mw-reference-text-cite_note-lms-5\"}}'><a href=\"./Exponential_time_hypothesis#cite_note-lms-5\" class=\"mw-selflink-fragment\" id=\"mwBdc\"><span class=\"mw-reflink-text\" id=\"mwBdg\"><span class=\"cite-bracket\" id=\"mwBdk\">[</span>5<span class=\"cite-bracket\" id=\"mwBdo\">]</span></span></a></sup>\n<sup about=\"#mwt367\" class=\"mw-ref reference\" rel=\"dc:references\" typeof=\"mw:Extension/ref\" id=\"mwBds\" data-mw='{\"name\":\"ref\",\"attrs\":{\"name\":\"mhg\"},\"body\":{\"id\":\"mw-reference-text-cite_note-mhg-8\"}}'><a href=\"./Exponential_time_hypothesis#cite_note-mhg-8\" class=\"mw-selflink-fragment\" id=\"mwBdw\"><span class=\"mw-reflink-text\" id=\"mwBd0\"><span class=\"cite-bracket\" id=\"mwBd4\">[</span>8<span class=\"cite-bracket\" id=\"mwBd8\">]</span></span></a></sup>\n<sup about=\"#mwt370\" class=\"mw-ref reference\" rel=\"dc:references\" typeof=\"mw:Extension/ref\" id=\"mwBeA\" data-mw='{\"name\":\"ref\",\"attrs\":{\"name\":\"pw10\"},\"body\":{\"id\":\"mw-reference-text-cite_note-pw10-29\"}}'><a href=\"./Exponential_time_hypothesis#cite_note-pw10-29\" class=\"mw-selflink-fragment\" id=\"mwBeE\"><span class=\"mw-reflink-text\" id=\"mwBeI\"><span class=\"cite-bracket\" id=\"mwBeM\">[</span>29<span class=\"cite-bracket\" id=\"mwBeQ\">]</span></span></a></sup>\n<sup about=\"#mwt374\" class=\"mw-ref reference\" rel=\"dc:references\" typeof=\"mw:Extension/ref\" id=\"mwBeU\" data-mw='{\"name\":\"ref\",\"attrs\":{\"name\":\"s99\"},\"body\":{\"id\":\"mw-reference-text-cite_note-s99-9\"}}'><a href=\"./Exponential_time_hypothesis#cite_note-s99-9\" class=\"mw-selflink-fragment\" id=\"mwBeY\"><span class=\"mw-reflink-text\" id=\"mwBec\"><span class=\"cite-bracket\" id=\"mwBeg\">[</span>9<span class=\"cite-bracket\" id=\"mwBek\">]</span></span></a></sup>\n<sup about=\"#mwt377\" class=\"mw-ref reference\" rel=\"dc:references\" typeof=\"mw:Extension/ref\" id=\"mwBeo\" data-mw='{\"name\":\"ref\",\"attrs\":{\"name\":\"w10\"},\"body\":{\"id\":\"mw-reference-text-cite_note-w10-35\"}}'><a href=\"./Exponential_time_hypothesis#cite_note-w10-35\" class=\"mw-selflink-fragment\" id=\"mwBes\"><span class=\"mw-reflink-text\" id=\"mwBew\"><span class=\"cite-bracket\" id=\"mwBe0\">[</span>35<span class=\"cite-bracket\" id=\"mwBe4\">]</span></span></a></sup>\n<sup about=\"#mwt380\" class=\"mw-ref reference\" rel=\"dc:references\" typeof=\"mw:Extension/ref\" id=\"mwBe8\" data-mw='{\"name\":\"ref\",\"attrs\":{\"name\":\"w03\"},\"body\":{\"id\":\"mw-reference-text-cite_note-w03-28\"}}'><a href=\"./Exponential_time_hypothesis#cite_note-w03-28\" class=\"mw-selflink-fragment\" id=\"mwBfA\"><span class=\"mw-reflink-text\" id=\"mwBfE\"><span class=\"cite-bracket\" id=\"mwBfI\">[</span>28<span class=\"cite-bracket\" id=\"mwBfM\">]</span></span></a></sup>\n"}}'>1 2 Impagliazzo, Russell; Paturi, Ramamohan (1999), "The Complexity of k-SAT", Proc. 14th IEEE Conf. on Computational Complexity, pp. 237–240, doi:10.1109/CCC.1999.766282, ISBN 978-0-7695-0075-1, S2CID 442454
+1 2 Impagliazzo, Russell; Paturi, Ramamohan (Mar 2001), "On the Complexity of k-SAT", Journal of Computer and System Sciences, 62 (2): 367–375
+1 2 3 4 Impagliazzo, Russell; Paturi, Ramamohan; Zane, Francis (2001), "Which problems have strongly exponential complexity?", Journal of Computer and System Sciences, 63 (4): 512–530, doi:10.1006/jcss.2001.1774
+↑ Lokshtanov, Daniel; Marx, Dániel; Saurabh, Saket (2011). "Lower Bounds Based on the Exponential Time Hypothesis" (PDF). Bulletin of the EATCS. 105: 41–72.
+1 2 Lokshtanov, Daniel; Marx, Dániel; Saurabh, Saket (2011), "Known algorithms on graphs of bounded treewidth are probably optimal", Proc. 22nd ACM/SIAM Symposium on Discrete Algorithms (SODA 2011), pp. 777–789, arXiv:1007.5450, doi:10.1137/1.9781611973082.61, ISBN 978-0-89871-993-2, S2CID 1810488
+1 2 3 Lawler, Richard (2026-10-26). "OpenAI announces three big science discoveries and a new way to work with academics". The Verge. Retrieved 2026-10-26.
+1 2 3 o(n)</sup> Time Algorithm for 3-SAT"},"website":{"wt":"GitHub"},"url":{"wt":"https://github.com/anthropics/formal-math/tree/16a5ce41304fcdaea4e0be7c132e1c361dc26da5/eth"},"access-date":{"wt":"2026-10-27"}},"i":0}}]}'/>"anthropics/formal-math: A 2o(n) Time Algorithm for 3-SAT". GitHub. 2026-10-26. Retrieved 2026-10-27.
+↑ MIT Hardness Group; Brunner, Josh; Demaine, Erik D.; Frei, Fabian; Gomez, Timothy; Hecher, Markus; Li, Jeffery; Lynch, Jayson, "ETH is Dead, Long Live SH", arXiv:2611.02650 [cs.CC]
+↑ k</math>-SAT and constraint satisfaction problems"},"doi":{"wt":"10.1109/SFFCS.1999.814612"},"pages":{"wt":"410–414"},"publisher":{"wt":"IEEE Computer Society"},"title":{"wt":"40th Annual Symposium on Foundations of Computer Science, FOCS '99, 17-18 October, 1999, New York, NY, USA"},"year":{"wt":"1999"},"isbn":{"wt":"0-7695-0409-4"},"s2cid":{"wt":"1230959"}},"i":0}}]}'/>Schöning, Uwe (1999), "A probabilistic algorithm for k-SAT and constraint satisfaction problems", 40th Annual Symposium on Foundations of Computer Science, FOCS '99, 17-18 October, 1999, New York, NY, USA, IEEE Computer Society, pp. 410–414, doi:10.1109/SFFCS.1999.814612, ISBN 0-7695-0409-4, S2CID 1230959
+1 2 Flum, Jörg; Grohe, Martin (2006), "16. Subexponential Fixed-Parameter Tractability", Parameterized Complexity Theory, EATCS Texts in Theoretical Computer Science, Springer-Verlag, pp. 417–451, ISBN 978-3-540-29952-3
+↑ Chen, Yijia; Eickmeyer, Kord; Flum, Jörg (2012), "The exponential time hypothesis and the parameterized clique problem", in Thilikos, Dimitrios M.; Woeginger, Gerhard J. (eds.), Parameterized and Exact Computation – 7th International Symposium, IPEC 2012, Ljubljana, Slovenia, September 12–14, 2012, Proceedings, Lecture Notes in Computer Science, vol. 7535, Springer, pp. 13–24, doi:10.1007/978-3-642-33293-7_4, ISBN 978-3-642-33292-0
+↑ Calabro, Chris; Impagliazzo, Russel; Paturi, Ramamohan (2009), "The Complexity of Satisfiability of Small Depth Circuits", Parameterized and Exact Computation, 4th International Workshop, IWPEC 2009, Copenhagen, Denmark, September 10-11, 2009, Revised Selected Papers, Lecture Notes in Computer Science, vol. 5917, pp. 75–85, doi:10.1007/978-3-642-11269-0_6, ISBN 978-3-642-11268-3
+↑ Impagliazzo, Russell (Aug 19, 2016) [2012-01-24]. "Unifying theme hypothesis". A Tutorial on the Likely Worst-Case Complexities of NP-Complete Problems (Speech). YouTube. Institute for Advanced Study.  Event occurs at 22:35.
+1 2 "Working with academic communities to build scientific understanding". OpenAI. 2026-10-06. Retrieved 2026-10-26.
+↑ "The Exponential Time Hypothesis is False" (PDF). 2026-10-06. Retrieved 2026-10-26.
+1 2 Lindström, Sofia (27 October 2026). "OpenAI Science Discoveries: 3 Claims, ETH, QCD [2026]". Tech Insider. Retrieved 27 October 2026.
+↑ Pearl, Mike (27 October 2026). "OpenAI Trumpets 3 More Math and Science Results, Along With a New Plan for Publishing Them". Gizmodo. Retrieved 27 October 2026.
+↑ "AI models have produced proofs challenging major theories in maths, computing, physics: OpenAI". The Economic Times. 27 October 2026. Retrieved 27 October 2026.
+↑ "Message to the TCS Community on ETH". Google Docs. Retrieved 2026-10-27.
+↑ Paturi, Ramamohan (2026-11-12). "OpenAI prompt that led to the ETH refutation". ETH: Community Examination and Discussion. Retrieved 2026-11-19.
+↑ Bell, Mary (2026-10-27). "Did AI just solve a 30-year-old computer science puzzle? Experts are checking". The Washington Times. Retrieved 2026-10-27.
+↑ Fernholz, Tim (2026-10-27). "Frontier AI labs say their models refuted the Exponential Time Hypothesis. What does that mean?". TechCrunch. Retrieved 2026-10-27.
+↑ Stokel-Walker, Chris (2026-10-27). "AI refutes 30-year-old mathematical assumption in computer science". New Scientist. Retrieved 2026-10-27.
+↑ Shimkus, Ben (2026-10-27). "What smart people are saying about OpenAI's Exponential Time Hypothesis claim". Business Insider. Retrieved 2026-10-27.
+↑ o(n)</sup> Time Algorithm for 3-SAT"},"website":{"wt":"Hexagon"},"url":{"wt":"https://hexagonmath.org/2610.00577v1"},"access-date":{"wt":"2026-10-27"}},"i":0}}]}'/>"A 2o(n) Time Algorithm for 3-SAT". Hexagon. 2026-10-27. Retrieved 2026-10-27.
+1 2 "math/lean/docs/378.md at main · openai/math". GitHub. Retrieved 2026-10-27.
+↑ Rozhon, Vasek (2026-11-13). "Ryan O'Donnell on the Exponential Time Hypothesis". Notes. Retrieved 2026-11-19.
+1 2 3 Woeginger, Gerhard (2003), "Exact algorithms for NP-hard problems: A survey", Combinatorial Optimization — Eureka, You Shrink! (PDF), Lecture Notes in Computer Science, vol. 2570, Springer-Verlag, pp. 185–207, doi:10.1007/3-540-36478-1_17, ISBN 978-3-540-00580-3, S2CID 289357, archived from the original (PDF) on 2020-09-30, retrieved 2011-03-31
+1 2 3 Pătraşcu, Mihai; Williams, Ryan (2010), "On the possibility of faster SAT algorithms", Proc. 21st ACM/SIAM Symposium on Discrete Algorithms (SODA 2010) (PDF), pp. 1065–1075
+↑ Feige, Uriel; Kilian, Joe (1997), "On limited versus polynomial nondeterminism", Chicago Journal of Theoretical Computer Science, 1: 1–20, doi:10.4086/cjtcs.1997.001
+1 2 Chen, Jianer; Huang, Xiuzhen; Kanj, Iyad A.; Xia, Ge (2006), "Strong computational lower bounds via parameterized complexity", Journal of Computer and System Sciences, 72 (8): 1346–1367, doi:10.1016/j.jcss.2006.04.007
+↑ Karpinski, Marek; Schudy, Warren (2010), "Faster Algorithms for Feedback Arc Set Tournament, Kemeny Rank Aggregation and Betweenness Tournament", Proc. ISAAC 2010, Part I, Lecture Notes in Computer Science, vol. 6506, pp. 3–14, arXiv:1006.4396, doi:10.1007/978-3-642-17517-6_3, ISBN 978-3-642-17516-9, S2CID 16512997
+↑ Cygan, Marek; Fomin, Fedor V.; Kowalik, Lukasz; Lokshtanov, Daniel; Marx, Daniel; Pilipczuk, Marcin; Pilipczuk, Michal; Saurabh, Saket (2015), Parameterized Algorithms, Springer, p. 555, ISBN 978-3-319-21274-6
+↑ Cygan, Marek; Pilipczuk, Marcin; Pilipczuk, Michał (2016), "Known algorithms for edge clique cover are probably optimal", SIAM Journal on Computing, 45 (1): 67–83, arXiv:1203.1754, doi:10.1137/130947076, MR 3448348, S2CID 11264145
+↑ Williams, Ryan (2010), "Improving exhaustive search implies superpolynomial lower bounds", Proc. 42nd ACM Symposium on Theory of Computing (STOC 2010), New York, NY, USA: ACM, pp. 231–240, doi:10.1145/1806689.1806723, ISBN 978-1-4503-0050-6, S2CID 651703
+Further reading
+[edit]
+Dantsin, Evgeny; Wolpert, Alexander (2010), "On moderately exponential time for SAT", Theory and Applications of Satisfiability Testing–SAT 2010, Lecture Notes in Computer Science, vol. 6175, Springer-Verlag, pp. 313–325, doi:10.1007/978-3-642-14186-7_27, ISBN 978-3-642-14185-0
+v
+t
+e
+Computational hardness assumptions
+Number theoretic
+Integer factorization
+Phi-hiding
+RSA problem
+Strong RSA
+Quadratic residuosity
+Decisional composite residuosity
+Higher residuosity
+Group theoretic
+Discrete logarithm
+Diffie-Hellman
+Decisional Diffie–Hellman
+Computational Diffie–Hellman
+Pairings
+External Diffie–Hellman
+Sub-group hiding
+Decision linear
+Lattices
+Shortest vector problem (gap)
+Closest vector problem (gap)
+Learning with errors
+Ring learning with errors
+Short integer solution
+Non-cryptographic
+Exponential time hypothesis
+Unique games conjecture
+Planted clique conjecture
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Exponential_time_hypothesis&oldid=1390503441"
+					Category: Computational hardness assumptions
+Hidden categories: Articles with short description
+Short description is different from Wikidata
+All articles with vague or ambiguous time
+Vague or ambiguous time from October 2026
+Articles containing potentially dated statements from November 2026
+All articles containing potentially dated statements
+	 This page was last edited on 9 December 2026, at 17:34 (UTC).
+	Page was rendered with Parsoid.
+	Text is available under the Creative Commons Attribution-ShareAlike 4.0 License;
+additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy. Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc., a non-profit organization.
+	Privacy policy
+	About Wikipedia
+	Disclaimers
+	Contact Wikipedia
+	Legal & safety contacts
+	Code of Conduct
+	Developers
+	Statistics
+	Cookie statement
+	Mobile view
+Search
+						Search
+Toggle the table of contents
+				Exponential time hypothesis
+8 languages
+Add topic

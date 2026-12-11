@@ -1,0 +1,80 @@
+
+ A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm
+ What a lovely hat
+ Is it made out of tin foil?
+ Cryptology ePrint Archive
+ Papers
+ Updates from the last:
+ 7 days
+ 31 days
+ 6 months
+ 365 days
+ Listing by year
+ All papers
+ Compact view
+ Subscribe
+ How to cite
+ Harvesting metadata
+ Submissions
+ Submit a paper
+ Revise or withdraw a paper
+ Acceptance and publishing conditions
+ About
+ Goals and history
+ News
+ Statistics
+ Contact
+ Search
+ Advanced search
+ Paper 2026/3187
+ A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm
+ Akshima, Ruhr University Bochum
+ Renas Bacho, Ruhr University Bochum
+ Yu-Hsuan Huang, Max Planck Institute for Security and Privacy
+ Eike Kiltz, Ruhr University Bochum, Max Planck Institute for Security and Privacy
+ Aysan Nishaburi, Ruhr University Bochum
+ Samin Nooripoor, Ruhr University Bochum
+ Noah Tittelbach, Ruhr University Bochum
+ Emiel Wiedijk, Ruhr University Bochum
+ Abstract
+ We give a classical algorithm for computing discrete logarithms on elliptic curves over $b$-bit prime fields in expected time $2^{O(b/(\log b)^{1/4})}$. For a prime-order subgroup of order $r$, the best previously known general-purpose classical algorithm was Pollard's rho method, which matches the generic square-root bound of $\Theta(\sqrt r)$ group operations in expectation. Our algorithm beats this bound asymptotically whenever $\log r=\Theta(b)$.
+Our conceptual contribution is to use Boolean tensor networks (BTNs) as a tool for deriving subexponential attacks. We encode the relation-finding step of index calculus with randomly hashed factor bases as a BTN and find relations using OpenAI's contraction algorithm [Ope26, Theorem D.1], which runs in time $2^{O(s/\sqrt{\log s})}$ on networks with $s$ edges and low maximum degree. We then recover the discrete logarithm by linear algebra. The only curve-specific ingredients are $O(b)$-edge encodings of group membership and addition. This covers elliptic curves of arbitrary cofactor and Jacobians of fixed-genus hyperelliptic curves, for any base point of known order.
+More generally, we obtain an expected running time of $2^{O(n/(\log n)^{1/4})}$ for groups of known $n$-bit prime order whose elements have $O(1)$ coordinates over an $O(n)$-bit prime field and whose group law can be verified by a constant-size arithmetic circuit over that field with $O(1)$ witness inputs.
+Our estimated crossover with Pollard's rho lies far beyond the group sizes of deployed curves such as NIST P-256, NIST P-521, and Ed25519.
+ Metadata
+ Available format(s)
+ PDF
+ Category
+ Attacks and cryptanalysis
+ Publication info
+ Preprint. 
+ Keywords
+ elliptic curvehyperelliptic curvediscrete logarithmsubexponential timeindex calculus
+ Contact author(s)
+ akshima akshima @ rub de
+renas bacho @ rub de
+yu-hsuan huang @ mpi-sp org
+eike kiltz @ rub de
+aysan nishaburi @ rub de
+samin nooripoor @ rub de
+noah tittelbach @ rub de
+emiel wiedijk @ rub de
+ History
+ 2026-12-09: approved
+ 2026-12-03: received
+ See all versions
+ Short URL
+ https://ia.cr/2026/3187
+ License
+ CC BY
+ BibTeX 
+ Copy to clipboard
+@misc{cryptoeprint:2026/3187,
+ author = {Akshima and Renas Bacho and Yu-Hsuan Huang and Eike Kiltz and Aysan Nishaburi and Samin Nooripoor and Noah Tittelbach and Emiel Wiedijk},
+ title = {A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm},
+ howpublished = {Cryptology {ePrint} Archive, Paper 2026/3187},
+ year = {2026},
+ url = {https://eprint.iacr.org/2026/3187}
+}
+ Note: In order to protect the privacy of readers, eprint.iacr.org
+ does not use cookies or embedded third party content.

@@ -1,0 +1,340 @@
+Upcoming Anthropic paper on module lattices: any details?
+Groups
+Groups
+Search
+Conversations
+All groups and messages
+Send feedback to Google
+Help
+Training
+Groups
+Groups
+pqc-forum
+Conversations
+About
+Privacy • Terms
+
+
+
+
+Upcoming Anthropic paper on module lattices: any details?
+4,637 views
+Skip to first unread message
+
+Gokul Sivasubramanian
+Nov 30, 2026, 11:12:49 AM (9 days ago) Nov 30
+
+
+
+to pqc-forum
+Hi all,
+There is talk on X of an upcoming Anthropic paper titled "Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings".
+Does anyone here have details on it yet, or a sense of whether it touches ML-KEM or ML-DSA?
+Don't want to alarm anyone, might be a marketing stunt, can't prove until we get a CRQC even after the paper release.
+Regards, Gokul Sivasubramanian
+Quantum Sequrity, Inc.
+Ondřej Surý
+Nov 30, 2026, 12:15:18 PM (9 days ago) Nov 30
+
+
+
+to Gokul Sivasubramanian, pqc-forum
+This is not first hand information, but apparently someone thought that posting SHA-2 of the paper title was a good idea. Someone else than thought that cross-verification is needed and posted SHA-3 hash of the same title.
+And third party was able to bruteforce the title out of the hash (presumably with the help of frequency analysis on the crypto paper titles, but that’s just my assumption).
+Coeague of mine saw theis title on mastodon: Quasi-polynomial can mean a galactic algorithm so we have to wait
+Ondřej
+--
+Ondřej Surý
+On 30. 11. 2026, at 18:13, Gokul Sivasubramanian <quantum...@gmail.com> wrote:
+﻿Hi all,
+
+--
+You received this message because you are subscribed to the Google Groups "pqc-forum" group.
+To unsubscribe from this group and stop receiving emails from it, send an email to pqc-forum+...@list.nist.gov.
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/f83822dc-ec49-4e5b-b5d3-32f4d5963026n%40list.nist.gov.
+Mike Gardiner
+Nov 30, 2026, 12:48:53 PM (9 days ago) Nov 30
+
+
+
+to Ondřej Surý, Gokul Sivasubramanian, pqc-forum
+There is no evidence the hash was brute-forced, and a blind search over English phrasings seems implausible given how long and specific the title is. More likely someone who attended the MIT event, or has seen the paper, shared the title.
+This whole event of rumours and creation of cirg.org hasnt been handled very well.
+
+
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/D53999ED-F0A1-4983-82FF-39898BE980E2%40sury.org.
+Greg Maxwell
+Nov 30, 2026, 3:16:50 PM (9 days ago) Nov 30
+
+
+
+to Mike Gardiner, Ondřej Surý, Gokul Sivasubramanian, pqc-forum
+Two people I know who had no access independently recovered the title, I watched their development in progress-- e.g. one scraped about 3 million paper titles, trained a small transformer compressor on them, then decompressed a counter. English language strings have less entropy than people usually expect, and hardware is faster than people expect-- my deskside gpu cluster does about 300 billion sha256 attempts/sec. (and mismatch between hashing speed and language model speed can be corrected by small kernels to boost the search by trying small typographic/caps variations)
+This is a predictable result from posting just the hashed title, and if you thought otherwise it may suggest that your intuitions about probability conditioned search could use some improvement. :) In the past for security precommitments in the Bitcoin project we salted the strings (by including a short random suffix) specifically due to this issue.
+The parties distributing the unsalted hashes are well known outspoken self-promoters and could have been *easily* predicted to compromise confidentiality in one way or another. This shows the authors/parties with original access lack sufficient professional experience to determine who they can share the material with and can't without it being leaked (or abused, be it for self-promotion, market manipulation, etc) and, as a result, should instead favor full disclosure over limited releases. In any case, since the title is out Anthropic should have the courtesy to release the embargo because the vacuum of expert commentary so far is likely a direct result of people *attempting* to abide by their confidentiality obligations and it is a disservice to both them and the public to leave this in the realm of speculation with the people whose speculation would be most interesting implicitly gagged by their exposure to non-public information.
+Of course, since there are no CRQC yet, the result should not directly be an immediate risk however it was released or leaked, regardless of the factors in the quasipolynomial result. Of course, there may be a risk of fast-following improvements (e.g. a classical attack inspired by the quantum attack) but surely no one would have deployed MLKEM without hybriding with a more mature/conservative algorithm ...
+
+
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/CABMfZFJq%2BTU%2BLpW_N3yO8%2BZy0vYVP%2BXE6A4Hfma37Fz11RqvtQ%40mail.gmail.com.
+Greg Maxwell
+Nov 30, 2026, 5:17:40 PM (9 days ago) Nov 30
+
+
+
+to Gokul Sivasubramanian, pqc-forum
+https://cirg.org/statements/1/
+
+
+--
+
+Tony Arcieri
+Nov 30, 2026, 5:22:15 PM (9 days ago) Nov 30
+
+
+
+to pqc-forum
+"the reported attack falls far short of compromising the current NIST standards, and delaying the transition would prolong reliance on existing systems that can be broken with far fewer quantum resources than this new attack requires"
+
+
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/CAAS2fgRKf4vUw2yZCXATuPGY7_HJ%2B-805%2Bn1askB8vJw%2BkdQ8Q%40mail.gmail.com.
+--
+Tony Arcieri
+Daniel Apon
+Nov 30, 2026, 7:45:06 PM (9 days ago) Nov 30
+
+
+
+to Tony Arcieri, pqc-forum
+https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf
+On Tuesday, December 1, 2026, Tony Arcieri <bas...@gmail.com> wrote:
+"the reported attack falls far short of compromising the current NIST standards, and delaying the transition would prolong reliance on existing systems that can be broken with far fewer quantum resources than this new attack requires"
+On Mon, Nov 30, 2026 at 4:17 PM Greg Maxwell <gmax...@gmail.com> wrote:
+https://cirg.org/statements/1/
+On Mon, Nov 30, 2026 at 6:13 PM Gokul Sivasubramanian <quantum...@gmail.com> wrote:
+Hi all,
+There is talk on X of an upcoming Anthropic paper titled "Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings".
+Does anyone here have details on it yet, or a sense of whether it touches ML-KEM or ML-DSA?
+Don't want to alarm anyone, might be a marketing stunt, can't prove until we get a CRQC even after the paper release.
+Regards, Gokul Sivasubramanian
+Quantum Sequrity, Inc.
+--
+You received this message because you are subscribed to the Google Groups "pqc-forum" group.
+To unsubscribe from this group and stop receiving emails from it, send an email to pqc-forum+unsubscribe@list.nist.gov.
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/f83822dc-ec49-4e5b-b5d3-32f4d5963026n%40list.nist.gov.
+--
+You received this message because you are subscribed to the Google Groups "pqc-forum" group.
+To unsubscribe from this group and stop receiving emails from it, send an email to pqc-forum+unsubscribe@list.nist.gov.
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/CAAS2fgRKf4vUw2yZCXATuPGY7_HJ%2B-805%2Bn1askB8vJw%2BkdQ8Q%40mail.gmail.com.
+--
+Tony Arcieri
+--
+You received this message because you are subscribed to the Google Groups "pqc-forum" group.
+To unsubscribe from this group and stop receiving emails from it, send an email to pqc-forum+unsubscribe@list.nist.gov.
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/CAHOTMV%2B0MtCAP454%2B2UaVOsrHaM%2BXLS5RSAYFeg%3DWZZC%3DBO%2BTQ%40mail.gmail.com.
+D. J. Bernstein
+Nov 30, 2026, 8:25:09 PM (9 days ago) Nov 30
+
+
+
+to pqc-...@list.nist.gov
+Greg Maxwell writes:
+> instead favor full disclosure over limited releases
+Yes. With the paper available, many people can look at it and rapidly
+see that Table 2 reports a cost exponential in k^4 (k^2 + log n)^2 for
+attacking lattice problems of rank k over \Z[x]/(x^n+1). Unless the base
+of the exponential is super-small, this will clearly be more expensive
+than well-known small^(kn) attacks for typical sizes of k and n.
+If the full paper had been the initial disclosure then probably there
+would still have been some hype---sure, k^4 (k^2 + log n)^2 is below kn
+for large enough values of n, and maybe this is a step towards something
+that matters for cryptographic sizes---but errors such as
+https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer
+saying "Claude maker appears to have developed algorithm that can break
+a widely used standard for post-quantum cryptography" would have been
+less likely to happen. Many more people would have been in a position to
+rapidly correct this error if it did happen.
+It's normal for scientists to check their work before publication. It's
+good to hear that Anthropic built computer-checked proofs here to try to
+avoid errors. The paper, like dozens of other lattice-attack papers this
+year, sounds like it accomplishes something new. But the way that some
+bits of information were dribbled out led millions of non-cryptographers
+to wildly inflated ideas of what this particular paper accomplishes.
+Why didn't Anthropic simply post the paper after checking it? And what
+exactly does https://cirg.org/statements/1/ mean by "responsible
+disclosure"? Does that include what happened here?
+---D. J. Bernstein
+
+signature.asc
+
+Gokul Sivasubramanian
+Dec 1, 2026, 1:46:42 PM (8 days ago) Dec 1
+
+
+
+to pqc-forum, D. J. Bernstein, pqc-...@list.nist.gov
+Thanks Ondřej, Mike, Greg, Tony, Daniel and Dan for the replies. Ondřej's colleague guessed right: the paper itself calls its algorithms galactic.
+Now that the papers are out, here is our reading, for anyone who finds this thread later:
+- Anthropic released four papers with a Lean 4 formalization: https://github.com/anthropics/formal-math/tree/main/lattices
+- The main result is a quantum algorithm for module lattices of small rank over power-of-two cyclotomic rings that runs in quasi-polynomial time as the ring degree n grows. It covers random search Module-LWE instances with small
+secret and error.
+- ML-KEM and ML-DSA keep n = 256 and gain security by raising the rank, and the paper says its algorithms are impractical for their parameter sets (for ML-KEM-512, some of its Gaussian-sampling instances have rank above 2^10400,
+Section 9.6).
+- The Cryptography Incident Review Group (CIRG), 30 November 2026: "At present, the reported attack falls far short of compromising the current NIST standards" (https://cirg.org/statements/1/). It recommends continuing the transition.
+The CRYSTALS team says the attack is currently far less efficient than the best known classical attacks.
+- Still open: CIRG expects the attack to be improved; the paper does not treat Falcon keys (asked in the FN-DSA thread), plain LWE and SIS, or the Module-SIS side of ML-DSA; and the IRTF Crypto Forum Research Group (CFRG) has started
+a review of alternatives.
+Conclusion: nothing here calls for changing deployed ML-KEM or ML-DSA today or slowing migration. CIRG's practical advice stands: the highest security level the application allows, hybrids that mix different assumptions, and systems
+that can swap algorithms.
+Regards, Gokul Sivasubramanian
+Quantum Sequrity, Inc.
+
+Greg Maxwell
+Dec 1, 2026, 2:29:09 PM (8 days ago) Dec 1
+
+
+
+to Gokul Sivasubramanian, pqc-forum, D. J. Bernstein
+A question worth giving some thought to is how these (and other recent results) would have impacted the standardization process if counterfactually they were known earlier.
+It's OKAY for an outcome to be "no action" due to the cost of altering a deployed standard, but it should be clear when that's what is being done since not every case has the same compatibility concerns and because of the light it shines on what the requirements actually were.
+Would an algorithm have been selected that had a (useless) galactic polynomial time attack when alternatives with no such attack had similar performance?
+
+
+--
+You received this message because you are subscribed to the Google Groups "pqc-forum" group.
+To unsubscribe from this group and stop receiving emails from it, send an email to pqc-forum+...@list.nist.gov.
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/466844c2-e15c-4f0c-9fcb-4233061be01fn%40list.nist.gov.
+Sophie Schmieg
+Dec 1, 2026, 3:18:22 PM (8 days ago) Dec 1
+
+
+
+to Greg Maxwell, Gokul Sivasubramanian, pqc-forum, D. J. Bernstein
+These algorithms? Probably no action. We scale the security of ML-KEM/ML-DSA via the rank of the module already, and not via the degree of the number field, so ignoring the fact that nothing is defined for more than exactly three points each, the result did not even change the exponential asymptotic of ML-KEM/ML-DSA.
+There is definitely a huge theoretical value here, showing that MLWE is strictly weaker than LWE in a certain, not very practical sense in at least some parametrizations, but given that we scale security via the module rank, that alone would not mean a change in course per se.
+In the hypothetical scenario that things get improved to the point of usefulness, it would be imaginable to scale k even higher, in the limit ending up with FrodoKEM. While it makes options like NTRUPrime ever so slightly more desirable from a security perspective, the lack of NTT optimization combined with the fact that we don't actually know that specifically cyclotomic number fields of power of 2 degrees are the only instances weaker than generic LWE (As far as I know, Anthropic has not looked, so their result having this limitation is a form of survivorship bias), still makes things tilt in favor of ML-KEM.
+If number field powered results keep piling up, I would consider FrodoKEM the correct fallback. In such a scenario, we clearly would not understand number fields well enough to rely on them for either lattice or code based schemes, and both structured lattices and codes are deeply tied to number fields in their mathematics.
+In a way, ML-KEM/ML-DSA are a conservative choice since they can have their parameters chosen to resemble those of FrodoKEM (with all downsides). However, we are way past the point in deployment that merely behavior at the limit can be taking into account. We have three parametrization points, if those turn out to be insecure, we would need a new standard, as ML-KEM2048 or ML-DSA16,15 is not defined by NIST (and while easy to modify, someone needs to actually do the math for values of all the derived parameters). This is more similar to having to invent a P1024 if one wanted to deploy elliptic curves of that size (and has an eternity to wait for the curve operations to finish), as opposed to RSA, where scaling up the security parameter is straightforward enough to have the scheme already defined for all sizes.
+So would NIST having chosen a different scheme? I don't know, probably not, the alternative, FrodoKEM (if we assume that the specific shape of the number field exploited is survivership bias) is a huge cost making the PQC migration much more difficult in practice.
+
+
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/CAAS2fgSa3u%3DfvURWJ60Fdfz%3DExEmtQbzaPeuMmEjkxVyWRHd5g%40mail.gmail.com.
+--
+Sophie Schmieg | Information Security Engineer | ISE Crypto | ssch...@google.com
+Raymond Chang
+Dec 2, 2026, 12:50:19 AM (8 days ago) Dec 2
+
+
+
+to pqc-forum
+Dear Gokul and all,
+Thanks to Gokul for pointing me to Table 2 and Sections 9.6 and 12.5 of Paper 1, and for suggesting that I bring my questions to the forum.
+I am particularly interested in the rank dependence of the algorithm. The exponential dependence on
+k^4(k^2 + log n)^2
+seems important when considering ML-KEM and ML-DSA, since both retain a fixed ring degree of n = 256 across their standardized parameter sets.
+What caught my attention, however, was the reported rank exceeding 2^10400 for some of the sampling lattices arising in the analysis of ML-KEM-512. This is quite different from the rank of the original module lattice.
+I have three questions:
+Which part of the construction accounts for most of this increase in rank?
+Is such a large intermediate rank inherent in the approach, or could a different representation or sampling construction substantially reduce it?
+Would reducing the intermediate rank necessarily come at the expense of the approximation guarantees?
+It seems to me that, for fixed ring degree, understanding the source of this rank expansion may be at least as important as improving the asymptotic dependence on n.
+There is also a separate question concerning ML-DSA. Since the analysis does not address the relevant Module-SIS instances at standardized ML-DSA parameters, I would be interested in hearing how others assess the implications for signature security, particularly in relation to key recovery versus forgery.
+My own work involves threshold ML-DSA and side-channel-resistant hardware. The distinction between an attack on the underlying mathematical assumptions and an attack on the implementation is therefore of particular interest to me.
+I would appreciate any insights, especially from those who have worked through the sampling construction in detail.
+Best regards,
+Raymond Chang
+Codebat Technologies Inc.
+Raymond Chang
+Dec 2, 2026, 1:01:26 AM (8 days ago) Dec 2
+
+
+
+to Greg Maxwell, Gokul Sivasubramanian, pqc-forum, D. J. Bernstein
+Greg,
+I think the distinction you raise between selecting a new standard and retaining an already deployed one is important.
+A decision not to change an existing standard may be entirely reasonable on the basis of concrete attack costs, migration costs and compatibility. That does not necessarily answer whether the same algorithm would have been selected had these results been available during standardization.
+One aspect I would like to understand better is the source of the intermediate rank expansion discussed in Section 9.6.
+Gokul pointed out that some Gaussian-sampling instances associated with ML-KEM-512 have ranks exceeding 2^10400. Is this expansion inherent in the underlying mathematical approach, or does it arise from the particular sampling construction used in the paper?
+For ML-KEM and ML-DSA, where n remains fixed at 256, this seems at least as relevant as the asymptotic dependence on ring degree.
+The separate discussion concerning FN-DSA is also interesting, given its different parameter scaling strategy. I would be interested to see whether a comparison of these scaling strategies could inform future standardization decisions.
+From a hardware design perspective, there is a substantial difference between changing a cryptographic primitive before silicon implementation and replacing it after deployment.
+This makes the standardization question particularly relevant to hardware architecture, even when the immediate cryptanalytic risk remains negligible.
+Best regards,
+Raymond Chang
+Greg Maxwell <gmax...@gmail.com> 於 2026年12月2日週三 上午4:28寫道：
+
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/CAAS2fgSa3u%3DfvURWJ60Fdfz%3DExEmtQbzaPeuMmEjkxVyWRHd5g%40mail.gmail.com.
+Quantum Sequrity
+Dec 2, 2026, 8:51:56 PM (7 days ago) Dec 2
+
+
+
+to Raymond Chang, Greg Maxwell, pqc-forum, D. J. Bernstein
+Hi Raymond, all,
+On the source of the rank expansion, Section 23.5 of paper 1 covers it. Remark 23.9 explains where the large sampling ranks come from and gives a lower bound for them in this construction; the ML-KEM-512 figure in Section 9.6 cites it. Remark 23.8 adds an open question from the authors: they do not know whether a rank-two algorithm with a polynomial expected number of steps exists, and if one does, some quasi-polynomial factors in their main theorems can be dropped.
+Whether a substantially different approach could avoid the expansion, the paper does not say.
+Regards,
+Gokul Sivasubramanian
+
+Raymond Chang
+Dec 2, 2026, 11:30:34 PM (7 days ago) Dec 2
+
+
+
+to Quantum Sequrity, Greg Maxwell, pqc-forum, D. J. Bernstein
+Hi Gokul, Greg, and all,
+Thank you, Gokul. The distinction between Remarks 23.8 and 23.9 is particularly helpful.
+If I understand your explanation correctly, the lower bound in Remark 23.9 concerns the sampling ranks arising from the present construction, rather than a general lower bound applicable to every possible algorithm for the underlying module-lattice problems.
+The open question in Remark 23.8 therefore deserves particular attention.
+I would like to distinguish three potentially different issues:
+Whether the intermediate rank expansion is unavoidable within the current construction.
+Whether a rank-two algorithm with a polynomial expected number of steps could reduce or avoid that expansion, or merely remove certain quasi-polynomial factors elsewhere in the overall complexity.
+Whether a substantially different construction could preserve the essential mathematical results while maintaining intermediate lattices of significantly smaller integer rank.
+The distinction matters because the present computational infeasibility of the algorithm and the existence of a structural barrier against future improvements are two different security considerations.
+For long-lived cryptographic hardware, understanding which limitations are structural and which are construction-specific could be valuable when evaluating future algorithm choices and crypto-agility requirements.
+This is not an argument for changing the deployed standards today. Rather, it is a question about the long-term significance of the mathematical bottleneck.
+I intend to examine Section 23.5 and the two remarks more closely, including their relationship to the Lean formalization.
+Thank you again for identifying the relevant sections.
+Best regards,
+Raymond Chang
+Codebat Technologies Inc.
+Quantum Sequrity <go...@quantumsequrity.com> 於 2026年12月3日週四 上午10:51寫道：
+
+Joshua Holden
+Dec 6, 2026, 12:47:43 PM (3 days ago) Dec 6
+
+
+
+to pqc-forum, Raymond Chang, pqc-forum
+Hi, Raymond,
+Keep in mind that without a proof that P <> NP, we are fairly unlikely (I won't say impossible without more thought) to get any "general lower bound applicable to every possible algorithm for the underlying module-lattice problems".
+----Josh
+
+Raymond Chang
+Dec 7, 2026, 12:26:52 AM (3 days ago) Dec 7
+
+
+
+to Joshua Holden, pqc-forum
+Hi Josh,
+Thank you, that is a fair point and I agree with it.
+I should clarify that I was not suggesting an unconditional lower bound over all possible algorithms is within reach. As you say, that would amount to a complexity separation we do not have.
+The distinction I was trying to draw is really between two kinds of statement. One is construction-specific: whether the intermediate rank expansion is forced by the particular construction in Section 23.5, and whether a substantially different construction could preserve the results while keeping the intermediate lattices at a smaller integer rank. That is the open question in Remark 23.8, and it seems approachable without touching P vs NP.
+The other kind is the general-algorithm question, whether a rank-two algorithm with polynomial expected steps could avoid the expansion rather than just removing quasi-polynomial factors elsewhere. That is the one that runs straight into the barrier you describe, and I agree we should not expect an unconditional answer there.
+So my interest is mainly in the first kind. Even a conditional or relativized barrier, under a stated assumption or relative to an oracle, would be useful when reasoning about crypto-agility for long-lived hardware, since it would tell us whether a limitation is likely structural or an artifact of this construction. That is a weaker claim than a general lower bound, but it is the one that bears on future algorithm choices.
+I will look more closely at Section 23.5 and the two remarks, including how they line up with the Lean formalization, and follow up if anything concrete comes out of it.
+Best regards,
+Raymond Chang
+Codebat Technologies Inc.
+Joshua Holden <hol...@rose-hulman.edu> 於 2026年12月7日週一 上午2:47寫道：
+
+Reply all
+Reply to author
+Forward
+
+0 new messages
+
+Search
+Clear search
+Close search
+Google apps
+Main menu

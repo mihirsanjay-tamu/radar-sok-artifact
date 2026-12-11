@@ -1,0 +1,346 @@
+[[C420]]
+META
+dc.identifier = 10.1007/978-3-030-26951-7_6
+dc.description = This paper has four main contributions. First, we calculate the predicted difference distribution of Speck32/64 with one specific input difference under the Markov assumption completely for up to eight rounds and verify that this yields a globally fairly good...
+citation_pdf_url = https://link.springer.com/content/pdf/10.1007/978-3-030-26951-7_6.pdf
+citation_fulltext_html_url = https://link.springer.com/chapter/10.1007/978-3-030-26951-7_6
+citation_abstract_html_url = https://link.springer.com/chapter/10.1007/978-3-030-26951-7_6
+citation_inbook_title = Advances in Cryptology – CRYPTO 2019
+citation_title = Improving Attacks on Round-Reduced Speck32/64 Using Deep Learning
+citation_publication_date = 2019
+citation_firstpage = 150
+citation_lastpage = 179
+citation_language = en
+citation_doi = 10.1007/978-3-030-26951-7_6
+citation_issn = 1611-3349
+citation_isbn = 978-3-030-26951-7
+citation_conference_series_id = springer/crypto, dblp/crypto
+citation_conference_title = Annual International Cryptology Conference
+citation_conference_abbrev = CRYPTO
+citation_author = Gohr, Aron
+citation_author_institution = Bundesamt für Sicherheit in der Informationstechnik (BSI)
+citation_publisher = Springer, Cham
+citation_springer_api_url = http://api.springer.com/xmldata/jats?q=doi:10.1007/978-3-030-26951-7_6&api_key=
+TEXT
+ 
+ Improving Attacks on Round-Reduced Speck32/64 Using Deep Learning | Springer Nature Link 
+ Skip to main content 
+ Advertisement
+ Log in 
+ Menu 
+ Find a journal
+ Publish with us
+ Track your research
+ Search 
+ Saved research 
+ Cart 
+ Home 
+ Advances in Cryptology – CRYPTO 2019 
+ Conference paper 
+ Improving Attacks on Round-Reduced Speck32/64 Using Deep Learning
+ Conference paper
+ First Online: 01 August 2019 
+ pp 150–179 
+ Cite this conference paper 
+ Save conference paper 
+ View saved research 
+ Advances in Cryptology – CRYPTO 2019 
+ (CRYPTO 2019) 
+ Aron Gohr 10 
+ Part of the book series: 
+ Lecture Notes in Computer Science ((LNSC,volume 11693))
+ Included in the following conference series:
+ Annual International Cryptology Conference 
+ 6485 Accesses 
+ 239 Citations 
+ 9 
+ Altmetric 
+ Abstract
+ This paper has four main contributions. First, we calculate the predicted difference distribution of Speck32/64 with one specific input difference under the Markov assumption completely for up to eight rounds and verify that this yields a globally fairly good model of the difference distribution of Speck32/64. Secondly, we show that contrary to conventional wisdom, machine learning can produce very powerful cryptographic distinguishers: for instance, in a simple low-data, chosen plaintext attack on nine rounds of Speck, we present distinguishers based on deep residual neural networks that achieve a mean key rank roughly five times lower than an analogous classical distinguisher using the full difference distribution table. Thirdly, we develop a highly selective key search policy based on a variant of Bayesian optimization which, together with our neural distinguishers, can be used to reduce the remaining security of 11-round Speck32/64 to roughly 38 bits. This is a significant improvement over previous literature. Lastly, we show that our neural distinguishers successfully use features of the ciphertext pair distribution that are invisible to all purely differential distinguishers even given unlimited data.
+ While our attack is based on a known input difference taken from the literature, we also show that neural networks can be used to rapidly (within a matter of minutes on our machine) find good input differences without using prior human cryptanalysis. Supplementary code and data for this paper is available at https://github.com/agohr/deep_speck .
+ This is a preview of subscription content, log in via an institution 
+ to check access.
+ Access this chapter
+ Log in via an institution 
+ Subscribe and save
+ Springer+ 
+ from $39.99 /Month
+ Receive 10 units per month
+ Download 1 article/chapter for 1 unit
+ Get selected eBooks for 7 units
+ Cancel anytime
+ View plans 
+ Buy Now
+ Chapter
+ USD 29.95
+ Price excludes VAT (USA)
+ Available as PDF
+ Read on any device
+ Instant download
+ Own it forever
+ Buy Chapter 
+ eBook
+ USD 119.00
+ Price excludes VAT (USA)
+ Available as EPUB and PDF
+ Read on any device
+ Instant download
+ Own it forever
+ Buy eBook 
+ Softcover Book
+ USD 159.99
+ Price excludes VAT (USA)
+ Compact, lightweight edition
+ Free shipping worldwide - view details 
+ Buy Softcover Book 
+ Tax calculation will be finalised at checkout
+ Purchases are for personal use only
+ Institutional subscriptions
+ Similar content being viewed by others
+ Deep Learning Assisted Key Recovery Attack for Round-Reduced Simeck32/64
+ Chapter 
+ © 2022 
+ Enhancing Differential-Neural Cryptanalysis
+ Chapter 
+ © 2022 
+ More Insight on Deep Learning-Aided Cryptanalysis
+ Chapter 
+ © 2023 
+ Explore related subjects
+ Discover the latest articles, books and news in related subjects, suggested using machine learning. 
+ Neural decoding 
+ Artificial Intelligence 
+ Cryptology 
+ Computer Science 
+ Machine Learning 
+ Learning algorithms 
+ Side-Channel Attack Analysis in Cryptographic Systems 
+ Notes
+ 1. As an implementation remark, note that with the neural networks used in this paper , the individual terms in the sum of Eq. 3 are up to a scale factor just the neural network outputs before application of the final sigmoid activation.
+ 2. Running the same code with different parameters, other attacks can be obtained. The code repository, for instance, contains parameters for a 12-round attack that is practical on a single PC (with the parameters used, average runtime is under an hour on a GeForce GTX 1080 Ti GPU and success rate is \(\approx \) 40%).
+ 3. Note that for our neural networks, this argument can be slightly strengthened if the final sigmoid activation is removed, since then distinguisher output on an individual ciphertext pair is just a linear combination of 64 somewhat independent intermediate network units.
+ References
+ Abadi, M., Andersen, D.G.: Learning to protect communications with adversarial neural cryptography. arXiv preprint arXiv:1610.06918 (2016)
+ Abed, F., List, E., Lucks, S., Wenzel, J.: Differential cryptanalysis of round-reduced Simon and Speck . In: Cid, C., Rechberger, C. (eds.) FSE 2014. LNCS, vol. 8540, pp. 525–545. Springer, Heidelberg (2015). https://doi.org/10.1007/978-3-662-46706-0_27 
+ Chapter 
+ Google Scholar 
+ Albrecht, M.R., Leander, G.: An all-in-one approach to differential cryptanalysis for small block ciphers. In: Knudsen, L.R., Wu, H. (eds.) SAC 2012. LNCS, vol. 7707, pp. 1–15. Springer, Heidelberg (2013). https://doi.org/10.1007/978-3-642-35999-6_1 
+ Chapter 
+ MATH 
+ Google Scholar 
+ Ankele, R., Kölbl, S.: Mind the gap – a closer look at the security of block ciphers against differential cryptanalysis. In: Cid, C., Jacobson, M. (eds.) SAC 2018. LNCS, vol. 11349, pp. 163–190. Springer, Cham (2019). https://doi.org/10.1007/978-3-030-10970-7_8 
+ Chapter 
+ Google Scholar 
+ Ashur, T., Bodden, D.: Linear cryptanalysis of reduced-round SPECK. In: Proceedings of the 37th Symposium on Information Theory in the Benelux, Werkgemeenschap voor Informatie-en Communicatietheorie (2016)
+ Google Scholar 
+ Awad, W.S., El-Alfy, E.-S.: Computational intelligence in cryptology. In: Improving Information Security Practices through Computational Intelligence, pp. 28–45 (2015)
+ Google Scholar 
+ Bahdanau, D., Cho, K., Bengio, Y.: Neural machine translation by jointly learning to align and translate. arXiv preprint arXiv:1409.0473 (2014)
+ Beaulieu, R., Shors, D., Smith, J., Treatman-Clark, S., Weeks, B., Wingers, L.: SIMON and SPECK: block ciphers for the Internet of Things. IACR Cryptology ePrint Archive 2015/585 (2015)
+ Google Scholar 
+ Beaulieu, R., Treatman-Clark, S., Shors, D., Weeks, B., Smith, J., Wingers, L.: The SIMON and SPECK lightweight block ciphers. In: 52nd ACM/EDAC/IEEE Design Automation Conference (DAC), 2015, pp. 1–6. IEEE (2015)
+ Google Scholar 
+ Biham, E., Chen, R.: Near-collisions of SHA-0. In: Franklin, M. (ed.) CRYPTO 2004. LNCS, vol. 3152, pp. 290–305. Springer, Heidelberg (2004). https://doi.org/10.1007/978-3-540-28628-8_18 
+ Chapter 
+ Google Scholar 
+ Biryukov, A., Velichkov, V., Le Corre, Y.: Automatic search for the best trails in ARX: application to block cipher Speck . In: Peyrin, T. (ed.) FSE 2016. LNCS, vol. 9783, pp. 289–310. Springer, Heidelberg (2016). https://doi.org/10.1007/978-3-662-52993-5_15 
+ Chapter 
+ Google Scholar 
+ Blondeau, C., Gérard, B.: Multiple differential cryptanalysis: theory and practice. In: Joux, A. (ed.) FSE 2011. LNCS, vol. 6733, pp. 35–54. Springer, Heidelberg (2011). https://doi.org/10.1007/978-3-642-21702-9_3 
+ Chapter 
+ Google Scholar 
+ Chen, C., Seff, A., Kornhauser, A., Xiao, J.: Deepdriving: learning affordance for direct perception in autonomous driving. In: 2015 IEEE International Conference on Computer Vision (ICCV), pp. 2722–2730. IEEE (2015)
+ Google Scholar 
+ Chollet, F., et al. Keras (2015). https://keras.io 
+ Chou, J.-W., Lin, S.-D., Cheng, C.-M.: On the effectiveness of using state-of-the-art machine learning techniques to launch cryptographic distinguishing attacks. In: Proceedings of the 5th ACM Workshop on Security and Artificial Intelligence, pp. 105–110. ACM (2012)
+ Google Scholar 
+ Clark, C., Storkey, A.: Training deep convolutional neural networks to play go. In: International Conference on Machine Learning, pp. 1766–1774 (2015)
+ Google Scholar 
+ Danziger, M., Henriques, M.A.A.: Improved cryptanalysis combining differential and artificial neural network schemes. In: 2014 International Telecommunications Symposium (ITS), pp. 1–5. IEEE (2014)
+ Google Scholar 
+ de Mello, F., Xexéo, J.: Identifying encryption algorithms in ECB and CBC modes using computational intelligence. J. Univ. Comput. Sci. 24 (1), 25–42 (2018)
+ Google Scholar 
+ Dinur, I.: Improved differential cryptanalysis of round-reduced speck. In: Joux, A., Youssef, A. (eds.) SAC 2014. LNCS, vol. 8781, pp. 147–164. Springer, Cham (2014). https://doi.org/10.1007/978-3-319-13051-4_9 
+ Chapter 
+ Google Scholar 
+ Gomez, A.N., Huang, S., Zhang, I., Li, B.M., Osama, M., Kaiser, L.: Unsupervised cipher cracking using discrete GANs. In International Conference on Learning Representations (2018)
+ Google Scholar 
+ Greydanus, S.: Learning the enigma with recurrent neural networks. arXiv preprint arXiv:1708.07576 (2017)
+ He, K., Zhang, X., Ren, S., Sun, J.: Deep residual learning for image recognition. In: Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition, pp. 770–778 (2016)
+ Google Scholar 
+ Hinton, G., Vinyals, O., Dean, J.: Distilling the knowledge in a neural network. arXiv preprint: arXiv 1503.02531 (2015)
+ Google Scholar 
+ Kingma, D.P., Ba, J.: Adam: a method for stochastic optimization. arXiv preprint arXiv:1412.6980 (2014)
+ Klimov, A., Mityagin, A., Shamir, A.: Analysis of neural cryptography. In: Zheng, Y. (ed.) ASIACRYPT 2002. LNCS, vol. 2501, pp. 288–298. Springer, Heidelberg (2002). https://doi.org/10.1007/3-540-36178-2_18 
+ Chapter 
+ Google Scholar 
+ Lagerhjelm, L.: Extracting information from encrypted data using deep neural networks. Master’s thesis, Umeå University (2018)
+ Google Scholar 
+ Lai, X., Massey, J.L., Murphy, S.: Markov ciphers and differential cryptanalysis. In: Davies, D.W. (ed.) EUROCRYPT 1991. LNCS, vol. 547, pp. 17–38. Springer, Heidelberg (1991). https://doi.org/10.1007/3-540-46416-6_2 
+ Chapter 
+ Google Scholar 
+ Laskari, E.C., Meletiou, G.C., Stamatiou, Y.C., Vrahatis, M.N.: Cryptography and cryptanalysis through computational intelligence. In: Nedjah, N., Abraham, A., Mourelle, L.M. (eds.) Computational Intelligence in Information Assurance and Security. Studies in Computational Intelligence, vol. 57, pp. 1–49. Springer, Heidelberg (2007). https://doi.org/10.1007/978-3-540-71078-3_1 
+ Chapter 
+ Google Scholar 
+ Lipmaa, H., Moriai, S.: Efficient algorithms for computing differential properties of addition. In: Matsui, M. (ed.) FSE 2001. LNCS, vol. 2355, pp. 336–350. Springer, Heidelberg (2002). https://doi.org/10.1007/3-540-45473-X_28 
+ Chapter 
+ Google Scholar 
+ Liu, Y., Kai, F., Wang, W., Sun, L., Wang, M.: Linear cryptanalysis of reduced-round SPECK. Inf. Process. Lett. 116 (3), 259–266 (2016)
+ Article 
+ MathSciNet 
+ Google Scholar 
+ Maghrebi, H., Portigliatti, T., Prouff, E.: Breaking cryptographic implementations using deep learning techniques. In: Carlet, C., Hasan, M.A., Saraswat, V. (eds.) SPACE 2016. LNCS, vol. 10076, pp. 3–26. Springer, Cham (2016). https://doi.org/10.1007/978-3-319-49445-6_1 
+ Chapter 
+ Google Scholar 
+ Paterson, K.G., Poettering, B., Schuldt, J.C.N.: Big bias hunting in amazonia: large-scale computation and exploitation of RC4 biases (invited paper). In: Sarkar, P., Iwata, T. (eds.) ASIACRYPT 2014. LNCS, vol. 8873, pp. 398–419. Springer, Heidelberg (2014). https://doi.org/10.1007/978-3-662-45611-8_21 
+ Chapter 
+ MATH 
+ Google Scholar 
+ Pelikan, M., Goldberg, D.E., Cantú-Paz, E.: BOA: the bayesian optimization algorithm. In: Proceedings of the 1st Annual Conference on Genetic and Evolutionary Computation, vol. 1, pp. 525–532. Morgan Kaufmann Publishers Inc. (1999)
+ Google Scholar 
+ Picek, S., Heuser, A., Guilley: Template attack vs bayes classifier. Technical report, Cryptology ePrint Archive, Report 2017/531/2017 (2016)
+ Google Scholar 
+ Picek, S., Samiotis, I.P., Kim, J., Heuser, A., Bhasin, S., Legay, A.: On the performance of convolutional neural networks for side-channel analysis. In: Chattopadhyay, A., Rebeiro, C., Yarom, Y. (eds.) SPACE 2018. LNCS, vol. 11348, pp. 157–176. Springer, Cham (2018). https://doi.org/10.1007/978-3-030-05072-6_10 
+ Chapter 
+ Google Scholar 
+ Rivest, R.L.: Cryptography and machine learning. In: Imai, H., Rivest, R.L., Matsumoto, T. (eds.) ASIACRYPT 1991. LNCS, vol. 739, pp. 427–439. Springer, Heidelberg (1993). https://doi.org/10.1007/3-540-57332-1_36 
+ Chapter 
+ Google Scholar 
+ Silver, D., et al.: Mastering the game of go with deep neural networks and tree search. Nature 529 (7587), 484–489 (2016)
+ Article 
+ Google Scholar 
+ Silver, D., et al.: A general reinforcement learning algorithm that masters chess, shogi, and go through self-play. Science 362 (6419), 1140–1144 (2018)
+ Article 
+ MathSciNet 
+ Google Scholar 
+ Silver, D., et al.: Mastering the game of go without human knowledge. Nature 550 (7676), 354 (2017)
+ Article 
+ Google Scholar 
+ Wu, Y., et al.: Google’s neural machine translation system: bridging the gap between human and machine translation. arXiv preprint arXiv:1609.08144 (2016)
+ Download references 
+ Acknowledgments
+ The author wishes to thank the anonymous reviewers for their questions and comments, as they helped him to improve the present paper.
+ Author information
+ Authors and Affiliations
+ Bundesamt für Sicherheit in der Informationstechnik (BSI), Bonn, Germany
+ Aron Gohr
+ Authors Aron Gohr View author publications 
+ Search author on: PubMed Google Scholar 
+ Corresponding author
+ Correspondence to
+ Aron Gohr .
+ Editor information
+ Editors and Affiliations
+ Georgia Institute of Technology, Atlanta, GA, USA
+ Alexandra Boldyreva
+ University of California at San Diego, La Jolla, CA, USA
+ Daniele Micciancio
+ Rights and permissions
+ Reprints and permissions 
+ Copyright information
+ © 2019 International Association for Cryptologic Research
+ About this paper
+ Cite this paper
+ Gohr, A. (2019). Improving Attacks on Round-Reduced Speck32/64 Using Deep Learning.
+ In: Boldyreva, A., Micciancio, D. (eds) Advances in Cryptology – CRYPTO 2019. CRYPTO 2019. Lecture Notes in Computer Science(), vol 11693. Springer, Cham. https://doi.org/10.1007/978-3-030-26951-7_6
+ Download citation
+ .RIS 
+ .ENW 
+ .BIB 
+ DOI : https://doi.org/10.1007/978-3-030-26951-7_6 
+ Published : 01 August 2019 
+ Publisher Name : Springer, Cham 
+ Print ISBN : 978-3-030-26950-0 
+ Online ISBN : 978-3-030-26951-7 
+ eBook Packages : Computer Science Computer Science (R0) Springer Nature Proceedings Computer Science 
+ Share this paper
+ Anyone you share the following link with will be able to read this content:
+ Get shareable link Sorry, a shareable link is not currently available for this article.
+ Copy shareable link to clipboard 
+ Provided by the Springer Nature SharedIt content-sharing initiative
+ Keywords
+ Deep Learning 
+ Differential cryptanalysis 
+ Speck 
+ Publish with us
+ Policies and ethics 
+ Societies and partnerships
+ International Association for Cryptologic Research (opens in a new tab) 
+ Access this chapter
+ Log in via an institution 
+ Subscribe and save
+ Springer+ 
+ from $39.99 /Month
+ Receive 10 units per month
+ Download 1 article/chapter for 1 unit
+ Get selected eBooks for 7 units
+ Cancel anytime
+ View plans 
+ Buy Now
+ Chapter
+ USD 29.95
+ Price excludes VAT (USA)
+ Available as PDF
+ Read on any device
+ Instant download
+ Own it forever
+ Buy Chapter 
+ eBook
+ USD 119.00
+ Price excludes VAT (USA)
+ Available as EPUB and PDF
+ Read on any device
+ Instant download
+ Own it forever
+ Buy eBook 
+ Softcover Book
+ USD 159.99
+ Price excludes VAT (USA)
+ Compact, lightweight edition
+ Free shipping worldwide - view details 
+ Buy Softcover Book 
+ Tax calculation will be finalised at checkout
+ Purchases are for personal use only
+ Institutional subscriptions
+ Search
+ Search by keyword or author 
+ Search 
+ Navigation
+ Find a journal
+ Publish with us
+ Track your research
+ Footer Navigation
+ Discover content
+ Journals A-Z 
+ Books A-Z 
+ Subjects A-Z 
+ Publish with us
+ Journal finder 
+ Publish your research 
+ Language editing 
+ Open access publishing 
+ Products and services
+ Our products 
+ Librarians 
+ Societies 
+ Partners and advertisers 
+ Our brands
+ Springer 
+ Nature Portfolio 
+ BMC 
+ Palgrave Macmillan 
+ Apress 
+ Discover 
+ Corporate Navigation
+ Your privacy choices/Manage cookies 
+ Your US state privacy rights 
+ Accessibility statement 
+ Terms and conditions 
+ Privacy policy 
+ Help and support 
+ Legal notice 
+ Cancel contracts here 
+ 153.33.83.27 
+ Not affiliated
+ © 2026 Springer Nature
+

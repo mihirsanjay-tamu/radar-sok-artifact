@@ -1,0 +1,139 @@
+URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/
+
+ Keeping HTTPS Connections Safe in Chrome
+ Skip to main content
+ Security
+ Keeping HTTPS Connections Safe in Chrome
+ []
+ Preferences
+ Global (English)
+ Africa (English)
+ Australia (English)
+ Brasil (Português)
+ Canada (English)
+ Canada (Français)
+ Česko (Čeština)
+ Deutschland (Deutsch)
+ España (Español)
+ France (Français)
+ Greece (Ελληνικά)
+ India (English)
+ Indonesia (Bahasa Indonesia)
+ Ireland (English)
+ Italia (Italiano)
+ 日本 (日本語)
+ 대한민국 (한국어)
+ Latinoamérica (Español)
+ Malaysia (English)
+ الشرق الأوسط وشمال أفريقيا (اللغة العربية)
+ MENA (English)
+ Nederlands (Nederland)
+ New Zealand (English)
+ Polska (Polski)
+ Portugal (Português)
+ România (Română)
+ Sverige (Svenska)
+ ประเทศไทย (ไทย)
+ Türkiye (Türkçe)
+ 台灣 (中文)
+ Dark mode
+ Links
+Images
+RSS feed
+ x.com
+ Facebook
+ LinkedIn
+ Mail
+ Copy link
+ Chrome
+ Keeping HTTPS Connections Safe in Chrome
+ Dec 03, 2026
+ |
+ x.com
+ Facebook
+ LinkedIn
+ Mail
+ Copy link
+ Chrome Security Team
+ Share
+ x.com
+ Facebook
+ LinkedIn
+ Mail
+ Copy link
+ Chrome has been making substantial progress towards advancing PQC across the web for over a decade, and is working to shift the ecosystem at a further accelerated pace to reflect increased urgency.
+As of March 15, 2027, Chrome intends to stop trusting Certification Authority (CA) keys using ECDSA P-256 (secp256r1). Websites whose certificates chain to a P-256 CA will need a new certificate to stay trusted by default in Chrome. The new certificate must be issued by a CA that does not use an ECDSA P-256 key, ideally one that is CNSA 1.0 compliant. After that date, Chrome will display a full-page interstitial to users visiting sites using TLS certificates that chain to an ECDSA P-256 CA.
+We’ve communicated with all CAs using impacted keys. Website operators can check if any certificate in their chain has an ECDSA P-256 CA key. If so, they should work with their CA or hosting provider to acquire and install a replacement certificate before March 15, 2027. We strongly encourage website operators to migrate their own server's keys away from ECDSA P-256, and to adopt hybrid ML-KEM key agreement (X25519MLKEM768) to ensure your website's traffic is secure from emerging attacks.
+Full migration to PQC for the web will require support for post-quantum authentication via Merkle Tree Certificates (MTCs). As previously announced, Chrome will support MTCs and is working with CAs to ensure availability very early next year, and interop testing is already underway. Most other major browsers have also announced support for MTCs.
+This plan reflects Chrome's commitment to keep users safe by default.
+ Posted in:
+ Chrome
+ Chrome Security
+ Related stories
+ Chrome Security
+ Mirror Dimension for Agents: Evaluating Browser-Use Agents Without the Web
+ By
+ Aaron Selya
+ & 
+ Charles Qian
+ Chrome Security
+ Chrome Now Warns Before Insecure HTTP Connections
+ By
+ Joe DeBlasio, Eric Trouton, Chris Thompson, Serena Chen, Mustafa Emre Acer, and Carlos Joan Rafael Ibarra Lopez, from Chrome's Secure Web and Networking Team
+ Chrome Security
+ Protecting Chrome and Android Users from Compromised eMudhra Intermediate CA Certificates
+ The Chrome Root Program received a report from a security researcher regarding the compromise of private keys associated with eight eMudhra subordinate Certification Aut…
+ By
+ Chrome and Android Security Teams
+ Chrome Security
+ Our latest defenses against evolving web scams
+ By
+ Jasika Bawa
+ Chrome
+ Chrome's Response to Recent ccTLD Registry Hijacks
+ Following recent third-party domain hijacks affecting the .gh, .sl, and .as country-code top-level domains (ccTLDs), Chrome immediately blocked unauthorized HTTPS certif…
+ By
+ Chrome Secure Web and Networking Team
+ Chrome Security
+ The multi-layered defenses that harden Chrome against abusive notifications
+ By
+ Hannah Buonomo
+ & 
+ Jonathan Li
+ & 
+ Nidhi Davawala
+ Privacy
+ Terms
+ Help
+ More of Google
+ Google Products
+ Global (English)
+ Africa (English)
+ Australia (English)
+ Brasil (Português)
+ Canada (English)
+ Canada (Français)
+ Česko (Čeština)
+ Deutschland (Deutsch)
+ España (Español)
+ France (Français)
+ Greece (Ελληνικά)
+ India (English)
+ Indonesia (Bahasa Indonesia)
+ Ireland (English)
+ Italia (Italiano)
+ 日本 (日本語)
+ 대한민국 (한국어)
+ Latinoamérica (Español)
+ Malaysia (English)
+ الشرق الأوسط وشمال أفريقيا (اللغة العربية)
+ MENA (English)
+ Nederlands (Nederland)
+ New Zealand (English)
+ Polska (Polski)
+ Portugal (Português)
+ România (Română)
+ Sverige (Svenska)
+ ประเทศไทย (ไทย)
+ Türkiye (Türkçe)
+ 台灣 (中文)

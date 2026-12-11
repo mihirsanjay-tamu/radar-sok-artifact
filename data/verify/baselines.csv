@@ -1,0 +1,2 @@
+candidate_id,status,verified_date,fetched_url,quote_found,problem,field_fixes,verify_note
+B001,verified,2026-12-09,https://web.archive.org/web/2024/https://www.cisa.gov/resources-tools/resources/quantum-readiness-migration-post-quantum-cryptography,yes,,,"Verified by main session via Wayback copy: page states publish date August 21, 2023, created by CISA, NSA and NIST, and lists inventory steps. Snapshot data/snapshots/B001.txt."

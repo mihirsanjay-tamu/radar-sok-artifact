@@ -1,0 +1,61 @@
+Anthropic's quantum lattice algorithm
+Groups
+Groups
+Search
+Conversations
+All groups and messages
+Send feedback to Google
+Help
+Training
+Groups
+Groups
+pqc-forum
+Conversations
+About
+Privacy • Terms
+
+
+
+
+Anthropic's quantum lattice algorithm
+1,546 views
+Skip to first unread message
+
+Vadim Lyubashevsky
+Nov 30, 2026, 6:20:30 PM (9 days ago) Nov 30
+
+
+
+to pqc-forum
+Dear all,
+It has been over an hour since Anthropic officially released their
+paper, so I am sure most of you already know as much as we do :) But
+still, here is a short statement from the CRYSTAL'S team.
+--------------
+Anthropic has released a paper claiming an asymptotic quantum
+algorithm solving Module-LWE that is quasi-polynomial-time in the
+degree and exponential-time in the rank (ML-KEM and ML-DSA fix the
+degree and increase the rank to increase the security level).
+Anthropic did not directly reach out to the CRYSTALS team. But like
+many in the community, we learned about this paper a little before it
+went public.
+At present, this attack is far less efficient than the best-known
+classical attacks against ML-KEM and ML-DSA. This is Anthropic's own
+conclusion. Still, because the paper introduces several novel
+elements, its ultimate impact remains unclear. The key question now is
+whether researchers can optimize this attack toward practical
+relevance, or if it will remain strictly theoretical.
+--------------
+Best regards,
+Vadim (on behalf of the CRYSTALS team)
+Reply all
+Reply to author
+Forward
+
+0 new messages
+
+Search
+Clear search
+Close search
+Google apps
+Main menu

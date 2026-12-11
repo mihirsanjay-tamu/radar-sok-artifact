@@ -1,0 +1,327 @@
+Too Much Crypto
+Jean-Philippe Aumasson
+
+Three acts
+1. Problem exposition 
+2. Explanation attempts 
+3. Resolution proposals
+
+1/3 
+
+“Broken” rounds
+0%
+25%
+50%
+75%
+100%
+AES-128
+BLAKE2b
+ChaCha20
+SHA-3
+
+Practically broken rounds
+0%
+25%
+50%
+75%
+100%
+AES-128
+BLAKE2b
+ChaCha20
+SHA-3
+
+Inconsistent security margins
+
+AES – 5 rounds
+1998 
+2^45 
+2^11 
+  
+“Time” 
+“Data” 
+2000 
+2^35 
+2^33 
+2019 
+2^16 
+2^15 
+2018 
+2^24 
+2^24 
+
+AES – 6 rounds
+1998 
+2^72 
+2^34 
+  
+“Time” 
+“Data” 
+2000 
+2^44 
+2^35 
+2018 
+2^80 
+2^26 
+
+AES –  7 rounds
+  
+“Time” 
+“Data” 
+“Memory”
+2000 
+2^155 
+2^36 
+2^32
+2018 
+2^146 
+2^26 
+2^40
+2013 
+2^99 
+2^97 
+2^100
+
+ChaCha – 7 rounds
+  
+“Time” 
+“Data” 
+2008 
+2^248 
+2^27 
+2016 
+2^238 
+2^96 
+
+Attacks don’t really get better
+
+A mature research ﬁeld
+Symmetric cryptanalysis well-explored territory:  
+•Mostly variants of differential or linear cryptanalysis  
+•Thousands of papers, stagnating results and techniques 
+•Even DES and GOST are not convincingly broken
+
+AES –  7 rounds
+  
+“Time" 
+“Data" 
+“Memory"
+2000 
+2^155 
+2^36 
+2^32
+2018 
+2^146 
+2^26 
+2^40
+2013 
+2^99 
+2^97 
+2^100
+
+What do these numbers mean?
+
+Real-world
+Orders of magnitude reminder: 
+•2^61 ≈ SHA-1 chosen-preﬁx collision 
+•2^76 ≈  current per-block Bitcoin effort 
+•2^88 ≈ nanoseconds since the Big Bang  
+•2^200 ≈ Earth volume physical information capacity
+
+Impossible is impossible
+“The difference between 80 bits and 128 bits of key search is like 
+the difference between a mission to Mars and a mission to Alpha 
+Centauri. (…) no meaningful difference between 192-bit and 256-bit 
+keys in terms of practical bruteforce attacks; impossible is 
+impossible.”   
+—John Kelsey 
+“any primitive at or above the 128-bit security level is equally 
+matched today, because they are all effectively inﬁnitely strong”  
+—Adam Langley
+
+Impossibility theorem
+No attack requiring 2^N-{time | data |memory} 
+where N ≥128 will ever be completed before the 
+human species goes extinct. 
+(Caveat: quantum speed-ups when applicable, as 
+there’s a thin chance that a scalable QC be built)  
+
+How do we choose round numbers?
+
+Round selection process
+How conﬁdent are we about the design?
+How many rounds are enough to be faster than others?
+Remember that "distinguishers” could kill us
+After years of cryptanalysis, number 
+of rounds deemed high enough, 
+algorithm deployed
+How many rounds did we manage to break? How conﬁdent to we feel?
+
+In large part arbitrary, dependent 
+on context and risk appetite
+
+ Rare opportunities for correction
+
+Too many/few rounds?
+
+2/3
+
+Attacks as negative results
+Most attacks published are failures to attack the full 
+primitive, and help us understand what makes a primitive 
+secure, by targeting weakened versions: 
+•Weaker internals, e.g. SHI1’s linearized SHA1 
+•Weaker models, e.g. related-key models 
+•Weaker goals, e.g.  distinguishers 
+
+Negative results matter
+“we are founding a new conference: a place for papers that describe 
+instructive failures or not-yet-successes, as they may prefer to be called.” 
+We need more negative results (see CFAIL 2020)
+
+Reading negative results
+The 2^238 attack on 7 of ChaCha’s 20 rounds can be read as: 
+A. ChaCha7 is broken, because it fails to be 256-bit secure 
+B.
+ChaCha7 is risky, because the attack might be improved and be practical 
+C.
+ChaCha7 is safe, because the best attack found is highly impractical 
+
+Reading negative results
+The 2^238 attack on 7 of ChaCha’s 20 rounds can be read as: 
+A. ChaCha7 is broken, because it fails to be 256-bit secure 
+B.
+ChaCha7 is risky, because the attack might be improved and be practical 
+C.
+ChaCha7 is safe, because the best attack found is highly impractical 
+Answer A is only valid for deﬁnitions of “broken” irrelevant to 
+security and real-world considerations.
+
+Reading negative results
+The 2^238 attack on 7 of ChaCha’s 20 rounds can be read as: 
+A. ChaCha7 is broken, because it fails to be 256-bit secure 
+B.
+ChaCha7 is risky, because the attack might be improved and be practical 
+C.
+ChaCha7 is safe, because the best attack found is highly impractical 
+Answers B and C are about risk assessment.
+
+Risk
+“Risk means more things can happen than will happen.”   
+—Elroy Dimson  
+Cryptographers’ job is to create secure algorithms, not 
+to worry about assurance–performance trade-offs 
+Choosing round numbers is a risk assessment, which is 
+a different job than identifying a good enough number
+
+Bad risk thinking
+Real-world objections, some from crypto researchers: 
+“What if a practical attack is found on AES?” 
+“There’s no AES security proof, so it could be insecure” 
+“I don't believe that ARX algorithms are secure” 
+“We need N+k rounds in case N rounds are broken" 
+“4000-bit symmetric keys are safer than 256-bit keys”  
+
+Bad risk thinking
+What if we live in a simulation?
+
+Attacks always get better™
+Attack cost inescapably gets lower over time (Moore, etc.) 
+Rare major improvements, from new techniques discovery 
+Incremental improvements of an attack (e.g. for SHA-1) 
+•Better implementations (SHAttered) 
+•Reﬁned analysis (post-Wang papers) 
+•Extension (next talk)
+
+Crypto is never an island
+The cost of compromising the system around cryptography 
+is much lower than that of running a 2^80 time attack, be it 
+by attacking the software, hardware, processes, or people 
+Red teamers, military CNA/CNE, and cybercriminals don’t 
+need to break the crypto to get your secret keys 
+
+Crypto is never an island
+https://landing.google.com/sre/resources/foundationsandprinciples/srs-book/ 
+
+3/3
+
+What we want
+•More scientiﬁc and rational approach to choosing 
+round numbers, tolerance for corrections 
+•More consistent security margins across primitives 
+•Better terminology for a better understanding
+
+Attack taxonomy proposal
+•Analyzed: Less efﬁcient than generic attacks both 
+numerically and practically (e.g. 2^100 time & memory) 
+•Attacked: More efﬁcient numerically yet practically 
+impossible (e.g. 2^220 time)  
+•Wounded: Incremental improvements could lead to 
+practical attack (e.g. 2^100) 
+•Broken: Doable now or in the near future (e.g. 2^80) 
+(Not perfect, numbers-free on purpose, just a model.)
+
+Correcting rounds
+Few examples: 
+•Keccak’s 18 -> 24 (after 2^1000 “distinguisher”) 
+•Keccak: Kangaroo12, Marsupilami14, Kravatte (6,4) 
+•Salsa20/12 (blessed by eSTREAM)
+
+How prudent should we be?
+https://cr.yp.to/snufﬂe/812.pdf (2006)
+
+Our round correction proposal
+•AES: 9/10/11 instead of 10/12/14 
+1.1×, 1.2×, 1.3× speed-up 
+•BLAKE2: 7/8 instead of 10/12 
+1.4×, 1.5× speed-up 
+•ChaCha: 8 instead of 20 
+2.5× speed-up 
+•SHA-3: 10 instead of 24 
+2.4× speed-up
+
+Practically broken rounds 
+with corrected round
+0%
+25%
+50%
+75%
+100%
+AES-128
+BLAKE2b
+ChaCha20
+SHA-3
+
+4/3
+
+Objections (1/2)
+What if better attacks are found? Dangerous!  
+Whatifs and FUD is not risk thinking, instead we should rely on 
+data. Same argument holds for any number rounds. And what 
+about attacks working for any number of rounds? :)  
+Had we reduced the security margin of cipher XYZ 20 years 
+ago, it would have been broken afterwards! 
+I’m talking about AES, B2, ChaCha, SHA-3 in 2019, or the 
+algorithms that were the most cryptanalyzed over about 20 
+years, with stagnating results despite sustained cryptanalysis. 
+SHA-3 is more recent but its core is about as old as AES. 
+
+Objections (2/2)
+Attacks do get better! Look, SHA-1 now! 
+The collision and its recent reﬁnements are incremental 
+progresses of the 2004 attack (when SHA-1 was already on thin 
+ice, despite attention focused on block ciphers late 90s). 
+See the effort/time it took to make such reﬁnements? If there 
+exists better attacks, it’ll be even harder to ﬁnd them 
+That’s a possibility, but empirical data suggests this won’t happen 
+Your proposed rounds correction isn’t sound because (…) 
+You may be right, happy to see counter-proposals! 
+
+Conclusions
+Fewer rounds wouldn’t be less safe, according to 
+reasonable risk metrics, calling for: 
+•New/revised standards 
+•Round correction in crypto competitions 
+•Implementations supporting faster versions 
+Lower energy consumption as a by-product 🌱 
+More in the paper @ https://eprint.iacr.org 
+Thanks to Samuel Neves and other listed reviewers

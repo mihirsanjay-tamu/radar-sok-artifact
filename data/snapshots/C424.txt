@@ -1,0 +1,860 @@
+[[C424]]
+META
+dc.title = Olympiad-level formal mathematical reasoning with reinforcement learning
+dc.source = Nature 2025 651:8106
+dc.format = text/html
+dc.publisher = Nature Publishing Group
+dc.date = 2025-11-12
+dc.type = OriginalPaper
+dc.language = En
+dc.copyright = 2025 The Author(s)
+dc.rights = 2025 The Author(s)
+dc.description = A long-standing goal of artificial intelligence (AI) is to build systems capable of complex reasoning in vast domains, a task epitomized by mathematics with its boundless concepts and demand for rigorous proof. Recent AI systems, often reliant on human data, typically lack the formal verification ne
+prism.issn = 1476-4687
+prism.publicationName = Nature
+prism.publicationDate = 2025-11-12
+prism.volume = 651
+prism.number = 8106
+prism.section = OriginalPaper
+prism.startingPage = 607
+prism.endingPage = 613
+prism.copyright = 2025 The Author(s)
+prism.rightsAgent = journalpermissions@springernature.com
+prism.url = https://www.nature.com/articles/s41586-025-09833-y
+prism.doi = doi:10.1038/s41586-025-09833-y
+citation_pdf_url = https://www.nature.com/articles/s41586-025-09833-y.pdf
+citation_fulltext_html_url = https://www.nature.com/articles/s41586-025-09833-y
+citation_journal_title = Nature
+citation_journal_abbrev = Nature
+citation_publisher = Nature Publishing Group
+citation_issn = 1476-4687
+citation_title = Olympiad-level formal mathematical reasoning with reinforcement learning
+citation_volume = 651
+citation_issue = 8106
+citation_publication_date = 2026/03
+citation_online_date = 2025/11/12
+citation_firstpage = 607
+citation_lastpage = 613
+citation_article_type = Article
+citation_fulltext_world_readable = 
+citation_language = en
+dc.identifier = doi:10.1038/s41586-025-09833-y
+citation_doi = 10.1038/s41586-025-09833-y
+citation_springer_api_url = http://api.springer.com/xmldata/jats?q=doi:10.1038/s41586-025-09833-y&api_key=
+dc.creator = Hubert, Thomas
+dc.creator = Mehta, Rishi
+dc.creator = Sartran, Laurent
+dc.creator = Horváth, Miklós Z.
+dc.creator = Žužić, Goran
+dc.creator = Wieser, Eric
+dc.creator = Huang, Aja
+dc.creator = Schrittwieser, Julian
+dc.creator = Schroecker, Yannick
+dc.creator = Masoom, Hussain
+dc.creator = Bertolli, Ottavia
+dc.creator = Zahavy, Tom
+dc.creator = Mandhane, Amol
+dc.creator = Yung, Jessica
+dc.creator = Beloshapka, Iuliya
+dc.creator = Ibarz, Borja
+dc.creator = Veeriah, Vivek
+dc.creator = Yu, Lei
+dc.creator = Nash, Oliver
+dc.creator = Lezeau, Paul
+dc.creator = Mercuri, Salvatore
+dc.creator = Sönne, Calle
+dc.creator = Mehta, Bhavik
+dc.creator = Davies, Alex
+dc.creator = Zheng, Daniel
+dc.creator = Pedregosa, Fabian
+dc.creator = Li, Yin
+dc.creator = von Glehn, Ingrid
+dc.creator = Rowland, Mark
+dc.creator = Albanie, Samuel
+dc.creator = Velingker, Ameya
+dc.creator = Schmitt, Simon
+dc.creator = Lockhart, Edward
+dc.creator = Hughes, Edward
+dc.creator = Michalewski, Henryk
+dc.creator = Sonnerat, Nicolas
+dc.creator = Hassabis, Demis
+dc.creator = Kohli, Pushmeet
+dc.creator = Silver, David
+dc.subject = Computer science
+dc.subject = Computational science
+citation_author = Hubert, Thomas
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Mehta, Rishi
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Sartran, Laurent
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Horváth, Miklós Z.
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Žužić, Goran
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Wieser, Eric
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Huang, Aja
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Schrittwieser, Julian
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Schroecker, Yannick
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Masoom, Hussain
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Bertolli, Ottavia
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Zahavy, Tom
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Mandhane, Amol
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Yung, Jessica
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Beloshapka, Iuliya
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Ibarz, Borja
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Veeriah, Vivek
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Yu, Lei
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Nash, Oliver
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Lezeau, Paul
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Mercuri, Salvatore
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Sönne, Calle
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Mehta, Bhavik
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Davies, Alex
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Zheng, Daniel
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Pedregosa, Fabian
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Li, Yin
+citation_author_institution = Google DeepMind, London, UK
+citation_author = von Glehn, Ingrid
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Rowland, Mark
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Albanie, Samuel
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Velingker, Ameya
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Schmitt, Simon
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Lockhart, Edward
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Hughes, Edward
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Michalewski, Henryk
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Sonnerat, Nicolas
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Hassabis, Demis
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Kohli, Pushmeet
+citation_author_institution = Google DeepMind, London, UK
+citation_author = Silver, David
+citation_author_institution = Google DeepMind, London, UK
+TEXT
+ 
+ Olympiad-level formal mathematical reasoning with reinforcement learning | Nature 
+ Skip to main content 
+ Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain
+ the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in
+ Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles
+ and JavaScript.
+ Advertisement
+ View all journals 
+ Saved research 
+ Search 
+ Account 
+ Log in 
+ Content 
+ Explore content 
+ About the journal 
+ Publish with us 
+ Sign up for alerts 
+ RSS feed 
+ nature 
+ articles 
+ article 
+ Olympiad-level formal mathematical reasoning with reinforcement learning
+ Download PDF 
+ Download PDF 
+ Article
+ Open access 
+ Published: 12 November 2025 
+ Olympiad-level formal mathematical reasoning with reinforcement learning
+ Thomas Hubert 
+ ORCID: orcid.org/0000-0003-2209-3933 1 , 
+ Rishi Mehta 1 , 
+ Laurent Sartran 
+ ORCID: orcid.org/0000-0002-5538-8327 1 , 
+ Miklós Z. Horváth 
+ ORCID: orcid.org/0000-0001-6928-7423 1 , 
+ Goran Žužić 
+ ORCID: orcid.org/0000-0002-9322-6329 1 , 
+ Eric Wieser 
+ ORCID: orcid.org/0000-0003-0412-4978 1 , 
+ Aja Huang 
+ ORCID: orcid.org/0000-0002-2476-9194 1 , 
+ Julian Schrittwieser 1 , 
+ Yannick Schroecker 1 , 
+ Hussain Masoom 
+ ORCID: orcid.org/0009-0000-0861-5665 1 , 
+ Ottavia Bertolli 
+ ORCID: orcid.org/0000-0001-8578-3216 1 , 
+ Tom Zahavy 
+ ORCID: orcid.org/0009-0009-2309-922X 1 , 
+ Amol Mandhane 
+ ORCID: orcid.org/0000-0002-3412-2634 1 , 
+ Jessica Yung 1 , 
+ Iuliya Beloshapka 
+ ORCID: orcid.org/0000-0003-1451-9877 1 , 
+ Borja Ibarz 
+ ORCID: orcid.org/0000-0003-3476-9953 1 , 
+ Vivek Veeriah 
+ ORCID: orcid.org/0000-0002-0728-4953 1 , 
+ Lei Yu 
+ ORCID: orcid.org/0009-0007-8303-3674 1 , 
+ Oliver Nash 
+ ORCID: orcid.org/0000-0001-7208-6307 1 , 
+ Paul Lezeau 
+ ORCID: orcid.org/0009-0006-6142-9953 1 , 
+ Salvatore Mercuri 
+ ORCID: orcid.org/0000-0002-8997-8632 1 , 
+ Calle Sönne 
+ ORCID: orcid.org/0009-0008-1871-426X 1 , 
+ Bhavik Mehta 
+ ORCID: orcid.org/0000-0001-7892-7891 1 , 
+ Alex Davies 
+ ORCID: orcid.org/0000-0003-4917-5234 1 , 
+ Daniel Zheng 
+ ORCID: orcid.org/0009-0005-4026-8997 1 , 
+ Fabian Pedregosa 
+ ORCID: orcid.org/0000-0003-4025-3953 1 , 
+ Yin Li 
+ ORCID: orcid.org/0009-0000-3234-2505 1 , 
+ Ingrid von Glehn 
+ ORCID: orcid.org/0009-0008-3102-196X 1 , 
+ Mark Rowland 
+ ORCID: orcid.org/0000-0002-8336-6352 1 , 
+ Samuel Albanie 
+ ORCID: orcid.org/0000-0003-1732-9198 1 , 
+ Ameya Velingker 
+ ORCID: orcid.org/0000-0001-9641-1020 1 , 
+ Simon Schmitt 1 , 
+ Edward Lockhart 
+ ORCID: orcid.org/0000-0001-8753-0765 1 , 
+ Edward Hughes 
+ ORCID: orcid.org/0000-0002-2434-2334 1 , 
+ Henryk Michalewski 
+ ORCID: orcid.org/0000-0001-8541-8112 1 , 
+ Nicolas Sonnerat 1 , 
+ Demis Hassabis 
+ ORCID: orcid.org/0000-0003-2812-9917 1 , 
+ Pushmeet Kohli 
+ ORCID: orcid.org/0000-0002-7466-7997 1 & 
+ …
+ David Silver 
+ ORCID: orcid.org/0000-0002-5197-2892 1 
+ Show authors 
+ Nature 
+ volume 651 , pages 607–613 ( 2026 ) Cite this article 
+ Save article 
+ View saved research 
+ 175k Accesses 
+ 105 Citations 
+ 392 Altmetric 
+ Metrics details 
+ Abstract
+ A long-standing goal of artificial intelligence (AI) is to build systems capable of complex reasoning in vast domains, a task epitomized by mathematics with its boundless concepts and demand for rigorous proof. Recent AI systems, often reliant on human data, typically lack the formal verification necessary to guarantee correctness. By contrast, formal languages such as Lean 1 offer an interactive environment that grounds reasoning, and reinforcement learning (RL) provides a mechanism for learning in such environments. Here we present AlphaProof, an AlphaZero-inspired 2 agent that learns to find formal proofs through RL by training on millions of auto-formalized problems. For the most difficult problems, it uses test-time RL, a method of generating and learning from millions of related problem variants at inference time to enable deep, problem-specific adaptation. AlphaProof substantially improves state-of-the-art results on historical mathematics competition problems. At the 2024 International Mathematical Olympiad competition, our AI system, with AlphaProof as its core reasoning engine, solved three out of the five non-geometry problems, including the competition’s most difficult problem. Combined with AlphaGeometry 2 3 , this performance, achieved with multi-day computation, resulted in reaching a score equivalent to that of a silver medallist, marking the first time an AI system achieved any medal-level performance, to our knowledge. Our work demonstrates that learning at scale from grounded experience produces agents with complex mathematical reasoning strategies, paving the way for a reliable AI tool in complex mathematical problem solving.
+ Similar content being viewed by others
+ Solving olympiad geometry without human demonstrations
+ Article 
+ Open access 
+ 17 January 2024 
+ DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning
+ Article 
+ Open access 
+ 17 September 2025 
+ A mixed-methods evaluation of an AI-powered adaptive learning system for professional english training
+ Article 
+ Open access 
+ 01 September 2026 
+ Explore related subjects
+ Discover the latest articles and news in related subjects. 
+ Computational science 
+ Computer science 
+ Mathematical Reasoning and Proof in Education 
+ Main
+ One of the grand challenges in artificial intelligence (AI) is to develop agents that can reason effectively and discover solutions in complex, open-ended environments. Mathematics, with its role as a foundation for scientific understanding, serves as a profound and meaningful domain in which to develop these capabilities. As a natural step towards this goal, we focus on developing the necessary reasoning capabilities within the domain of elite mathematics competitions. Although not open-ended themselves, these competitions are renowned for problems that demand a depth of creative and multi-step reasoning, thereby providing a crucial and standardized environment for measuring progress.
+ The historical arc of mathematics, from Euclid’s foundational axiomatization of geometry to the widespread adoption of symbolic algebraic notation, has been one of increasing formalization. Modern computer-verified systems such as the Lean proof assistant 1 and collaborative libraries such as Mathlib 4 represent the logical continuation of this trajectory, enabling the expression of complex mathematics in a machine-understandable format. In these systems, a formal proof is not just a sequence of arguments, but a specific data structure called a ‘proof term’ that encodes the entire logical argument from axioms to conclusion. Although these terms can be constructed directly, a user typically builds them interactively by applying actions called tactics: small programs that manipulate the current proof state—the set of hypotheses and goals—to advance the proof one logical step at a time. The soundness of this process is guaranteed by Lean’s kernel, which verifies that the generated proof term is a valid construction. These systems offer two transformative capabilities: first, the rigorous, automated verification of every logical step, guaranteeing proof correctness; and second, the transformation of mathematics into an interactive, verifiable domain, allowing mathematical reasoning to be treated as a process that can be simulated, experimented with and learned.
+ Reinforcement learning (RL) offers a powerful paradigm for learning through interaction and experience, where agents optimize their behaviour through trial and error to achieve specified goals. This approach has proven to be particularly adept at mastering complex domains where optimal strategies are unknown. The AlphaZero family of agents, for instance, demonstrated the ability to achieve superhuman performance in challenging board games such as Go, chess and shogi 2 , optimize quantum dynamics 5 , and discover more efficient algorithms for fundamental computations such as sorting 6 and matrix multiplication 7 . The power of these systems stems from their ability to interact at scale with a verifiable environment and use grounded trial-and-error feedback to continually learn and refine their strategies. RL coupled with formal systems thus represents a particularly promising approach for tackling the challenge of automated mathematical reasoning.
+ Although formal systems provide verifiable grounding, considerable progress in AI mathematical reasoning has also occurred using large language models (LLMs) trained on vast corpora of informal, natural-language mathematical text. These models have shown impressive capabilities in solving a wide range of problems and generating human-like mathematical discourse 8 , 9 , 10 , benefiting directly from the scale and breadth of existing human knowledge expressed in text. Rigorously verifying the correctness of their reasoning remains, however, an active research challenge, currently using techniques such as checking final answers against known solutions or comparing, with systems that cannot be fully trusted, generated reasoning steps against reference proofs 11 , 12 . This lack of guaranteed correctness limits their reliability for validating mathematical claims or tackling problems without pre-existing reference points. In contrast, the inherent verification capabilities of formal systems provide the necessary foundation for building AI agents whose reasoning process and outputs can be trusted, even when exploring beyond the boundaries of existing human proofs and training data.
+ AlphaProof combines the rigour of formal systems with the experiential learning of RL to find proofs within the Lean theorem prover environment and to develop powerful mathematical reasoning. AlphaProof markedly improved state-of-the-art results on elite historical mathematics competition problems and, notably, proved three out of five problems at the 2024 International Mathematical Olympiad (IMO) competition. Although its solutions required computational time far exceeding that of human contestants, this success demonstrates the ability to tackle mathematical challenges previously considered beyond the reach of automated systems.
+ AlphaProof
+ AlphaProof is an RL agent designed to discover formal mathematical proofs by interacting with a verifiable environment based on the Lean theorem prover. Its architecture, training and inference integrate several key innovations.
+ The Lean RL environment
+ We model the interactive proving process within Lean as a sequential decision-making problem, a standard formulation for RL tasks, in a similar way to refs. 13 , 14 . To distinguish our formal RL task from the Lean proof assistant itself, we term this specific formulation the ‘Lean environment’. Each mathematical statement to be proved constitutes a distinct problem instance. We now formally define this environment using the standard RL terminology of states, actions, rewards and returns. At any time step t , the state s t is the logical state of the Lean prover, encompassing established hypotheses and remaining goals, observed by the agent as the Lean tactic state (Fig. 1a , left). The agent interacts by proposing an action a t , a Lean tactic, as a text string. The environment attempts to execute these tactics, transitioning to a new state by updating hypotheses and goals (Fig. 1a , right). Each episode starts with a new problem statement and ends when a proof of that statement is successfully found, or a timeout occurs. The agent is incentivized to find short proofs by a reward signal r t  = −1 for each tactic applied. The return G t from a state s t is the sum of these rewards until termination. Crucially, for proof states that decompose into multiple independent subgoals that must all be solved, the return is defined as the minimum return over these subgoals (that is, corresponding to the longest proof branch), rather than the more natural sum of returns from each subgoal (see Methods for full RL formulation and value function definition).
+ Fig. 1 : AlphaProof core reasoning components. 
+ Full size image 
+ a , The Lean environment in which each step of the proving process takes place. An agent observes an initial Lean tactic state (left), which describes the theorem to be proved. The ‘sorry’ keyword is a placeholder in Lean indicating that the proof is not yet complete. Applying a tactic to the environment (for example, ‘let p := minFac (n! + 1))’ results in a new state, potentially introducing new hypotheses or altering goals (right box). b , The proof network takes the current Lean tactic state as input and produces two outputs: a list of N promising tactics to try and a value estimating proof difficulty. c , The tree search uses the proof network’s outputs to guide its exploration of potential proof paths. Starting from an initial state (root node), the search iteratively expands the tree. At each node, it calls the proof network ( b ) to generate promising tactics and a value estimate for the current state. These tactics (edges) are then applied within the Lean environment ( a ), which results in new proof states (child nodes). The network’s value is used to intelligently guide the search, focusing computational effort on the most promising paths (for example, by exploring the left branch more deeply).
+ Prover agent
+ The AlphaProof agent combines a deep neural network with a powerful search algorithm inspired by AlphaZero 2 . At its core is the proof network, a 3-billion-parameter encoder–decoder transformer model 15 , 16 , that learns to interpret the observed Lean tactic state (Fig. 1b ) and generate two outputs: a policy, suggesting promising tactics to apply next, and a value function, estimating the expected return G t (as defined in the previous section). These outputs guide a specialized tree search that executes sequences of tactics and evaluates their consequences (Fig. 1c ). Key adaptations for formal theorem proving include an AND–OR tree structure to handle the decomposition of proofs into multiple independent subgoals, similar to ref. 17 , that must all be solved. Furthermore, to manage the large, open-ended space of possible tactics, AlphaProof samples actions 18 and incorporates progressive sampling 19 to explore a broader range of proof strategies along critical paths (see Methods for full details on the network architecture and tree search algorithm).
+ Training
+ AlphaProof’s capabilities are primarily developed through a multi-stage training process. First, the proof network undergoes pretraining on a large corpus of approximately 300 billion tokens of code and mathematical text using a next-token prediction objective, a standard technique for language models. The goal of this stage is to imbue the network with a broad understanding of logical structures, programming syntax and mathematical language—an essential foundation for the subsequent stage to effectively learn from much smaller formal datasets. Next, supervised fine-tuning is performed using approximately 300,000 state–tactic pairs extracted from human-written proofs in the Mathlib library 4 . This stage enables the proof network to understand Lean syntax and internal states, imitate expert Lean tactics, and provide initial estimates for proof difficulty.
+ The central learning phase, inspired by AlphaZero, is the main RL loop in which AlphaProof learns from self-generated experience. Unlike board games, however, the proving task lacks a single, universal initial state from which all other states can be derived through self-play. Consequently, learning to reason across diverse mathematical domains necessitates a vast and varied corpus of problem statements to serve as distinct starting points for the RL agent. While human-generated mathematical problems provide a natural source for such a corpus, the number of problems manually formalized in Lean is many orders of magnitude smaller than those available in natural language. To bridge this gap, we developed an auto-formalization process (Fig. 2a , left, and Extended Data Fig. 2 ). This process uses a Gemini-based LLM, fine-tuned and iteratively refined using human and synthetic data. Over the course of the project, this model auto-formalized approximately 1 million natural-language problems into a dataset of around 80 million formal Lean problems, vastly exceeding the scale of all other available datasets. Importantly, each auto-formalized statement, regardless of its fidelity to the original natural-language problem, provides a valid formal problem that AlphaProof can attempt to prove or disprove, thus serving as a useful training instance.
+ Fig. 2 : AlphaProof learning and adaptation processes. 
+ Full size image 
+ a , The main RL loop. Approximately 1 million informal mathematical problems are first translated into a large-scale (approximately 80 million) formal problem dataset by a formalization system. This dataset serves as the curriculum for an AlphaZero-like RL process. Here the proof network, in conjunction with the tree search, interacts with the Lean environment to generate formal proofs and disproofs. The experience gained from these attempts is used to iteratively train and improve the proof network, enhancing its ability to solve a broad range of mathematical problems. b , The TTRL loop. For a specific, challenging formal problem, the variant generator generates a diverse set of relevant formal variants. A focused AlphaZero-like RL process, again utilizing the proof network and tree search, then trains on this bespoke curriculum of variants. This targeted learning adapts the proof network to the specific structures and difficulties of the original hard problem, often enabling it to find a formal proof that was previously intractable. This process can be run on multiple target problems at the same time. Figure adapted from ref. 28 , Google DeepMind.
+ A matchmaker system assigns auto-formalized problems and adaptive compute budgets to distributed actors, randomly tasking them to either prove or disprove each statement. Actors then generate attempts in the Lean environment using a tree search algorithm that operates over proof trees and is guided by the current proof network. Lean-verified outcomes—whether a proof, a disproof or a timeout—provide grounded feedback. The proof network is continually improved (Fig. 2a , right) using experience from both successful proof and disproof attempts, refining its policy to predict effective tactics and adjusting its value to estimate the expected return. This continuous improvement based on self-generated experience allows AlphaProof to move far beyond imitating existing proofs, and discover potentially complex reasoning strategies necessary to solve challenging problems (see Methods for full details on each training stage, auto-formalization, the matchmaker and a summary of the required computational budget).
+ Inference
+ When presented with a new problem, AlphaProof leverages two complementary computational scaling mechanisms, both initialized from its main RL-trained agent. First, increasing the tree search budget allows for a more exhaustive exploration of proof paths, a technique proven to be effective in the AlphaZero lineage 2 . Second, for problems where extensive search may be insufficient, AlphaProof uses a novel test-time RL (TTRL) approach (Fig. 2b ). TTRL uses the same core AlphaZero-inspired RL algorithm as the main training phase (Fig. 2a ), but instead of learning from a broad curriculum of auto-formalized problems, TTRL focuses learning on a bespoke curriculum of synthetic problem variants (for example, simplifications or generalizations) generated specifically around the target problem (Fig. 2b ). TTRL thus allows the agent to dedicate substantial resources to learn problem-specific strategies, often unlocking solutions intractable through scaling up the tree search alone (see Methods for full details).
+ Benchmarks
+ We evaluated AlphaProof on a comprehensive suite of formal mathematics benchmarks, all manually formalized in Lean, spanning advanced high-school to elite Olympiad and university-level problems. Our evaluation suite comprises: (1) a corrected version of the publicly available miniF2F benchmark 20 (high-school mathematics competitions); (2) formal-imo, a benchmark of all non-geometry (because of specific Mathlib library limitations for Olympiad-style geometry; see ‘IMO-style geometry’ in Methods ) historical IMO problems internally formalized by experts; and (3) the public Putnam benchmark 21 (undergraduate Putnam Mathematical Competition problems). For the Putnam benchmark, problems from even-numbered years, 1990 onwards, were reserved as a dedicated held-out test set (PutnamBench-test). Rigorous data separation was maintained throughout all training phases to ensure evaluation of generalized reasoning capabilities rather than memorization (see Methods for details on data curation and separation). Together, these benchmarks form a standardized, diverse and demanding testbed for assessing AlphaProof’s capacity for advanced mathematical reasoning and problem solving.
+ Main RL progress
+ We analyse the performance of AlphaProof over the course of its main RL phase, which spanned approximately 80,000 tensor processing unit (TPU) days of training (equivalent to, for instance, 4,000 TPUs utilized for 20 days). In this stage, AlphaProof learns from self-generated experience by attempting to prove or disprove millions of problems drawn from its auto-formalized dataset. Throughout this training, the proportion of problems successfully proved or disproved steadily increases, leaving only a fraction of its dataset undecided, demonstrating mastery over its training curriculum (Fig. 3a ). This learned capability generalized robustly to unseen problems; AlphaProof’s solve rate on held-out benchmarks (miniF2F-valid, formal-imo and PutnamBench-test) consistently improved, starting from the performance of the initial supervised fine-tuned model (the 0-TPU-day point in Fig. 3b ) to a final performance that was far beyond other provers. Furthermore, the main RL phase significantly enhanced proof-finding efficiency. As training progressed, AlphaProof required substantially fewer tree search simulations to achieve a given solve rate (Fig. 3c ), indicating that the neural network became a much stronger guide, internalizing effective proof strategies. This demonstrates how the large computational cost of RL training is transformed into inference-time efficiency, producing a more powerful and more efficient agent.
+ Fig. 3 : AlphaProof’s learning progression during main RL. 
+ Full size image 
+ a , Evolution of performance on the training dataset (auto-formalized problems). The lines show the proportion of starting problem instances that are proved (green), disproved (red) or remain undecided (blue) during main RL, as a function of compute (on Google Cloud ‘TPU v6e’s). b , Solve rate (at 4,000 simulations (sims)) on held-out benchmarks (miniF2F-valid, formal-imo and PutnamBench-test) throughout training. c , Number of tree search simulations (logscale) required to achieve a given solve rate on the historical IMO benchmark at different stages of main RL training. Each curve represents a checkpoint of the AlphaProof agent at a different stage of its main RL training. The plot shows that later-stage agents are not only stronger but also more efficient, requiring substantially less search to achieve the same solve rate as earlier agents. For instance, the final agent solves approximately 30% of problems with only 300 simulations, a level of performance that earlier agents could not reach even with vastly more search.
+ Inference-time scaling
+ Once main RL training is complete, AlphaProof’s performance on unseen problems can be further enhanced by allocating additional computational resources at inference. We explore two complementary scaling mechanisms operating on different timescales (Fig. 4 ). First, increasing the tree search budget yielded significant improvements in solve rates across all benchmarks (Fig. 4a ). The agent’s learned search policy enabled a strong performance baseline even with low inference budgets (for example, 2 minutes per problem on 1 TPU). Extending this search budget progressively to several TPU hours allowed for consistently increased solve rates. For instance, scaling the search from 2 TPU minutes to 12 TPU hours boosted solve rates by over 10 absolute percentage points on the formal-imo and PutnamBench-test benchmarks. We observe similar scaling properties on PutnamBench-train (Extended Data Table 2 ). For problems remaining unsolved even with extensive tree search, AlphaProof uses TTRL to enable deeper, problem-specific adaptation (Fig. 4b ; see Methods for the TTRL procedure). This approach yielded rapid initial gains, solving many new problems within the first 50 TPU days, and continued to find new solutions as training progressed over longer durations. This sustained learning substantially elevated performance beyond tree search scaling alone, increasing solve rates by an additional 15 absolute percentage points on both formal-imo and PutnamBench-test compared with a 12 TPU hours search (Fig. 4b and Table 1 ). The efficacy of TTRL itself is also influenced by factors such as variant quality and quantity (Extended Data Fig. 3 ). The distinct x -axis scales in Fig. 4 (TPU hours for search versus hundreds of TPU days for TTRL) highlight the different computational investments and capabilities of these two complementary scaling strategies, with TTRL providing a powerful mechanism for tackling the most challenging problems. A detailed breakdown of both tree search and TTRL scaling by mathematical subject for the formal-imo and PutnamBench-test benchmarks, illustrating the dynamic improvement with increasing compute, is provided in Extended Data Fig. 4 .
+ Fig. 4 : AlphaProof performance scaling with inference compute per problem. 
+ Full size image 
+ Solve rates on held-out benchmarks (miniF2F-valid, formal-imo and PutnamBench-test). In both panels, the ‘compute per problem’ is an average, calculated as the total TPU compute consumed during the evaluation, divided by the total number of problems in the benchmark. a , Solve rates as a function of increasing tree search compute per problem, measured in v6e TPU hours (logarithmic scale). Solve rates are highlighted for low search budgets (for example, 2/60 TPU hours per problem, corresponding to 2 minutes on 1 TPU) and more extensive search. b , Scaling with TTRL compute. Solve rates as a function of increasing TTRL training compute per target problem, measured in v6e TPU days (linear scale). Solve rates are highlighted after an initial TTRL compute investment (for example, 50 TPU days or 1 day on 50 TPUs per problem) and at the end of the TTRL phase with performance evaluated using 4,000 simulations. Note the different x -axis units and scales (logarithmic TPU hours versus linear TPU days) between panels.
+ Table 1 Performance of AlphaProof on formal mathematics benchmarks Full size table 
+ Final benchmark evaluation
+ The comprehensive training and inference scaling strategies culminate in AlphaProof establishing a state-of-the-art performance across all evaluated formal mathematics benchmarks (Table 1 ).
+ AlphaProof shows strong performance even at modest compute budgets, achieving state-of-the-art results on several benchmarks even with just 2 TPU minutes of search budget per problem (Fig. 4a and Table 1 ). This efficiency is particularly notable on PutnamBench-test, where it substantially outperforms previous systems, underscoring its strong foundational reasoning capabilities and its effectiveness in resource-constrained scenarios. For peak performance on the most complex problems, TTRL is crucial, extending the state of the art by a significant margin (Fig. 4b ). This approach yields comprehensive gains across all benchmarks (Table 1 ), with a perfect score on miniF2F-valid (Extended Data Table 2 ) and near-perfect scores on the test split. On formal-imo, TTRL reached particularly strong performance in number theory (75.7%) and algebra (72.6%), and also made progress in combinatorics (20.3%). Similar comprehensive gains were observed on the PutnamBench-test. Detailed subject performance is presented in Extended Data Fig. 3 and Supplementary Table 1 . A few proofs are also shown in Supplementary Information .
+ Performance at the 2024 IMO
+ The IMO is the world’s most prestigious pre-collegiate mathematical competition. Held annually since 1959, each participating country sends a team of up to six elite students, selected through rigorous national competitions. Contestants face six exceptionally challenging problems across algebra, combinatorics, geometry and number theory, designed to test deep conceptual understanding and creative problem solving, pushing them far beyond standard curricula and often requiring hours of intense thought. Achieving an IMO medal is a significant honour, often marking the early careers of individuals who later become leading mathematicians.
+ To assess AlphaProof’s capabilities on an unseen competition, we applied it to the problems from the 2024 IMO, operating as the core reasoning engine within a complete problem-solving pipeline. This version of AlphaProof was developed until July 2024 using a similar training and inference methodology to that described above. Given specific Mathlib library limitations for Olympiad-style geometry (‘IMO-style geometry’ in Methods ), the geometry problem (P4) was addressed using the specialized AlphaGeometry 2 system 3 . The remaining five non-geometry problems (algebra, P1 and P6; number theory, P2; combinatorics, P3 and P5) were manually formalized in Lean by experts immediately after the competition’s release (‘IMO 2024 evaluation protocol and methods’ in Methods ). Several problems (P1, P2, P5 and P6) required identifying the answer (for example,‘Find all functions…’) before constructing a proof. For these, hundreds of candidate answers were generated by querying the public Gemini 1.5 Pro model with Python tool use enabled and a collection of hand-written examples given as a few-shot prompt 22 , successfully guessing the correct answers for all applicable problems. AlphaProof then demonstrated high efficiency by rapidly refuting the vast majority of these incorrect candidates, isolating the correct ones for full proof attempts. Subsequently, using TTRL, AlphaProof successfully discovered formal proofs for all algebra and number theory problems: P1, P2 and P6 (proofs in Extended Data Figs. 7–9 ). Each of these solutions required 2–3 days of TTRL, demonstrating substantial problem-specific adaptation at inference. The two combinatorics problems (P3 and P5) remained unsolved by our systems.
+ The combined system, with AlphaProof solving P1, P2 and P6, and AlphaGeometry 2 solving P4, successfully solved four of the six IMO problems. This yielded a total score of 28 out of 42 points (‘Discussion and conclusion’), placing our AI system’s performance within the silver-medal range of the official competition, one point below the gold-medal threshold (Fig. 5 ). Although the multi-day computational effort for AlphaProof’s solutions significantly exceeds the time constraints faced by human contestants, it is crucial to note that before this work, even the most advanced AI systems could typically solve only a small fraction of the easiest historical IMO problems 13 , 17 , 23 . AlphaProof’s success in solving three problems from a live IMO competition, including 2024’s most difficult P6, which was solved by only five human contestants, therefore demonstrates a profound advance in the potential of AI for mathematical reasoning, even when applied to problems renowned for their difficulty and requirement for novel insights.
+ Fig. 5 : Combined AI system performance at the IMO 2024. 
+ Full size image 
+ Our combined system scored 28 points, with AlphaProof solving three problems (P1, P2 and P6) and AlphaGeometry 2 3 solving one (P4). This places the performance of our system relative to human competitors 27 within the silver-medal threshold. Official medal boundaries (gold, silver, bronze) are shown. Figure reproduced from ref. 28 , Google DeepMind.
+ Discussion and conclusion
+ We have introduced AlphaProof, an RL agent capable of proving complex mathematical problems within the formal environment of the Lean theorem prover. By combining an AlphaZero-inspired learning framework with a curriculum of millions of auto-formalized problems and a TTRL approach based on variant generation, AlphaProof has demonstrated a powerful capacity for automated mathematical reasoning. Our results show that AlphaProof significantly advances the state of the art across a diverse suite of formal mathematics benchmarks, including those derived from historical IMO and Putnam competitions. The capabilities of this system were notably demonstrated at the 2024 IMO. As part of a complete problem-solving pipeline, AlphaProof successfully solved the three algebra and number theory problems, including the most difficult problem P6, and AlphaGeometry 2 solved the geometry problem. This combined performance resulted in solving four of the six competition problems, thereby reaching the same score as a 2024 IMO silver medallist. To our knowledge, this marks a landmark achievement as the first time an AI system has attained any medal-level performance at the IMO, providing compelling evidence of the sophisticated reasoning abilities emerging from learning from grounded, verifiable experience at scale.
+ Although AlphaProof’s results represent a significant step, several limitations and avenues for future development remain. Although open-source pre-trained foundation models are now available, the bespoke learning phase required by AlphaProof represents a scale of domain-specific training that is likely beyond the reach of most academic research groups. Furthermore, the multi-day inference time required by TTRL for solving the most difficult problems, although effective, highlights the need for more efficient inference-time strategies. Future progress will probably involve continued algorithmic and engineering refinements, further advancements in auto-formalization, and more optimized strategies for TTRL.
+ Furthermore, AlphaProof’s current successes are primarily within the domain of advanced high-school and undergraduate competition mathematics. Although exceptionally challenging, these problems operate within a known fixed library of mathematical concepts with a certain degree of thematic consistency. Our TTRL approach proved to be highly effective in this setting, and understanding its generalization is part of the considerable next step of extending these capabilities to the frontiers of research mathematics. This transition is particularly challenging as it requires moving beyond pure problem solving to theory building—the continuous expansion of this library with new concepts. Ultimately, imbuing AI with an understanding of mathematical taste, interestingness or beauty, remains a fascinating open research question.
+ The significant computational requirements of this work raise important questions about accessibility and the future of an open research ecosystem. We believe this work is best viewed as foundational, pathfinding research; demonstrating that a certain capability is achievable often requires a scale of investment that can later be optimized and democratized. To that end, and to ensure our work serves as a community catalyst rather than a barrier, we are taking concrete steps such as providing an interactive tool for exploration. A key direction for our future research is to substantially improve algorithmic efficiency, with the explicit goal of lowering the computational barriers to entry and ensuring that these techniques can become a collaborative tool for the entire mathematical community.
+ Despite the challenges mentioned above, we anticipate that continued development, particularly in addressing computational and scope limitations will pave the way for AlphaProof to become an increasingly valuable collaborator for human researchers in exploring the frontiers of mathematics and, by extension, other scientific disciplines.
+ Methods
+ Related work
+ Interactive theorem proving
+ Our research is grounded in the field of interactive theorem proving, where humans formalize theorems and construct verifiable proofs using proof assistants such as Isabelle 29 , HOL Light 30 , Rocq 31 and Lean 1 . These tools have enabled significant achievements, including the formal verification of the four-colour theorem 32 and critical software such as the CompCert C compiler 33 . However, such successes typically demand extensive work from domain experts. AlphaProof aims to mitigate this bottleneck by automating aspects of both theorem formalization and proving, thereby reducing the requisite labour and expertise.
+ Machine learning for theorem proving
+ The intersection of machine learning and theorem proving has seen significant advancements, particularly with the advent of LLMs 34 , 35 , 36 inter alia, and the availability of formalized mathematics benchmarks such as MiniF2F 20 , ProofNet 37 , PutnamBench 21 , LISA 38 or HOList 39 . Our work builds upon these developments.
+ An automated feedback signal from theorem provers for correct proofs has been pivotal for applying large-scale machine learning to theorem proving. Early research 13 , 24 , 40 , 41 explored generative language modelling for automated theorem proving, learning from human-generated proofs and incorporating techniques such as expert iteration or RL. Concurrently, several studies 14 , 42 , 43 , 44 have focused on jointly training tactic prediction with premise selection. In contrast to these step-by-step and search-based methods, Baldur 45 pioneered whole-proof generation, using an LLM to produce a complete proof at once. Notably, ref. 46 introduced an approach that guided formal proving with informal proofs (‘draft, sketch and prove’ methodology). This line of research is further extended by work on subgoal decomposition 47 . More sophisticated search strategies have also been explored in neural theorem proving, for example, HyperTree Proof Search 17 and variants of Monte Carlo tree search 48 , 49 . Very recently, Kimina 25 and DeepSeek-Prover 26 explored generating the interleave of natural-language explanations and formal proofs via LLMs.
+ Auto-formalization of mathematics
+ A critical component of bridging the gap between human-written mathematics and formal theorem provers is auto-formalization. This area focuses on automatically translating natural-language mathematical statements into formal proofs or formalized statements. Significant progress includes early work 50 , 51 , and, more recently, LLM-based approaches for this challenging task 52 , 53 , 54 . Subsequent research used synthetically generated data to fine-tune LLMs and enhance their auto-formalization capabilities 49 , 55 , 56 . More recently, contributions have addressed the evaluation of auto-formalizations 57 , 58 . Our work extends these research directions by developing an auto-formalization specialist that generates millions of formal statements for our prover agent.
+ Reasoning with LLMs
+ Beyond dedicated theorem provers, the broader field of reasoning with LLMs has seen substantial progress. Techniques such as chain-of-thought prompting 59 and RL, often coupled with planning, have significantly boosted LLM reasoning capabilities, especially in mathematical and coding tasks 60 . More recently, OpenAI O1 61 and DeepSeek R1 9 have demonstrated the effectiveness of scaling RL for LLM reasoning, observing logarithmic scaling with compute at both training and test time. This approach has led to gold-equivalent performance at the International Olympiad in Informatics 62 and strong performance in the American Invitational Mathematics Examination. However, the IMO has so far remained out of reach for current LLMs, with recent studies highlighting their limited proving capabilities 11 , 12 .
+ TTRL
+ Our methodology extends on trends in test-time compute scaling 9 , 61 , 62 , 63 and adaptation 64 , 65 , 66 , including early TTRL in games 67 , 68 . Distinct from these approaches, and concurrent TTRL methods using majority-vote rewards for unlabelled informal mathematics 69 or numerical verification for recursively simplified integration variants 70 , AlphaProof’s TTRL methodology (first outlined in ref. 28 ) uniquely addresses elite-level formal mathematical problem solving, particularly in the domain of competition mathematics. It achieves this by generating a diverse curriculum of relevant formal variants for challenging IMO and Putnam-level problems within Lean, and leveraging Lean’s rigorous verification to guide learning, ultimately enabling the discovery of complex, validated proofs in this formal setting.
+ AlphaProof
+ AlphaProof is an RL agent designed to discover formal mathematical proofs by interacting with a verifiable environment based on the Lean theorem prover 1 . The system integrates several core technical components necessary for tackling this complex domain: an RL environment defining the theorem-proving task (the Lean environment), a deep neural network architecture capable of representing proof states and suggesting proof continuations (proof network), a specialized tree search algorithm adapted for formal proofs, a translation process for generating a large-scale problem dataset for training (auto-formalization), a large-scale RL phase to discover general proof strategies (main RL), and a focused learning procedure for difficult instances (TTRL). The specifics of each component are described below.
+ Lean environment
+ Formal mathematics as the RL environment . Formal mathematics provides a rigorous framework for expressing mathematical statements and their proofs, enabling automated verification of correctness. We utilize the Lean interactive theorem prover 1 , which is built upon a dependent-type theory known as the calculus of inductive constructions 71 . In this paradigm, mathematical statements are represented as types, and a proof corresponds to constructing a term that is of (inhabits) that type. For instance, the theorem ∀ P Q, P ∧ Q → Q ∧ P is proven by constructing a function term, such as fun P Q ⟨hp, hq⟩ ↦ ⟨hq, hp⟩, that inhabits the corresponding type. Although it is ultimately this ‘term mode’ that Lean’s trusted kernel consumes to verify the correctness of a proof, Lean also offers a higher-level ‘tactic mode’, which saves the user from constructing these terms by hand. Tactics are tools that construct the underlying proof term by manipulating the proof state, which consists of current hypotheses and goals. For example, the aforementioned theorem can also be proven using a sequence of tactics such as intro P Q h; simp [h]. During tactic-mode proving, Lean provides contextual information via a ‘tactic state’ display (Fig. 1a and Extended Data Fig. 1a ), showing current goals and their associated hypotheses. It is this tactic mode of Lean that we cast as an RL environment (Extended Data Fig. 1b ).
+ States ( s t ): a state represents the complete logical context within the Lean prover at a given step t of a proof attempt, encompassing all active hypotheses and remaining goals.
+ Observations: the agent observes the state as a pretty-printed string representation of the Lean tactic state.
+ Actions ( a t ): an action is a Lean tactic, represented as a text string.
+ Transitions: applying an action a t to state s t involves the Lean environment attempting to execute the tactic. If successful and valid (see ‘Tactic validation and execution’), this results in a new state s t +1 with updated hypotheses and/or goals.
+ Episodes: each episode commences with a new mathematical statement (the initial state) to be proven. An episode terminates when: (1) a complete, Lean-verified proof of the initial statement is found; or (2) a predefined computational budget is exhausted.
+ Reward signal and objective: to incentivize the discovery of the shortest proof, a reward of r t  = −1 accompanies each tactic applied.
+ Return definition: the return G t from a state s t is the sum of rewards until termination. For states that decompose into multiple independent subgoals (AND nodes, see ‘Goal decomposition’ in ‘Interfacing with Lean’), the return (and thus the value function target) is defined as the minimum return (that is, corresponding to the longest and hardest proof branch) among its constituent subgoals. This definition recursively applies to ancestor states of such multi-goal states. Although summing the returns from each subgoal, thereby minimizing the total number of tactics in the proof, is a natural alternative, our choice of the minimum return provides an interesting incentive as it encourages the agent to split goals into subgoals of balanced difficulty. This results in the value of a state to correspond to − T steps , where T steps is the number of tactics in the longest branch of the proof required to resolve all subgoals.
+ Interfacing with Lean . To enable RL, AlphaProof interacts with a custom environment built upon the Lean 4 interactive theorem prover 1 . It enables executing tactics, handles proof states, implements required additional operations and incorporates optimizations for large-scale tree search.
+ Core Lean and Mathlib integration . The environment utilizes Lean 4 as its foundational proof assistant. The extensive Mathlib library 4 is loaded, providing a wide array of mathematical definitions, established theorems and high-level tactics (for example, the linear arithmetic solver linarith) that the agent can leverage. To support the formalization of specific problem domains encountered (for example, IMO-style problems) and to provide general utility tactics not yet present in the main library at the time of development, a focused set of custom additions was developed. This included a small set of custom definitions, approximately 100 elementary theorems and specialized, reusable tactics for common symbolic manipulations (for example, for numeral and list simplification such as (3/4).num to 3). These additions were designed to be general purpose, addressing common patterns or missing low-level infrastructure, and critically, many have since been accepted and integrated into the public Mathlib library, underscoring their broad utility and alignment with the library’s development goals.
+ Environment operations . To support the demands of AlphaProof, our environment enables the following.
+ Parallel execution and state management. The environment is designed to manage and operate on multiple Lean proof states concurrently across multiple threads. This allows for parallel simulations within the tree search and efficient batching of queries to the proof network. Mechanisms are implemented to save, restore and uniquely identify Lean tactic states, enabling the tree search to resume search from any previously visited state.
+ Tactic validation and execution. When the proof network proposes a tactic (as a text string), the environment attempts to execute it within the current Lean proof state. For a tactic application to be considered successful, it must not only execute without error but also the resulting proof term must not employ the ‘sorry’ placeholder used for incomplete proofs, and moreover must be type-correct. To evaluate the latter, goals not directly addressed by the tactic are temporarily ‘closed’ using a private ‘internalSorry’ axiom, in a way that also captures intermediate claims generated by tactics such as ‘have’. The ‘private’ keyword limits the axiom’s visibility to discourage its use outside this specific tactic. Ultimate soundness is guaranteed by the resulting closed term being verified by the Lean kernel (see ‘Interfacing with Lean’).
+ Goal decomposition (AND-node state splitting). If a tactic application successfully decomposes the current goal into N  > 1 independent subgoals (for example, proving P ∧ Q splits into proving P and proving Q ), the environment splits the current Lean tactic state into N distinct child states. In each of these child states, all but one goal are assigned with ‘internalSorry’ to leave a single open goal. This allows each subgoal to be treated as an independent problem by the tree search, forming the basis for AND-node handling in the search algorithm (see ‘Tree search algorithm’).
+ Disproving mechanism. To enable the agent to disprove statements (that is, prove their negation), the environment provides an operation to transform a goal into its negation. This is achieved by applying a custom tactic that utilizes a private axiom internal_true_if_false : ( α  → False) →  α . This tactic reverts all local hypotheses, applies the axiom and performs clean-up of negated quantifiers, thereby establishing a new context for disproving the original statement, containing exactly the negation of the fully quantified goal we were previously in, and do so in a way that still lets our final proof be type-checked by the kernel (see ‘Interfacing with Lean’).
+ Performance and stability considerations . Several modifications were implemented to ensure that the Lean environment could operate efficiently and robustly under the high throughput demands of RL training. In particular:
+ Key Mathlib tactics frequently used by the agent (for example, linarith) were compiled to C code. This results in some tactics executing (that is, generating proof terms) six-times faster.
+ A wall-clock time limit was imposed on individual tactic executions, complementing Lean’s internal ‘heartbeat’ limit for computational steps.
+ Lean’s internal checkSystem function, which monitors resource consumption, was invoked more frequently within critical code paths to allow for earlier, safe abortion of overly long or resource-intensive tactic applications.
+ The multi-precision integer library within Lean was modified to enforce a hard cap on the size of numerals, preventing runaway computations with extremely large numbers.
+ Proof verification final check . To provide absolute assurance of correctness (assuming the soundness of the Lean kernel and the declared axioms), every proof or disproof found by AlphaProof undergoes a final, independent verification step. This involves executing the standard Lean command-line tool on a .lean file containing the complete theorem statement and the agent-generated proof. A custom command also verifies that the proof only relies on the three commonly accepted axioms built-in to Lean itself (propositional extensionality, global choice and soundness of quotient types).
+ Prover agent
+ Proof network . The proof network is a 3-billion-parameter encoder–decoder transformer model 15 , similar to ref. 16 . The encoder takes the pretty-printed Lean tactic state as input and outputs a latent representation of the current proof state. This latent representation serves as input to two distinct heads: the decoder, which acts as the policy and generates K tactics in parallel at inference, and a value head situated atop the encoder. Consistent with previous work 72 , the value head parameterizes the value as a categorical distribution, estimating the expected return. Key architectural hyperparameters are summarized in Supplementary Table 2 .
+ Tree search algorithm . The proof network guides a tree search algorithm to explore the space of possible proof constructions. The tree search is adapted from AlphaZero 2 and Sampled MuZero 18 , incorporating several key modifications for formal theorem proving. The search tree consists of nodes representing Lean tactic states and edges representing tactics applicable at those states (Extended Data Fig. 1c ). Each search iteration involves three phases: selection, expansion and backpropagation. Key hyperparameters for the search are provided in Supplementary Table 3 .
+ Standard tree search framework .
+ Selection. Starting from the root state, a path is traversed to a leaf node by recursively selecting an action a at each state s that maximizes a probabilistic upper confidence tree (PUCT) bound 73 , 74 , adapted from ref. 2 :
+ $$Q(s,a)+c(s){\pi }^{1/\tau }\,(a| s)\frac{\sqrt{{\sum }_{b}N(s,b)}}{N(s,a)+1}.$$ 
+ Here, N ( s ,  a ) is the visit count for action a from state s . The prior π 1/ τ ( a ∣ s ) is derived from the proof network’s policy output, modified by a temperature τ . The exploration factor c ( s ) is given by
+ $$c(s)={c}_{{\rm{i}}{\rm{n}}{\rm{i}}{\rm{t}}}+\log \left(\frac{N(s)+{c}_{{\rm{b}}{\rm{a}}{\rm{s}}{\rm{e}}}+1}{{c}_{{\rm{b}}{\rm{a}}{\rm{s}}{\rm{e}}}}\right).$$ 
+ Whereas in previous work 72 , the values Q ( s ,  a ) were normalized to [0, 1] using the maximum and minimum estimated values of all children in state s , in AlphaProof we set
+ $$Q(s,a)={\gamma }^{-V(s,a)-1},$$ 
+ where γ is a discounting factor and V ( s ,  a ) is the aggregated search value, which has the semantic of the negative number of steps left to resolve the current goal. For state–action pairs that have not been visited in the search already, we set V ( s ,  a ) to be equal to the network prediction for the parent node V ( s ) minus a fixed penalty.
+ Expansion. When a simulation reaches a leaf node s L not previously expanded, K tactics are sampled from the proof network’s policy π (⋅∣ s L ). Each tactic is validated in the Lean environment; invalid tactics are discarded; tactics that lead to the same Lean state (up to renaming and reordering of syntactically identical hypotheses) are merged together, keeping the one that minimizes a cost function linearly depending on string length and execution time. The newly expanded node’s value V ( s L ) is estimated by the proof network.
+ Backpropagation. The value estimate from the expanded leaf node is backed up along the selected path, updating the N ( s ,  a ) and V ( s ,  a ) statistics for all traversed state–action pairs.
+ Key adaptations for AlphaProof .
+ Progressive sampling. To dynamically broaden the search in promising regions, progressive sampling is used. If a node s encountered during a simulation path satisfies n ( s ) ≤  C N ( s ) α (where n ( s ) is the number of times tactics have previously been sampled at s and N ( s ) its total visit count), an additional K tactics are sampled from π (⋅∣ s ) and added as new edges to s . This allows AlphaProof to explore a wider range of proof strategies along critical paths.
+ AND nodes for multi-goal states. To manage proof states with multiple independent subgoals (a logical AND condition), the tree search incorporates AND nodes, conceptually similar to ref. 17 . An AND node is introduced when a tactic application decomposes a goal into several independent subgoals (Extended Data Fig. 1 ). Actions from an AND node correspond to selecting one of its child subgoal to focus on. During selection at an AND node, only unproven subgoals are considered for exploration. The PUCT formula is modified to prioritize the unproven subgoal perceived as most difficult (that is, having the largest V ( s ,  a ) or smallest Q ( s ,  a )). This is achieved by replacing Q ( s ,  a ) in the standard PUCT formula with 1 −  Q ( s ,  a ). The modified selection for an AND node s AND acting on subgoal a is
+ $$(1-Q({s}_{{\rm{A}}{\rm{N}}{\rm{D}}},a))+{c}_{{\rm{A}}{\rm{N}}{\rm{D}}}c({s}_{{\rm{A}}{\rm{N}}{\rm{D}}})\pi (a| {s}_{{\rm{A}}{\rm{N}}{\rm{D}}})\frac{\sqrt{{\sum }_{b}N({s}_{{\rm{A}}{\rm{N}}{\rm{D}}},b)}}{N({s}_{{\rm{A}}{\rm{N}}{\rm{D}}},a)+1}.$$ 
+ The prior π ( a ∣ s AND ) is set to be uniform over all subgoals, and c AND is an additional multiplier.
+ During backpropagation through an AND node, the value passed up is the minimum V ( s AND ,  a ) of its children subgoals, consistent with the definition of the return (see ‘Formal mathematics as the RL environment’).
+ Single search. For each proof attempt on an initial problem statement, AlphaProof executes a single search that terminates if a proof or disproof is found, or if the allocated simulation budget is exhausted. Unlike previous AlphaZero applications, AlphaProof does not commit to intermediate actions and does not restart the search from subsequent states within a single proof attempt. This is possible as theorem proving within a formal system is analogous to a single-player game in a perfectly simulated environment. The agent can retain and expand a single search tree over the entire proof attempt, allowing it to globally allocate its computational resources across all potential proof paths without needing to commit to any intermediate step.
+ Training
+ Pretraining and supervised fine-tuning . Before RL, the AlphaProof proof network is initialized through a multi-stage training process.
+ First, the network is pre-trained on large datasets consisting of approximately 300 billion tokens of publicly available code and mathematical texts. This phase utilizes a next-token prediction objective with dropout and masked span reconstruction for regularization. The encoder processed approximately 12 trillion tokens whereas the decoder reconstructed approximately 3 trillion tokens, totalling roughly 50 epochs over the dataset. This stage imbued the policy head (decoder) with a broad understanding of programming syntax, logical structures and mathematical language.
+ Following pretraining, the model undergoes supervised fine-tuning (SFT). This stage utilizes a much smaller but more specialized corpus, containing approximately 300,000 state–tactic pairs amounting to approximately 5 million tokens of tactics, extracted from the human-authored proofs within the Mathlib library 4 . This process refines the policy head for Lean-specific tactic generation and initializes the value head to estimate the number of remaining steps in a proof, based on the structure of the Mathlib proofs. Hyperparameters for both pretraining and SFT are detailed in Supplementary Table 4 .
+ Auto-formalization . To provide a sufficiently large and diverse curriculum for RL, AlphaProof relies on an auto-formalization process. This process translates mathematical statements from natural language into the formal language of Lean (Extended Data Fig. 2 ), generating a dataset of approximately 80 million Lean problems from an initial set of roughly 1 million natural-language statements.
+ Model and training data . The auto-formalization system is built upon a specialized Gemini 1.5 Pro language model fine-tuned on a set of (natural-language problem statement, formalization chain-of-thought, Lean formal statement) triplets. Initial training data comprised approximately 2,500 problems, spanning pre-algebra to IMO-level difficulty, manually formalized in Lean by domain experts. For a subset of about 50 of these problems, experts also provided detailed chain-of-thought explanations outlining the formalization steps. This initial seed set was expanded to roughly 7,000 triplets by prompting the public Gemini 1.5 Pro model with the expert-annotated examples to generate additional chains-of-thought for the existing translations; low-quality synthetic chains-of-thoughts, identified by ad hoc formatting rule checks, were discarded.
+ Iterative refinement . To further enhance the formalization model’s accuracy, we used an iterative refinement strategy analogous to Self-Taught Reasoner (STaR) 60 . This process focused on a subset of problems for which ground-truth (‘golden’) Lean formalizations were available. The current fine-tuned model repeatedly generated chains-of-thought and Lean formalizations (see Supplementary Data 1 for the generation process). These outputs were automatically assessed for equivalence against the golden formalizations by tasking a low-compute version of AlphaProof to prove equivalence between the generated and golden statement. Concretely, the Lean statement AlphaProof was certifying was type_of% @generated = type_of% @golden. Traces leading to equivalence were added to the training data for subsequent fine-tuning iterations, ultimately expanding the high-quality triplet dataset to approximately 70,000 examples.
+ Evaluation and benchmarking . The performance of the auto-formalization model was regularly monitored through A/B studies. These studies compared a baseline model with a test model on two internal benchmarks: one comprising 50 representative IMO problems and another with 50 Putnam problems (Supplementary Table 5 ), both in natural language. For each problem, both models generated a single candidate formalization using a standardized procedure (Supplementary Data 1 , incorporating majority voting, syntax checking, cycle consistency and rapid disproof/proof attempts by AlphaProof). These paired outputs were then evaluated by an internal panel of approximately three Lean experts for pointwise correctness and side-by-side preference.
+ Before the IMO 2024 competition, the final auto-formalization process achieved a 60% pass@1 success rate on the 50 representative IMO problems, with notable strengths in algebra (81.3%) and number theory (76.9%), and a lower rate for combinatorics (33.3%). On the 50 representative Putnam problems, the pass@1 rate was 64%, with strong performance in number theory (72.7%), algebra (61.9%) and geometry (54.6%). See details in Extended Data Table 1 .
+ Dataset generation . Several key methods facilitated the generation of a training dataset suitable for formalizing a wide range of mathematical problems. To address problems requiring an answer (‘Find all n …’), plausible answers were gathered alongside questions and injected during auto-formalization. We also continuously augmented the dataset by reapplying the improved formalization pipeline to the source problems. Finally, this sampling process involved producing multiple distinct formal translations for each natural-language problem. This strategy ensured a higher likelihood of including a correct formalization, with incorrect ones often being quickly resolved during main RL or sometimes presenting interesting problems in their own right. This resulted in a large and diverse dataset of approximately 80 million formalized mathematical problems necessary for effective RL training.
+ Main RL . The main RL phase further trains the proof network, initialized from pretraining and SFT. The RL training architecture comprises three main components: a centralized matchmaker, distributed actors and a centralized learner. The RL training was conducted for approximately 1 million training steps (Supplementary Table 6 ).
+ Start positions dataset . The training curriculum for this RL phase primarily comprised the approximately 80 million problem statements generated by the auto-formalization process. This was supplemented by a small fraction (approximately 3,500 problems) of manually human-formalized problems sourced from: (1) the miniF2F-curriculum benchmark 24 ; (2) the set of problems manually formalized for training the auto-formalization model; and (3) our training split of the Putnam benchmark (PutnamBench-train, derived from ref. 21 by excluding PutnamBench-test).
+ Matchmaker system . The matchmaker orchestrates the training process by assigning tasks to available actors. For each task, it selects a formal problem statement from the start position datasets and randomly assigns the objective as either proving or disproving the statement. Problem selection is prioritized based on ‘interestingness’, determined from the outcomes of the last N attempts recorded for that problem. A problem is deemed highly interesting if: (1) it has not been attempted previously; (2) it has been attempted fewer than a trust_count threshold; or (3) it has been attempted more than trust_count times but shows a mixed success rate (that is, solved in some, but not all, of the last N attempts). Conversely, a problem’s priority is reduced if it remains consistently unsolved after trust_count attempts, or if it has been proven for trust_count_proved consecutive attempts, indicating mastery. Statements that are successfully disproved are not retried. The simulation budget allocated to an actor for each attempt is adaptively determined: it starts with a base value and multiplicatively increases with the number of failures within the last N results for that specific problem up to a predefined cap value, thereby dedicating more computational resources to challenging statements. See Supplementary Table 7 for hyperparameters.
+ Actor experience generation . Each actor, upon receiving a problem statement and simulation budget from the matchmaker, interacts with the Lean environment. It performs a tree search (see ‘Prover agent’ and ‘Tree search algorithm’) guided by the current iteration of the proof network. Unlike previous work 2 , the agent never commits to one action and instead searches until it either finds a Lean-verified proof or disproof, or when its allocated simulation budget is exhausted. The verified outcome is reported back to the matchmaker, which updates its internal statistics for the problem. Proofs and disproofs discovered in the course of search are extracted and sent to the learner, failed attempts are filtered out and do not contribute to network updates.
+ Learner and network updates . The learner continuously updates the proof network parameters by training on batches of (state, tactic) pairs drawn with a fixed ratio of 10% from the Mathlib SFT dataset and 90% from a replay buffer filled with proofs and disproofs collected from the actors. The policy head is trained to predict the tactic using a cross-entropy loss. The value head is trained to predict the return obtained at the current proof (sub)goal. This iterative process of experience generation and network updates progressively enhances the proof network’s mathematical reasoning capabilities. See Supplementary Table 6 for hyperparameters.
+ Computational budget summary . The AlphaProof-specific training pipeline, which follows a general pretraining phase, involves several computationally intensive stages. The SFT stage on the Mathlib dataset was comparatively inexpensive (approximately 10 TPU days). In contrast, the subsequent stages represented a substantial investment. The auto-formalization process, which generated the approximately 80 million problem curriculum over the course of the project, required approximately 100,000 TPU days in total (equivalent to, for instance, 10 runs of 2,000 TPUs utilized for 5 days). The main RL training loop, which learned from this curriculum, was of a similar scale, spanning approximately 80,000 TPU days (equivalent to, for instance, 4,000 TPUs utilized for 20 days).
+ Inference
+ Following main RL training, AlphaProof possesses general proof-finding capabilities for a wide range of mathematical problems. At inference time, when presented with new, unseen theorems to prove, several strategies can be used to enhance its capabilities by allocating additional computational resources.
+ Scaling with tree search . The primary method for applying more computation at inference, common in the AlphaZero family of agents 2 , 72 , is scaling the tree search and running multiple independent search attempts. Increasing the number of simulations performed allows the agent to refine the initial tactic suggestions provided by the proof network, integrate information over more lines of deeper reasoning and explore other potential proof sequences. This enhanced search leads to stronger tactic selection and a higher probability of finding a proof. Attempting multiple independent search attempts also increases the probability of finding a proof and offers latency benefits via parallelization. The results presented (Fig. 4a and Table 1 ) demonstrate the efficacy of scaling tree search compute, typically measured in compute or wall-clock time, on held-out benchmark performance.
+ Scaling with TTRL . For problems that remain intractable even with extensive tree search, AlphaProof uses TTRL for deeper, problem-specific adaptation (Fig. 2b ). This process involves two main stages: the generation of a problem-specific curriculum of variants and a focused RL phase on this curriculum.
+ Variant generation for TTRL curriculum . The TTRL phase commences with the generation of a problem-specific curriculum of synthetic variants for each target Lean instance T . This process utilizes the Gemini 22 LLM, prompted with few-shot examples from a curated dataset of 791 (problem, variant) Lean pairs. These exemplar pairs illustrate how the LLM can generate variants by emulating problem-solving heuristics that build on classical strategies 75 and their formal counterparts in proof engineering, such as simplification 76 , generalization 77 , lemma proposal 78 , exploring analogies 79 and learning from existing proofs 80 . On the basis of a sampled prompting strategy, the LLM generates either individual candidate variants or sets of correlated variants (for example, problem decompositions or simulated proof steps). In addition, programmatically created variants are generated to ensure systematic coverage of local variations (for example, by systematically altering hypotheses or goals of T ). All generated candidates are validated for syntactic correctness in Lean. To enrich this curriculum, an evolutionary refinement process iteratively expands the variant set: promising validated variants (for example, those identified by high string similarity to T ) recursively serve as seeds for further LLM-based generation over up to N evo iterations (where N evo  = 15 for our reported results). This iterative cycle of LLM-based and programmatic generation, validation and evolutionary refinement, followed by deduplication, yielded hundreds of thousands of unique, syntactically valid Lean variants ( V T ) for each target T . This comprehensive set of variants forms a localized and structured curriculum for the subsequent RL phase (see Supplementary Data 1 for procedural details and Extended Data Fig. 5 for examples of generated variants).
+ Focused RL . Following variant generation, AlphaProof executes its core AlphaZero-inspired RL loop, initializing a specialist agent from the main RL generalist model. The key distinction from the main RL phase is the training curriculum: instead of general auto-formalized statements, the TTRL agent focuses on the problem-specific set comprising the original target problem T and its syntactically generated variants V T . This framework can be concurrently applied to multiple distinct target problems by incorporating all their respective variants into a shared start position dataset for the matchmaker, allowing for simultaneous TTRL across different target problems as presented in Fig. 4b . The subsequent learning process mirrors the main RL: distributed actors, coordinated by a matchmaker (see ‘Main RL’ and Supplementary Table 7 for TTRL-specific hyperparameters), repeatedly attempt to prove or disprove these problems. Experience, in the form of (state, tactic) pairs from successful proofs or disproofs, is used to update the specialist proof network’s parameters (see ‘Main RL’ and Supplementary Table 6 for TTRL-specific hyperparameters). To optimize the computational budget, once a target problem T is successfully proven, the matchmaker ceases assigning new attempts for T and its associated variants V T , as the primary objective of solving T has been achieved. This problem-specific adaptation allows the agent to fine-tune its learned strategies and potentially discover insights crucial for the target problem.
+ The TTRL phase thus enables AlphaProof to dedicate substantial, targeted computational resources at inference. By allowing the strategic reapplication of its full RL machinery for problem-specific adaptation, AlphaProof unlocks the ability to solve theorems that are intractable for the fixed, generalist model using standard inference alone. Indeed, this TTRL approach—systematically generating and solving related, often simpler, problem variants to build towards a solution for a complex target problem—is inspired by a core tenet of human mathematical problem solving, as notably described by Polya 75 . The efficacy of TTRL is demonstrated by the performance gains on held-out benchmarks (Fig. 4b and Table 1 ).
+ Evaluation
+ We evaluated AlphaProof on a comprehensive suite of formal mathematics benchmarks, spanning advanced high-school to elite Olympiad and university-level problems.
+ Standard benchmarks
+ We introduce formal-imo, a benchmark of all non-geometry historical IMO problems that were internally formalized by experts (see ‘IMO-style geometry’ for an explanation of geometry exclusion). It contains 258 problems: 107 algebra, 77 combinatorics and 74 number theory problems (based on the official subject when available, or classification by domain experts). Detailed performance per problem of AlphaProof is shown in Extended Data Fig. 6 . AlphaProof was also evaluated on our internally corrected version of the miniF2F benchmark 20 , using its ‘test’ and ‘valid’ splits as held-out test sets. These corrections addressed various misformalized problems (for example, disprovable statements, or statements with contradictions in its hypothesis) in the original dataset. AlphaProof was also evaluated on the Putnam benchmark 21 consisting of challenging undergraduate problems. Our held-out test set, PutnamBench-test, comprised 189 problems from even-numbered years (1990 onwards). PutnamBench assigns to each one or more subjects. The most frequent ones in PutnamBench-test were algebra (78), analysis (57), number theory (33), geometry (20) and linear algebra (18). During our work, several misformalizations in the original PutnamBench were identified and subsequently corrected upstream.
+ Data separation and generalization
+ To ensure a rigorous evaluation of AlphaProof’s generalization capabilities, we carefully managed data separation across its training stages. Although the initial pretraining of the underlying language model utilized a broad web corpus that might have incidentally contained natural-language discussions or solutions to some historical problems, our pretraining pipeline explicitly excluded all Lean code—and critically, the formal proofs corresponding to our evaluation benchmarks—from this pretraining data. Furthermore, we only trained during the SFT phase on Mathlib, which does not contain the benchmark problems used for evaluation. The main RL training phase exclusively used the curriculum generated by our auto-formalization process and the supplementary human-formalized problems (see ‘Main RL’). Crucially, we explicitly removed all documents from the auto-formalization pipeline that were deemed too similar to any problem in the evaluation benchmarks. This data separation protocol was designed so that AlphaProof’s performance would reflect learned reasoning capabilities rather than memorization.
+ IMO-style geometry
+ Handling IMO-style planar geometry within Lean for AlphaProof presented challenges owing to specific gaps existing at the time of development in Mathlib’s higher-level geometry library (for example, incircles, congruence), making it impractical to even state many questions. Consequently, for dedicated Olympiad geometry problems (such as IMO 2024 P4), we used AlphaGeometry 2 3 , a system specifically designed for modern olympiad geometry. AlphaProof tackled IMO problems with mixed geometric–combinatorial aspects and all PutnamBench problems, where purely planar geometry is rare, using Mathlib’s available geometry.
+ IMO 2024 evaluation protocol and methods
+ For the IMO 2024 competition, a specific, predefined evaluation protocol was followed to ensure a rigorous assessment of live, out-of-distribution generalization. As part of this, an agreement was established with Prof Sir Timothy Gowers and Dr Joseph Myers to serve as independent expert judges for any solutions produced by our AI system, evaluating them according to official IMO point-awarding rules.
+ Pre-competition freeze . The main RL training of AlphaProof was halted, and all system hyperparameters were frozen before the official release of the IMO 2024 problems.
+ Problem formalization . Immediately upon release, the five non-geometry IMO 2024 problems were manually formalized into Lean by domain experts. This approach was adopted following consultation with the designated IMO judges, who indicated that the primary evaluation concern was the system’s ability to solve the formally stated problems, rather than its capacity for natural-language translation of the problem statements under competition conditions. This expert formalization also mirrors the scenario where human contestants may receive problems translated into their native language if needed.
+ Notably, P5 (combinatorics) proved exceptionally challenging to formalize, with initial attempts by experts being unsuccessful within the first day. Alongside this manual effort, we conducted a side experiment to test our auto-formalization system, which in fact successfully formalized P1, P2 and P6.
+ For problems requiring an answer (for example, ‘Find all…’), placeholders (sorry) were used for the answer component in the formalization and the system was responsible for generating candidate answers (see main text).
+ Answer guessing . Answer generation was specifically optimized to maximize the likelihood of including the correct answer within a large set of proposals (that is, optimized for pass@ k where k was large), even at the cost of generating many plausible but incorrect candidates. We generated k  = 500 answers, successfully guessing the correct answers for all applicable problems. AlphaProof was then crucial for efficiently sifting through these numerous proposals; in a low-compute refutation mode (within a 10-minute tree search per candidate), it successfully disproved 99% of incorrect Gemini-generated candidates for P1, 98% for P2 and 7% for P6, thereby isolating promising candidates for the subsequent full proof attempts.
+ Geometry problem . For reasons described in ‘IMO-style geometry’, the geometry problem (IMO 2024 P4) was addressed by AlphaGeometry 2 3 .
+ Verification and judging. Solutions generated by AlphaProof (P1, P2 and P6, shown in Extended Data Figs. 7–9 ) were first verified for correctness by the Lean kernel. Subsequently, these formal proofs were judged according to the official IMO point-awarding rules by Prof Sir Timothy Gowers and Dr Joseph Myers, who awarded full points for each solved problem.
+ Data availability
+ The human-authored formal proofs used for supervised fine-tuning were drawn from the publicly available Mathlib library 4 . Our corrected versions of the miniF2F benchmark and the formal-imo benchmark are available at https://github.com/google-deepmind/miniF2F and https://github.com/google-deepmind/formal-imo , respectively. The Putnam benchmark problems come from commit https://github.com/trishullab/PutnamBench/tree/02b2cff66d7ac8e9372c778c4ab9ec80082ecbd8 of the publicly available PutnamBench 21 . The formal problem statements that form the primary curriculum for the main RL phase, as well as the problem variants generated for TTRL, were synthetically produced by AlphaProof’s auto-formalization and variant generation components, respectively, as described in Methods (‘Auto-formalization’ and ‘Scaling with TTRL’). Similarly, the proofs used to train AlphaProof during RL were generated by the system itself through interaction with the Lean environment as described in Methods (‘Lean environment’ and ‘Main RL’).
+ Code availability
+ The pseudocode for the AlphaProof algorithm can be found in the file alphaproof_pseudocode.py in Supplementary Data 1 . Detailed hyperparameters for the training and search procedures are described throughout Methods and summarized in the Supplementary tables. The Lean 4 proof assistant, which forms the interactive environment for AlphaProof, is open source and available at https://lean-lang.org/ . The Mathlib library, used extensively by AlphaProof, is also an open-source community project, accessible at https://github.com/leanprover-community/mathlib4 . We are making AlphaProof’s capabilities available to members of the scientific community through an interactive tool communicating with Google servers. Researchers interested in gaining access will be able to apply at https://deepmind.google/alphaproof .
+ References
+ de Moura, L. & Ullrich, S. The Lean 4 theorem prover and programming language. In Automated Deduction–CADE 28: Proc. 28th International Conference on Automated Deduction Proceedings (eds Platzer, A. & Sutcliffe, G.) 625–635 (Springer, 2021).
+ Silver, D. et al. A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play. Science 362 , 1140–1144 (2018).
+ Article 
+ ADS 
+ MathSciNet 
+ CAS 
+ PubMed 
+ Google Scholar 
+ Chervonyi, Y. et al. Gold-medalist performance in solving olympiad geometry with alphageometry2. J. Mach. Learn. Res. 26 , 1–39 (2025).
+ The mathlib Community. The Lean mathematical library. In Proc. 9th ACM SIGPLAN International Conference on Certified Programs and Proofs 367–381 (2020).
+ Dalgaard, M., Motzoi, F., Sørensen, J. J. & Sherson, J. Global optimization of quantum dynamics with AlphaZero deep exploration. npj Quantum Inf. 6 , 6 (2020).
+ Article 
+ ADS 
+ Google Scholar 
+ Mankowitz, D. J. et al. Faster sorting algorithms discovered using deep reinforcement learning. Nature 618 , 257–263 (2023).
+ Article 
+ ADS 
+ CAS 
+ PubMed 
+ PubMed Central 
+ Google Scholar 
+ Fawzi, A. et al. Discovering faster matrix multiplication algorithms with reinforcement learning. Nature 610 , 47–53 (2022).
+ Article 
+ ADS 
+ CAS 
+ PubMed 
+ PubMed Central 
+ Google Scholar 
+ Jaech, A. et al. OpenAI o1 system card. Preprint at https://arxiv.org/abs/2412.16720 (2024).
+ Guo, D. et al. DeepSeek-R1: incentivizing reasoning capability in LLMs via reinforcement learning. Nature 645 , 633–638 (2025).
+ Kavukcuoglu, K. Gemini 2.5: Our most intelligent AI model. Google https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/ (2025).
+ Petrov, I. et al. Proof or bluff? Evaluating LLMs on 2025 USA Math Olympiad. In Proc. Second AI for MATH Workshop at the 42nd International Conference on Machine Learning (eds Huang, Y. et al.) 1–15 (2025).
+ Mahdavi, H. et al. Brains vs. bytes: evaluating LLM proficiency in olympiad mathematics. In Conference on Language Modeling (COLM) (eds Artzi, Y. et al.) https://openreview.net/forum?id=uXR2KsA4L9 (OpenReview.net, 2025).
+ Polu, S. & Sutskever, I. Generative language modeling for automated theorem proving. In 5th Conference on Artificial Intelligence and Theorem Proving (AITP) (eds Hales, T. C. et al.) (2020).
+ Yang, K. et al. LeanDojo: theorem proving with retrieval-augmented language models. Adv. Neural Inf. Process. Syst. 36 , 21573–21612 (2023).
+ Google Scholar 
+ Vaswani, A. et al. Attention is all you need. Adv. Neural Inf. Process. Syst. 30 , 5998–6008 (2017).
+ Li, Y. et al. Competition-level code generation with alphacode. Science 378 , 1092–1097 (2022).
+ Article 
+ ADS 
+ CAS 
+ PubMed 
+ Google Scholar 
+ Lample, G. et al. Hypertree proof search for neural theorem proving. Adv. Neural Inf. Process. Syst. 35 , 26337–26349 (2022).
+ Google Scholar 
+ Hubert, T. et al. Learning and planning in complex action spaces. In International Conference on Machine Learning 4476–4486 (PMLR, 2021).
+ Coulom, R. Computing Elo ratings of move patterns in the game of Go. ICGA J. 30 , 198–208 (2007).
+ Article 
+ Google Scholar 
+ Zheng, K., Han, J. M. & Polu, S. MiniF2F: a cross-system benchmark for formal olympiad-level mathematics. In International Conference on Learning Representations (ICLR) (eds Liu, Y. et al.) https://openreview.net/forum?id=9ZPegFuFTFv (OpenReview.net, 2022).
+ Tsoukalas, G. et al. PutnamBench: evaluating neural theorem-provers on the putnam mathematical competition. Adv. Neural Inf. Process. Syst. 37 , 11545–11569 (2024).
+ Google Scholar 
+ Team, G. et al. Gemini 1.5: unlocking multimodal understanding across millions of tokens of context. Preprint at https://arxiv.org/abs/2403.05530 (2024).
+ Ying, H. et al. InternLM-Math: open math large language models toward verifiable reasoning. Preprint at https://arxiv.org/abs/2402.06332 (2024).
+ Polu, S. et al. Formal mathematics statement curriculum learning. In International Conference on Learning Representations (eds Kim, B. et al.) https://openreview.net/forum?id=-P7G-8dmSh4 (OpenReview.net, 2023).
+ Wang, H. et al. Kimina-prover preview: towards large formal reasoning models with reinforcement learning. Preprint at https://arxiv.org/abs/2504.11354 (2025).
+ Ren, Z. et al. Deepseek-Prover-V2: advancing formal mathematical reasoning via reinforcement learning for subgoal decomposition. Preprint at https://arxiv.org/abs/2504.21801 (2025).
+ 65th IMO 2024. IMO https://www.imo-official.org/year_info.aspx?year=2024 (2024).
+ AlphaProof and AlphaGeometry teams. AI achieves silver-medal standard solving international mathematical olympiad problems. Google DeepMind https://deepmind.google/discover/blog/ai-solves-imo-problems-at-silver-medal-level/ (2024).
+ Paulson, L. C. Isabelle: A Generic Theorem Prover (Springer, 1994).
+ Harrison, J. HOL light: a tutorial introduction. In International Conference on Formal Methods in Computer-Aided Design 265–269 (Springer, 1996).
+ Barras, B. et al. The COQ Proof Assistant Reference Manual Version 6, 17–21 (INRIA, 1999).
+ Gonthier, G. The four colour theorem: engineering of a formal proof. In Asian Symposium on Computer Mathematics 333–333 (Springer, 2007).
+ Leroy, X. et al. CompCert: A formally verified optimizing compiler. In Embedded Real Time Software and Systems (ERTS 2016) (ed. Sifakis, J.) 1–10 (SEE, 2016).
+ Brown, T. et al. Language models are few-shot learners. Adv. Neural Inf. Process. Syst. 33 , 1877–1901 (2020).
+ Google Scholar 
+ The Claude 3 Model Family: Opus, Sonnet, Haiku , Anthropic Technical Report (Anthropic, 2024); https://www.anthropic.com/claude-3-model-card 
+ Team, G. et al. Gemini: a family of highly capable multimodal models. Preprint at https://arxiv.org/abs/2312.11805 (2023).
+ Azerbayev, Z., Piotrowski, B. & Avigad, J. ProofNet: A benchmark for autoformalizing and formally proving undergraduate-level mathematics problems. In Proc. NeurIPS 2022 Workshop on MATH-AI (eds Polu, S. et al.) (2022).
+ Jiang, A. Q., Li, W., Han, J. M. & Wu, Y. LISA: language models of isabelle proofs. In Proc. 6th Conference on Artificial Intelligence and Theorem Proving (eds Douglas, M. et al.) 63–65 (2021).
+ Bansal, K., Loos, S., Rabe, M., Szegedy, C. & Wilcox, S. HOList: an environment for machine learning of higher order logic theorem proving. In International Conference on Machine Learning 454–463 (PMLR, 2019).
+ Han, J. M., Rute, J., Wu, Y., Ayers, E. & Polu, S. Proof artifact co-training for theorem proving with language models. In International Conference on Learning Representations (eds Liu, Y. et al.) https://openreview.net/forum?id=rpxJc9j04U (OpenReview.net, 2022).
+ Wu, M., Norrish, M., Walder, C. & Dezfouli, A. TacticZero: learning to prove theorems from scratch with deep reinforcement learning. Adv. Neural Inf. Process. Syst. 34 , 9330–9342 (2021).
+ Google Scholar 
+ Szegedy, C., Rabe, M. & Michalewski, H. Retrieval-augmented proof step synthesis. In Book of Abstracts of the 6th Conference on Artificial Intelligence and Theorem Proving (AITP 2021) (eds Hales, T. et al.) 100–102 (AITP, 2021).
+ Welleck, S., Liu, J., Lu, X., Hajishirzi, H. & Choi, Y. NaturalProver: grounded mathematical proof generation with language models. Adv. Neural Inf. Process. Syst. 35 , 4913–4927 (2022).
+ Google Scholar 
+ Jiang, A. Q. et al. Thor: wielding hammers to integrate language models and automated theorem provers. Adv. Neural Inf. Process. Syst. 35 , 8360–8373 (2022).
+ Google Scholar 
+ First, E., Rabe, M. N., Ringer, T. & Brun, Y. Baldur: Whole-proof generation and repair with large language models. In Proc. 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (eds Chandra, S. et al.) 1229–1241 (ACM, 2023).
+ Jiang, A. Q. et al. Draft, sketch, and prove: Guiding formal theorem provers with informal proofs. In International Conference on Learning Representations (eds Kim, B. et al.) https://openreview.net/forum?id=SMa9EAovKMC (OpenReview.net, 2023).
+ Zhao, X., Li, W. & Kong, L. Subgoal-based demonstration learning for formal theorem proving. In Proc. 41st International Conference on Machine Learning (eds Salakhutdinov, R. et al.) Vol. 235, 60832–60865 (PMLR, 2024).
+ Wang, H., Wang, W., Yue, W., Sun, X. & Wei, F. DT-Solver: Automated theorem proving with dynamic-tree sampling guided by proof-level value function. In Proc. 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers) (eds Rogers, A. et al.) 12632–12646 (2023).
+ Xin, H. et al. DeepSeek-Prover-V1.5: Harnessing proof assistant feedback for reinforcement learning and Monte-Carlo tree search. In Proc. Thirteenth International Conference on Learning Representations (eds Garg, A. et al.) (2025).
+ Wang, Q., Kaliszyk, C. & Urban, J. First experiments with neural translation of informal to formal mathematics. In Intelligent Computer Mathematics: Proc. 11th International Conference, CICM 2018 255–270 (Springer, 2018).
+ Wang, Q., Brown, C., Kaliszyk, C. & Urban, J. Exploration of neural machine translation in autoformalization of mathematics in Mizar. In Proc. 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (eds Blanchette, J. & Hrițcu, C.) 85–98 (2020).
+ Wu, Y. et al. Autoformalization with large language models. Adv. Neural Inf. Process. Syst. 35 , 32353–32368 (2022).
+ Agrawal, A., Gadgil, S., Goyal, N., Narayanan, A. & Tadipatri, A. Towards a mathematics formalisation assistant using large language models. Preprint at https://arxiv.org/abs/2211.07524 (2022).
+ Gadgil, S., Tadipatri, A. R., Agrawal, A., Narayanan, A. & Goyal, N. Towards automating formalisation of theorem statements using large language models. In Proc. NeurIPS 2022 Workshop on MATH-AI (eds Polu, S. et al.) 1–15 (NeurIPS, 2022).
+ Jiang, A. Q., Li, W. & Jamnik, M. Multi-language diversity benefits autoformalization. Adv. Neural Inf. Process. Syst. 37 , 83600–83626 (2024).
+ Google Scholar 
+ Ying, H. et al. Lean workbook: a large-scale lean problem set formalized from natural language math problems. Adv. Neural Inf. Process. Syst. 37 , 105848–105863 (2024).
+ Google Scholar 
+ Li, Z. et al. Autoformalize mathematical statements by symbolic equivalence and semantic consistency. In Proc. 38th International Conference on Neural Information Processing Systems 1697 (Curran Associates Inc., 2024).
+ Lu, J. et al. Formalalign: automated alignment evaluation for autoformalization. In International Conference on Learning Representations (eds Garg, A. et al.) https://openreview.net/forum?id=B5RrIFMqbe (OpenReview.net, 2025).
+ Wei, J. et al. Chain-of-thought prompting elicits reasoning in large language models. Adv. Neural Inf. Process. Syst. 35 , 24824–24837 (2022).
+ Google Scholar 
+ Zelikman, E., Wu, Y., Mu, J. & Goodman, N. STaR: bootstrapping reasoning with reasoning. Adv. Neural Inf. Process. Syst. 35 , 15476–15488 (2022).
+ Google Scholar 
+ OpenAI. OpenAI o1 system card. Preprint at https://arxiv.org/abs/2412.16720 (2024).
+ OpenAI et al. Competitive programming with large reasoning models. Preprint at https://arxiv.org/abs/2502.06807 (2025).
+ Jones, A. L. Scaling scaling laws with board games. Preprint at https://arxiv.org/abs/2104.03113 (2021).
+ Sun, Y. et al. Test-time training with self-supervision for generalization under distribution shifts. In International Conference on Machine Learning 9229–9248 (PMLR, 2020).
+ Hardt, M. & Sun, Y. Test-time training on nearest neighbors for large language models. In Proc. Twelfth International Conference on Learning Representations (eds Chaudhuri, S. et al.) (2024).
+ Akyürek, E. et al. The surprising effectiveness of test-time training for few-shot learning. In International Conference on Machine Learning (eds Singh, A. et al.) Vol. 267, 942–963 (PMLR, 2025).
+ Silver, D. Reinforcement Learning and Simulation-based Search in Computer Go. PhD thesis, University of Alberta (2009).
+ Zahavy, T. et al. Diversifying AI: towards creative chess with AlphaZero. Preprint at https://arxiv.org/abs/2308.09175 (2023).
+ Zuo, Y. et al. TTRL: test-time reinforcement learning. In Thirty-ninth Annual Conference on Neural Information Processing Systems https://openreview.net/forum?id=VuVhgEiu20 (OpenReview.net, 2025).
+ Simonds, T. & Yoshiyama, A. LADDER: self-improving LLMs through recursive problem decomposition. Preprint at https://arxiv.org/abs/2503.00735 (2025).
+ Coquand, T. & Paulin, C. Inductively defined types. In International Conference on Computer Logic 50–66 (Springer, 1988).
+ Schrittwieser, J. et al. Mastering Atari, Go, chess and shogi by planning with a learned model. Nature 588 , 604–609 (2020).
+ Article 
+ ADS 
+ CAS 
+ PubMed 
+ Google Scholar 
+ Silver, D. et al. Mastering the game of Go with deep neural networks and tree search. Nature 529 , 484–489 (2016).
+ Article 
+ ADS 
+ CAS 
+ PubMed 
+ Google Scholar 
+ Silver, D. et al. Mastering the game of Go without human knowledge. Nature 550 , 354–359 (2017).
+ Article 
+ ADS 
+ CAS 
+ PubMed 
+ Google Scholar 
+ Pólya, G. How to Solve It: A New Aspect of Mathematical Method (Princeton University Press, 2014).
+ Gonthier, G. & Mahboubi, A. An introduction to small scale reflection in COQ. J. Formaliz. Reason. 3 , 95–152 (2010).
+ MathSciNet 
+ Google Scholar 
+ Hasker, R. W. & Reddy, U. S. Generalization at higher types. In Proc. Workshop on the λProlog Programming Language (ed. Miller, D.) 257–271 (1992).
+ Heras, J., Komendantskaya, E., Johansson, M. & Maclean, E. Proof-pattern recognition and lemma discovery in ACL2. In International Conference on Logic for Programming Artificial Intelligence and Reasoning 389–406 (Springer, 2013).
+ Melis, E. & Whittle, J. Analogy in inductive theorem proving. J. Autom. Reason. 22 , 117–147 (1999).
+ Article 
+ MathSciNet 
+ Google Scholar 
+ Gauthier, T., Kaliszyk, C., Urban, J., Kumar, R. & Norrish, M. TacticToe: learning to prove with tactics. J. Autom. Reason. 65 , 257–286 (2021).
+ Article 
+ MathSciNet 
+ Google Scholar 
+ Download references 
+ Acknowledgements
+ We thank T. Eccles, E. Aygün, Z. Gong, R. Evans, S. Mokrá, A. Barekatain, W. Shang, H. Openshaw and F. Gimeno for their contributions during earlier stages of the AlphaProof project; and A. Yang, L. Wu, L. Massacci, T. Murrills, M. Firsching, D. Shved and B. Georgiev for their Lean expertise, formalization work and reviews. We extend our appreciation to the vibrant Lean and Mathlib open-source communities for developing and maintaining the foundational tools and libraries that made this research possible. Finally, we thank the entire Google DeepMind team for their continuous support, encouragement and discussions throughout this endeavour.
+ Author information
+ Authors and Affiliations
+ Google DeepMind, London, UK
+ Thomas Hubert, Rishi Mehta, Laurent Sartran, Miklós Z. Horváth, Goran Žužić, Eric Wieser, Aja Huang, Julian Schrittwieser, Yannick Schroecker, Hussain Masoom, Ottavia Bertolli, Tom Zahavy, Amol Mandhane, Jessica Yung, Iuliya Beloshapka, Borja Ibarz, Vivek Veeriah, Lei Yu, Oliver Nash, Paul Lezeau, Salvatore Mercuri, Calle Sönne, Bhavik Mehta, Alex Davies, Daniel Zheng, Fabian Pedregosa, Yin Li, Ingrid von Glehn, Mark Rowland, Samuel Albanie, Ameya Velingker, Simon Schmitt, Edward Lockhart, Edward Hughes, Henryk Michalewski, Nicolas Sonnerat, Demis Hassabis, Pushmeet Kohli & David Silver
+ Authors Thomas Hubert View author publications 
+ Search author on: PubMed Google Scholar 
+ Rishi Mehta View author publications 
+ Search author on: PubMed Google Scholar 
+ Laurent Sartran View author publications 
+ Search author on: PubMed Google Scholar 
+ Miklós Z. Horváth View author publications 
+ Search author on: PubMed Google Scholar 
+ Goran Žužić View author publications 
+ Search author on: PubMed Google Scholar 
+ Eric Wieser View author publications 
+ Search author on: PubMed Google Scholar 
+ Aja Huang View author publications 
+ Search author on: PubMed Google Scholar 
+ Julian Schrittwieser View author publications 
+ Search author on: PubMed Google Scholar 
+ Yannick Schroecker View author publications 
+ Search author on: PubMed Google Scholar 
+ Hussain Masoom View author publications 
+ Search author on: PubMed Google Scholar 
+ Ottavia Bertolli View author publications 
+ Search author on: PubMed Google Scholar 
+ Tom Zahavy View author publications 
+ Search author on: PubMed Google Scholar 
+ Amol Mandhane View author publications 
+ Search author on: PubMed Google Scholar 
+ Jessica Yung View author publications 
+ Search author on: PubMed Google Scholar 
+ Iuliya Beloshapka View author publications 
+ Search author on: PubMed Google Scholar 
+ Borja Ibarz View author publications 
+ Search author on: PubMed Google Scholar 
+ Vivek Veeriah View author publications 
+ Search author on: PubMed Google Scholar 
+ Lei Yu View author publications 
+ Search author on: PubMed Google Scholar 
+ Oliver Nash View author publications 
+ Search author on: PubMed Google Scholar 
+ Paul Lezeau View author publications 
+ Search author on: PubMed Google Scholar 
+ Salvatore Mercuri View author publications 
+ Search author on: PubMed Google Scholar 
+ Calle Sönne View author publications 
+ Search author on: PubMed Google Scholar 
+ Bhavik Mehta View author publications 
+ Search author on: PubMed Google Scholar 
+ Alex Davies View author publications 
+ Search author on: PubMed Google Scholar 
+ Daniel Zheng View author publications 
+ Search author on: PubMed Google Scholar 
+ Fabian Pedregosa View author publications 
+ Search author on: PubMed Google Scholar 
+ Yin Li View author publications 
+ Search author on: PubMed Google Scholar 
+ Ingrid von Glehn View author publications 
+ Search author on: PubMed Google Scholar 
+ Mark Rowland View author publications 
+ Search author on: PubMed Google Scholar 
+ Samuel Albanie View author publications 
+ Search author on: PubMed Google Scholar 
+ Ameya Velingker View author publications 
+ Search author on: PubMed Google Scholar 
+ Simon Schmitt View author publications 
+ Search author on: PubMed Google Scholar 
+ Edward Lockhart View author publications 
+ Search author on: PubMed Google Scholar 
+ Edward Hughes View author publications 
+ Search author on: PubMed Google Scholar 
+ Henryk Michalewski View author publications 
+ Search author on: PubMed Google Scholar 
+ Nicolas Sonnerat View author publications 
+ Search author on: PubMed Google Scholar 
+ Demis Hassabis View author publications 
+ Search author on: PubMed Google Scholar 
+ Pushmeet Kohli View author publications 
+ Search author on: PubMed Google Scholar 
+ David Silver View author publications 
+ Search author on: PubMed Google Scholar 
+ Contributions
+ T.H. and J.S. conceived of and initiated the AlphaProof project. T.H., R.M. and L.S. provided primary scientific, technical and strategic leadership over the course of the project. H. Masoom and O.B. led project management and operations. D.H., P.K. and D.S. provided overall project sponsorship and senior strategic advice. The Lean environment development and integration was led by L.S. and E.W., with significant contributions from A.M., V.V. and J.Y. Formal benchmarks were curated and managed by E.W., O.N., P.L., S.M., C.S., B.M., M.Z.H., T.Z. and V.V. Informal datasets were curated by M.Z.H., R.M., G.Z., T.Z., V.V., A.V. and H. Michalewski. Proof network design and pretraining were led by J.S. The tree search algorithm design and adaptations were developed by J.S., T.H., A.H. and M.R. Auto-formalization research was led by G.Z. and R.M. with significant contributions made by J.Y., I.B., L.S, L.Y., T.Z., V.V., Y.S., A.D., D.Z., and E.W. Expert evaluation of auto-formalization outputs was conducted by O.N., P.L., S.M., C.S. and B.M. The main RL framework was led by T.H. and R.M., with significant contributions from Y.S., J.S., A.H., B.I., E.L. and E.H. TTRL was conceived of and developed by M.Z.H. with significant contributions from T.Z., R.M., T.H., G.Z., I.B., N.S., S.A. and S.S. For the IMO 2024 effort, O.B. led organization and stakeholder relations. Formalizations and reviews were led by E.W., O.N., P.L., S.M., C.S. and B.M. Answer guessing was developed by A.D., D.Z., Y.L., F.P. and I.v.G. The overall system and coordination for the IMO 2024 effort was led by T.H., R.M. and L.S. Paper preparation was led by T.H., with significant contributions from M.Z.H., L.S., G.Z., E.W., M.R., L.Y. and P.L. All authors contributed to reviewing and editing the paper.
+ Corresponding authors
+ Correspondence to
+ Thomas Hubert , Eric Wieser or Pushmeet Kohli .
+ Ethics declarations
+ Competing interests
+ The authors declare no competing interests.
+ Peer review
+ Peer review information
+ Nature thanks Matthew England, Talia Ringer, Armando Solar-Lezama and the other, anonymous, reviewer(s) for their contribution to the peer review of this work.
+ Additional information
+ Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+ Extended data figures and tables
+ Extended Data Fig. 1 The Lean tactic environment and its framing for tree search. 
+ a , The Lean editor environment, with tactic state information associated with cursor positions. b , A corresponding proof tree, linking observations (tactic states) through actions (tactics). The ⊗ symbol indicates where there are multiple subgoals which must all be solved. c , The search tree, with the successful proof found highlighted in thick green arrows.
+ Extended Data Fig. 2 An example of the auto-formalization process. 
+ The formalization system in Fig. 2a receives the LaTeX-formatted natural language text of a problem statement, and outputs formal statements as valid Lean code. Credit: Google DeepMind.
+ Extended Data Fig. 3 TTRL ablations when varying the quantity of synthetic variants and with different variant generator LLMs. 
+ a Increasing the number of variants in the curriculum (from “Top 10” to “Top 100k”) leads to a higher proportion of solved variants int the TTRL training set. b More synthetic variants consistently improves the final prove rate on the target problems, demonstrating the significant benefit of a larger set of problem-specific variants. c The variants in the TTRL train set from Gemini 1.5 Flash S (grey) show a higher solve rate than those from the stronger Gemini 2.0 Flash S (pink), suggesting Gemini 2.0 Flash S’s variants may form a more challenging learning curriculum. d Using Gemini 2.0 Flash S for variant generation results in a notably higher prove rate on the target problems, indicating that the learning curriculum is indeed more effective.
+ Extended Data Fig. 4 AlphaProof inference scaling dynamics by mathematical subject on formal-imo and PutnamBench-test benchmarks. 
+ Scaling of solve rates with tree search compute and TTRL on formal-imo and PutnamBench-test, broken down by subject. The thick blue line represents the overall benchmark performance, while thinner lines show performance on specific subjects.
+ Extended Data Fig. 5 Example synthetic variant problems generated by AlphaProof automatically for the IMO 2024 P1 problem. 
+ These Lean variants, created automatically during the TTRL phase, are presented here with labels and descriptions by the authors to illustrate diverse problem-solving heuristics such as simplification, lemma proposal, proof steps, reformulation, and exploring analogies. Engaging with such variants provides insights into the target statement and facilitates problem-specific adaptation of the proof agent.
+ Extended Data Fig. 6 Problems solved either at the end of the TTRL phase or by main RL on the formal-imo and PutnamBench-test benchmarks. 
+ In blue, problems solved, in orange problems not solved and in white problems not formalized. The IMO competition was not held in 1980 for political reasons.
+ Extended Data Fig. 7 A complete proof of IMO 2024 P1 found by AlphaProof. 
+ This was found following the protocol in section 6.4. An interactive version of this figure (along with Extended Data Fig. 8 and Extended Data Fig. 9 ), which allows inspecting all the intermediate Lean goal states is available in 28 . This algebra problem was fully solved by 413 of the 609 student contestants 27 . Figure adapted from ref. 28 .
+ Extended Data Fig. 8 A complete proof of IMO 2024 P2 found by AlphaProof. 
+ This was found following the protocol in section 6.4. The crux of this proof is considering the properties of a b + 1 (e.g. that it divides g ), which can be seen on the highlighted line. This number theory problem was fully solved by 156 of the 609 student contestants 27 . Figure adapted from ref. 28 .
+ Extended Data Fig. 9 A complete proof of IMO 2024 P6 found by AlphaProof. 
+ This was found following the protocol in section 6.4. The highlighted line shows the key insight of constructing the function f ( x ) = − x + 2⌈ x ⌉. This algebra problem was fully solved by only 5 of the 609 student contestants 27 . Figure adapted from ref. 28 .
+ Extended Data Table 1 Performance of the auto-formalization process on internal benchmarks of fifty representative IMO and Putnam problems Full size table 
+ Extended Data Table 2 Detailed performance of AlphaProof configurations across all benchmarks Full size table 
+ Supplementary information
+ Supplementary Information (download PDF ) 
+ This PDF contains numerical solve rates supplementing Extended Data Fig. 4, hyper-parameter values, details on problems used to benchmark auto-formalization and sample proofs from the AlphaProof agent. These proofs are primarily from the PutnamBench benchmark. The file includes Supplementary Tables 1–7 and Figs. 1–6.
+ Supplementary Data 1 (download ZIP ) 
+ Pseudocode written in Python elaborating the high-level structure of AlphaProof: RL, auto-formalization and variant generation.
+ Rights and permissions
+ Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/ .
+ Reprints and permissions 
+ About this article
+ Cite this article
+ Hubert, T., Mehta, R., Sartran, L. et al. Olympiad-level formal mathematical reasoning with reinforcement learning.
+ Nature 651 , 607–613 (2026). https://doi.org/10.1038/s41586-025-09833-y
+ Download citation 
+ Received : 03 June 2025 
+ Accepted : 30 October 2025 
+ Published : 12 November 2025 
+ Version of record : 13 March 2026 
+ Issue date : 19 March 2026 
+ DOI : https://doi.org/10.1038/s41586-025-09833-y 
+ Share this article
+ Anyone you share the following link with will be able to read this content:
+ Get shareable link Sorry, a shareable link is not currently available for this article.
+ Copy shareable link to clipboard 
+ Provided by the Springer Nature SharedIt content-sharing initiative
+ Download PDF 
+ Associated content
+ Mathematicians put AI model AlphaProof to the test 
+ Talia Ringer
+ Nature 
+ News & Views 
+ 12 Nov 2025 
+ Advertisement
+ Explore content
+ Research articles
+ News
+ Opinion
+ Research Analysis
+ Careers
+ Books & Culture
+ Podcasts
+ Videos
+ Current issue
+ Browse issues
+ Collections
+ Subjects
+ Follow us on Facebook
+ Follow us on Bluesky
+ Follow us on X
+ Sign up for alerts 
+ RSS feed 
+ About the journal
+ Journal Staff
+ Research Cross-Journal Editorial Team
+ Editors
+ Journal Information
+ Journal Metrics
+ Our publishing models
+ Editorial Values Statement
+ Editorial policies
+ Journalistic Principles
+ History of Nature
+ Awards
+ Contact
+ Send a news tip
+ Publish with us
+ For Authors
+ For Referees
+ Language editing services
+ Open access funding 
+ Submit manuscript 
+ Search
+ Search articles by subject, keyword or author 
+ Show results from 
+ All journals 
+ This journal 
+ Search 
+ Advanced search
+ Quick links
+ Explore articles by subject 
+ Find a job 
+ Guide to authors 
+ Editorial policies 
+ Nature
+ ( Nature )
+ ISSN 1476-4687 (online)
+ ISSN 0028-0836 (print)
+ nature.com footer links
+ About Nature Portfolio
+ About us 
+ Press releases 
+ Press office 
+ Contact us 
+ Discover content
+ Journals A-Z 
+ Articles by subject 
+ protocols.io 
+ Nature Index 
+ Publishing policies
+ Nature portfolio policies 
+ Open access 
+ Author & Researcher services
+ Reprints & permissions 
+ Research data 
+ Language editing 
+ Scientific editing 
+ Nature Masterclasses 
+ Research Solutions 
+ Libraries & institutions
+ Librarian service & tools 
+ Librarian portal 
+ Open research 
+ Recommend to library 
+ Advertising & partnerships
+ Advertising 
+ Partnerships & Services 
+ Media kits 
+ Branded
+ content 
+ Professional development
+ Nature Awards 
+ Nature Careers 
+ Nature 
+ Conferences 
+ Regional websites
+ Nature Africa 
+ Nature China 
+ Nature India 
+ Nature Japan 
+ Nature Middle East 
+ Privacy
+ Policy 
+ Use
+ of cookies 
+ Your privacy choices/Manage cookies
+ Legal
+ notice 
+ Accessibility
+ statement 
+ Terms & Conditions 
+ Your US state privacy rights 
+ © 2026 Springer Nature Limited
+ Close 
+ Sign up for the Nature Briefing: AI and Robotics newsletter — what matters in AI and robotics research, free to your inbox weekly.
+ Email address 
+ Sign up 
+ I agree my information will be processed in accordance with the Nature and Springer Nature Limited Privacy Policy . 
+ Close 
+ Get the most important science stories of the day, free in your inbox. 
+ Sign up for Nature Briefing: AI and Robotics
+ 

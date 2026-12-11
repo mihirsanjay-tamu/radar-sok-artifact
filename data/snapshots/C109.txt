@@ -1,0 +1,93 @@
+SOURCE: https://homeland.house.gov/2026/12/03/media-advisory-ogles-announces-hearing-to-assess-us-resilience-against-ai-threats-encryption-risks-and-major-it-failures/
+RETRIEVED: 2026-12-09 by hunter-gov
+---
+
+ MEDIA ADVISORY: Ogles Announces Hearing to Assess US Resilience Against AI Threats, Encryption Risks, and Major IT Failures – Committee on Homeland Security
+Skip to content
+Committee Activity
+Issues
+Hearings
+Press Releases
+Letters
+Fact Sheets
+Subcommittees
+Border Security and Enforcement
+Cybersecurity and Infrastructure Protection
+Emergency Management and Technology
+Counterterrorism and Intelligence
+Oversight, Investigations, and Accountability
+Transportation and Maritime Security
+Task Force on Enhancing Security for Special Events in the United States
+About
+Chairman
+Members
+Contact
+Blow The Whistle
+Internships
+ Search
+News
+MEDIA ADVISORY: Ogles Announces Hearing to Assess US Resilience Against AI Threats, Encryption Risks, and Major IT Failures
+December 3, 2026
+WASHINGTON, D.C. –– Today, Subcommittee on Cybersecurity and Infrastructure Protection Chairman Andy Ogles (R-TN) announced a hearing for Thursday, December 10, to assess how prepared the U.S. government and critical infrastructure owners and operators are for a major incident, whether caused by a cyberattack, a widespread technology failure, or advanced artificial intelligence (AI). Members will also examine existing cybersecurity frameworks and lessons learned from recent disruptions to determine how well the United States is currently positioned to mitigate, respond to, and recover from such an incident. 
+The announcement follows reporting that U.S. frontier AI lab Anthropic has discovered a way to break a leading form of post-quantum encryption and lands just weeks after a global wave of outages disrupted cloud services, air travel, banking, and even federal networks. 
+“As artificial intelligence accelerates the speed and scale of cyber threats, the stakes are highest for the systems that run the nation’s power grids, water utilities, pipelines, and data centers, where a digital failure can quickly become a physical one,” Subcommittee Chairman Ogles said. “With the capabilities of AI evolving at light speed and growing IT disruptions exposing the vulnerabilities in those systems, the American people rightfully want frontier labs to prioritize the safety of model development and for Congress to understand the impacts of these models on our nation’s collective cybersecurity and resilience. I look forward to examining how government and industry can work together to better prepare for the future of AI-enabled cyberattacks as Communist China works to gain the advantage. If we fail to prepare, it is no longer a question of if, but when, we face this threat and its devastating impacts.” 
+DETAILS:
+What: A Subcommittee on Cybersecurity and Infrastructure Protection hearing entitled, “Not If, But When: Frontier AI, Encryption Risks, and America’s Readiness for a Major Incident.” 
+When: December 10, 2026, at 10:00 a.m. ET
+Where: Cannon 310 
+WITNESSES:
+Rob Lee
+CEO, Dragos, Inc. 
+Stacy O’Mara
+Chief Policy Officer, Armadin, Inc.
+Tatyana Bolton
+Executive Director, Operational Technology Cybersecurity Coalition 
+Aya Ibrahim
+Senior Economic and National Security Fellow, AI Now Institute
+Witness testimony will be added here. The hearing will be livestreamed on YouTubeand will be open to the public and press. Press must be congressionally credentialed and should RSVP in advance. 
+BACKGROUND:
+The House Committee on Homeland Security continues to engage with the private sector on AI through roundtables, briefings, and hearings on the future of cybersecurity and best practices for developing secure AI technology. 
+In November, Committee Republicans introduced four bills to ensure the Department of Homeland Security (DHS) and the Cybersecurity and Infrastructure Security Agency (CISA) have the frameworks, expertise, personnel, and coordination structures needed to accomplish their core cybersecurity mission amid technological advancements. That month, Committee Chairman Andrew Garbarino (R-NY) and Select Committee on China Chairman John Moolenaar (R-MI) released a final report detailing a joint investigationinto the growing adoption of AI models developed by the People’s Republic of China (PRC). 
+In June, the Subcommittee on Cybersecurity and Infrastructure Protection convened a hearing on AI and policy solutions to secure our networks, strengthen America’s domestic technology base, and ensure the United States maintains its leadership in AI. Testimony was provided by representatives from Google Threat Intelligence, the Frontier Model Forum, Corridor Security Inc., and the Electronic Frontier Foundation. 
+In May, Anthropic provided Committee Members with one of the first live demonstrations of Mythos given to Congress, allowing Members to see firsthand how advanced AI can find software vulnerabilities. 
+In April, the Subcommittee on Cybersecurity and Infrastructure Protection held a hearing to examine whether DHS has the authorities, resources, and sector risk management structure necessary to defend the interconnected communications and information technology IT systems, assets, and underlying infrastructure that support American economic and national security. 
+In December 2025, the Subcommittee also convened a joint hearing to examine threats stemming from the use of emerging technologies like AI, quantum computing, and hyper-scale cloud infrastructure, as well as how to use this technology to defend our networks from malicious actors.
+###
+Homeland Security Committee | Republican
+ U.S. House of Representatives
+ H2-176 Ford House Office Building
+ Washington, DC 20515
+ (202) 226-8417
+ Minority Website
+Twitter
+Youtube
+Instagram
+Committee Activity
+Issues
+Hearings
+Press Releases
+Letters
+Fact Sheets
+Subcommittees
+Border Security and Enforcement
+Cybersecurity and Infrastructure Protection
+Emergency Management and Technology
+Counterterrorism and Intelligence
+Oversight, Investigations, and Accountability
+Transportation and Maritime Security
+Task Force on Enhancing Security for Special Events in the United States
+About
+Chairman
+Members
+Contact
+Blow The Whistle
+Internships
+Name*
+ First
+ Last
+Email*
+ Submit 
+ accessibility
+ copyright
+ privacy
+

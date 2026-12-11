@@ -1,0 +1,87 @@
+
+A Deterministic Subexponential-time Algorithm for the Discrete Logarithm Problem
+What a lovely hat
+Is it made out of 
+tin foil
+?
+Cryptology ePrint Archive
+                  Papers
+Updates from the last:
+7 days
+31 days
+6 months
+365 days
+Listing by year
+All papers
+Compact view
+Subscribe
+How to cite
+Harvesting metadata
+                  Submissions
+Submit a paper
+Revise or withdraw a paper
+Acceptance and publishing conditions
+                  About
+Goals and history
+News
+Statistics
+Contact
+                    Search
+Advanced search
+Paper 2026/3020
+A Deterministic Subexponential-time Algorithm for the Discrete Logarithm Problem
+Shuchang Liu
+, The State Key Laboratory of Blockchain and Data Security, Zhejiang University
+Bingsheng Zhang
+, The State Key Laboratory of Blockchain and Data Security, Zhejiang University
+Kui Ren
+, The State Key Laboratory of Blockchain and Data Security, Zhejiang University
+Abstract
+Classical deterministic algorithms for the discrete logarithm problem (DLP) in prime fields $\mathbb{F}_p^*$ and on elliptic curves $E(\mathbb{F}_p)$ require $p^{1/2+o(1)}$ bit operations in the worst case when no unproven number-theoretic hypotheses are assumed. Following the October 2026 refutations of the Exponential Time Hypothesis (ETH), Akshima et al. (2026) and Kaarelson (2026) obtained Las Vegas subexponential algorithms for the elliptic-curve discrete logarithm problem over prime fields, while leaving deterministic $p^{o(1)}$ discrete logarithm algorithms open even in $\mathbb{F}_p^*$.
+In this paper, we show that assuming the Cauchy--Hermite Boolean tensor contraction construction of OpenAI (October 2026), there is a uniform deterministic multitape Turing machine that solves both the discrete logarithm problem on prime-order elliptic curves over $\mathbb{F}_p$ ($p > 3$) and the discrete logarithm problem in $\mathbb{F}_p^*$ in worst-case time
+\[
+2^{O(b/\sqrt{\log\log b})} = p^{o(1)}
+\]
+and space $2^{O(b/(\log b)^{1/4})}$, where $b = \lceil \log_2 p \rceil$. The algorithm uses zero random bits and relies on neither the Generalized Riemann Hypothesis nor smoothness heuristics. Our proof combines two technical ingredients: (i) a deterministic conditional-expectation construction of small affine-interval factor bases whose $2m$-fold sumsets cover the entire group, and (ii) a terminal-preserving partial contraction procedure that bypasses the degree barrier of candidate-label table lookups by compressing the low-degree arithmetic core onto $\Theta(b)$ boundary wires prior to exact digitwise contraction.
+All the theorems/lemmas have passed the Lean verification on https://prove2.me/missions/A_Deterministic_Subexponential-time_Algorithm_for_the_Discrete_Logarithm_Problem .
+Video: https://youtu.be/BvpV-41UX5c
+Metadata
+        Available format(s)
+PDF
+Category
+Foundations
+Publication info
+Preprint. 
+Keywords
+discrete logarithm problem
+elliptic curves
+finite fields
+Contact author(s)
+        shuchangliu
+ @ 
+zju edu cn
+bingsheng
+ @ 
+zju edu cn
+kuiren
+ @ 
+zju edu cn
+History
+2026-12-03: last of 2 revisions
+2026-11-24: received
+See all versions
+Short URL
+https://ia.cr/2026/3020
+License
+CC BY
+BibTeX
+Copy to clipboard
+@misc{cryptoeprint:2026/3020,
+      author = {Shuchang Liu and Bingsheng Zhang and Kui Ren},
+      title = {A Deterministic Subexponential-time Algorithm for the Discrete Logarithm Problem},
+      howpublished = {Cryptology {ePrint} Archive, Paper 2026/3020},
+      year = {2026},
+      url = {https://eprint.iacr.org/2026/3020}
+}
+    Note: In order to protect the privacy of readers, eprint.iacr.org
+    does not use cookies or embedded third party content.

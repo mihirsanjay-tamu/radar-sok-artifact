@@ -1,0 +1,63 @@
+
+ SoK: How (not) to Design and Implement Post-Quantum Cryptography
+ What a lovely hat
+ Is it made out of tin foil?
+ Cryptology ePrint Archive
+ Papers
+ Updates from the last:
+ 7 days
+ 31 days
+ 6 months
+ 365 days
+ Listing by year
+ All papers
+ Compact view
+ Subscribe
+ How to cite
+ Harvesting metadata
+ Submissions
+ Submit a paper
+ Revise or withdraw a paper
+ Acceptance and publishing conditions
+ About
+ Goals and history
+ News
+ Statistics
+ Contact
+ Search
+ Advanced search
+ Paper 2021/462
+ SoK: How (not) to Design and Implement Post-Quantum Cryptography
+ James Howe, Thomas Prest, and Daniel Apon
+ Abstract
+ Post-quantum cryptography has known a Cambrian explosion in the last decade. What started as a very theoretical and mathematical area has now evolved into a sprawling research field, complete with side-channel resistant embedded implementations, large scale deployment tests and standardization efforts. This study systematizes the current state of knowledge on post-quantum cryptography. Compared to existing studies, we adopt a transversal point of view and center our study around three areas: (i) paradigms, (ii) implementation, (iii) deployment. Our point of view allows to cast almost all classical and post-quantum schemes into just a few paradigms. We highlight trends, common methodologies, and pitfalls to look for and recurrent challenges.
+ Metadata
+ Available format(s)
+ PDF
+ Category
+ Public-key cryptography
+ Publication info
+ Published elsewhere. Major revision. CT-RSA 2021
+ Keywords
+ post-quantum cryptography
+ Contact author(s)
+ james howe @ pqshield com
+thomas prest @ pqshield com
+daniel apon @ nist gov
+ History
+ 2021-04-12: received
+ Short URL
+ https://ia.cr/2021/462
+ License
+ CC BY
+ BibTeX 
+ Copy to clipboard
+@misc{cryptoeprint:2021/462,
+ author = {James Howe and Thomas Prest and Daniel Apon},
+ title = {{SoK}: How (not) to Design and Implement Post-Quantum Cryptography},
+ howpublished = {Cryptology {ePrint} Archive, Paper 2021/462},
+ year = {2021},
+ url = {https://eprint.iacr.org/2021/462}
+}
+ Note: In order to protect the privacy of readers, eprint.iacr.org
+ does not use cookies or embedded third party content.

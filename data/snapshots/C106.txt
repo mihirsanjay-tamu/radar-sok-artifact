@@ -1,0 +1,46 @@
+SOURCE: https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-020
+RETRIEVED: 2026-12-09 by hunter-gov
+NOTE: Retrieved from the Wayback Machine copy of this URL because the live host refuses automated requests.
+---
+Recent Post-Quantum Cryptography Research Findings Emphasise Need to Accelerate Quantum-Safe Migration | Cyber Security Agency of Singapore
+Skip to main content
+A Singapore Government Agency Website How to identify
+Official website links end with .gov.sgGovernment agencies communicate via .gov.sg websites (e.g. go.gov.sg/open). Trusted websites (opens in new tab)
+Secure websites use HTTPSLook for a lock () or https:// as an added precaution. Share sensitive information only on official, secure websites.
+Government officials will never ask you to transfer money over a phone call.
+If you're unsure if something is a scam, call ScamShield (opens in new tab) at 1799.
+About CSA
+Information for
+Alerts & Advisories
+News & Events
+Legislation
+Our Programmes
+Resources
+Home
+Alerts & Advisories
+Advisories
+Recent Post-Quantum Cryptography Research Findings Emphasise Need to Accelerate Quantum-Safe Migration
+Advisory
+Recent Post-Quantum Cryptography Research Findings Emphasise Need to Accelerate Quantum-Safe Migration
+4 December 2026
+On 30 November 2026, Anthropic published four papers demonstrating how AI could advance the development of new methods to attack lattice-based cryptography. This type of cryptography underpins two post-quantum cryptography (PQC) algorithms standardised by the US National Institute of Standards and Technology (NIST) – ML-KEM for establishing secure communications, and ML-DSA for verifying the authenticity and integrity of digital information. While the research represents a theoretical advancement, it does not currently pose a practical threat to the existing PQC standards. When applied to current ML-KEM and ML-DSA standards, the newly discovered attack requires far more computational resources than the best-known attacks in the past, which are themselves already far beyond practical computational reach.
+Separately, on 2 December 2026, the US authorities announced that AI companies had privately disclosed new discoveries affecting the security of certain cryptographic systems in use today. Nonetheless, the US authorities have stated that they do not pose an immediate and widespread threat to that cryptography.
+Taken together, these findings demonstrate the potential for AI-assisted research to accelerate cryptographic research and the discovery of new attack methods. This underscores the importance of quantum-safe migration to address known vulnerabilities, while building crypto-agility into migration plans to future-proof against evolving threats.
+CSA’s quantum-safe migration recommendations and timelines remain unchanged.
+Migration timelines remain the same as earlier advised. Critical Information Infrastructure (CII) Owners are required to complete migration of their CII systems by end-2031, while other organisations reliant on digital systems, data or communications for their operations are encouraged to complete migration by 2035. Given the rapid pace of technological advances, we recommend that organisations complete their migration ahead of these timelines where feasible. Organisations can refer to the Quantum-Safe Handbook for practical guidance on what is at stake, what to focus on, and how to build readiness step by step. For more information, refer to the website here: https://www.csa.gov.sg/resources/publications/quantum-safe-handbook-and-quantum-readiness-index/ (opens in new tab)
+Prioritise quantum-safe migration by adopting a risk-based approach. Existing public-key cryptographic algorithms, such as RSA and ECC, remain among the most vulnerable to attacks by future quantum computers. Organisations should continue migrating to the recommended PQC standards, including ML-KEM and ML-DSA. Priority should be given to CII systems, systems with sensitive data that must remain confidential for years, internet-facing systems (e.g. web and email servers, VPN gateways), or long lifespan equipment that may be difficult to upgrade.
+Build crypto-agility into migration efforts. Organisations should design their systems to support timely cryptographic changes and other security updates as technologies and threats develop. Quantum-safe migration should not be treated as a one-off exercise, but an ongoing process as part of maintaining long-term cyber resilience.
+CSA will monitor and assess advances in quantum computing and AI-enabled cryptanalysis research, and update our recommendations as necessary. CSA will also continue to provide practical guidance to support organisations in their quantum-safe migration, including efforts to build crypto-agility.
+Back to top
+Cyber Security Agency of Singapore
+About CSAInformation forAlerts & AdvisoriesNews & EventsLegislationOur ProgrammesResources
+CareersInternet Hygiene Portal (opens in new tab)
+Reach us
+ContactFeedback (opens in new tab)
+© 2026 Government of Singapore, last updated on 4 December 2026
+Report Vulnerability (opens in new tab)Privacy StatementTerms of UseREACH (opens in new tab)
+Made with Isomer
+ (opens in new tab)
+Built by Open Government Products
+ (opens in new tab)
+

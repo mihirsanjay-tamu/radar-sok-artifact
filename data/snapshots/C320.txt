@@ -1,0 +1,64 @@
+An Intuitive Guide, Formal Complexity Audit, and $\mathrm{rank}^4$ Upper-Bound Compression for Galactic Quantum Module-Lattice Algorithms
+Cryptology ePrint Archive
+Papers
+Updates from the last:
+7 days
+31 days
+6 months
+365 days
+Listing by year
+All papers
+Compact view
+Subscribe
+How to cite
+Harvesting metadata
+Submissions
+Submit a paper
+Revise or withdraw a paper
+Acceptance and publishing conditions
+About
+Goals and history
+News
+Statistics
+Contact
+Search
+Advanced search
+Paper 2026/3153
+An Intuitive Guide, Formal Complexity Audit, and $\mathrm{rank}^4$ Upper-Bound Compression for Galactic Quantum Module-Lattice Algorithms
+Aleksey Komissarov, Neapolis University Pafos, Pafos, Cyprus
+Abstract
+Kernel verification guarantees that a formal proof establishes its stated theorem, but it makes neither a 540-page proof accessible to human readers nor the complexity bounds extracted along the proof automatically tight. This paper provides both a self-contained exposition and a machine-checked complexity audit for the 540-page, 160,666-line Lean 4 monograph "Galactic quasi-polynomial quantum algorithms for integral and module lattices".
+First, we give an accessible geometric account of how the five stages of the quantum reduction overcome classical lattice barriers — from multi-copy subgroup state conversion and reversible bounded-distance uncomputation to Harder–Narasimhan filtration, rank-2 metric deformation, and Schur–Weyl tensor amplification — and show why standardized NIST FIPS 203 (ML-KEM) and ML-DSA parameter sets lie orders of magnitude outside the applicable asymptotic regime.
+Second, auditing the formal proof graph in the upstream Lean 4.34.1 workspace from the standard axioms (propext, Classical.choice, Quot.sound) without modifying the underlying quantum programs, we show that the headline $2^{c \cdot k^8 \lfloor\log_2 n\rfloor^2}$ running-time upper bounds for Module-SIS and search Module-LWE over power-of-two cyclotomic rings of degree $n = 2^a$ and rank $k$ arise from a coarse monomial inequality $k^2 a + k^4 \le 2 k^4 a$ applied prior to squaring. Eliminating this relaxation tightens the certified running-time (step) upper bounds to $2^{c \cdot (k^4 \lfloor\log_2 n\rfloor^2 + k^8)}$ both uniformly for all $n \ge 32$ in Module-SIS and uniformly above the explicit closed-form degree threshold $n_0(k) = 2^{6k(2\lfloor\log_2(6k)\rfloor + 14)}$ in Module-LWE. Consequently, the headline asymptotic Module-LWE theorem holds verbatim with $k^8$ replaced by $k^4$, and for growing rank $k(n) = \lfloor\sqrt{\log_2 n}\rfloor$ the proven upper bound drops from $2^{O(\log^6 n)}$ to $2^{O(\log^4 n)}$.
+Finally, we formalize in Mathlib two structural audits of Part 3: we quantify a $(\frac{2\delta}{\delta-1})^2$ squared-exponent inflation where Paper 1's own Weyl bound $\dim V_\nu \le (2D+1)^{\delta(\delta-1)/2}$ is relaxed to $(2D+1)^{\delta^2}$, locate the additive $+O(k^8)$ term in the Cauchy–Binet partition bound of Lemma 16.7, and independently formalize over arbitrary commutative rings, integral domains, and fields the classical Plücker blade dichotomy between $\Lambda^2(R^3)$ and $\Lambda^2(R^4)$.
+Note: Companion Lean 4 formalization and verification logs: https://github.com/ad3002/galactic-lattices-rank4. Archived version with supplement: https://doi.org/10.5281/zenodo.24704226
+Metadata
+Available format(s)
+PDF
+Category
+Public-key cryptography
+Publication info
+Preprint.
+Keywords
+Module-LWEModule-SISlattice-based cryptographyquantum algorithmsML-KEMformal verificationLean 4
+Contact author(s)
+a komissarov @ nup ac cy
+History
+2026-12-04: approved
+2026-12-01: received
+See all versions
+Short URL
+https://ia.cr/2026/3153
+License
+CC BY
+BibTeX
+Copy to clipboard
+@misc{cryptoeprint:2026/3153,
+author = {Aleksey Komissarov},
+title = {An Intuitive Guide, Formal Complexity Audit, and $\mathrm{rank}^4$ Upper-Bound Compression for Galactic Quantum Module-Lattice Algorithms},
+howpublished = {Cryptology {ePrint} Archive, Paper 2026/3153},
+year = {2026},
+url = {https://eprint.iacr.org/2026/3153}
+}
+Note: In order to protect the privacy of readers, eprint.iacr.org
+does not use cookies or embedded third party content.

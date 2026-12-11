@@ -1,0 +1,172 @@
+SOURCE: https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261203_Umstieg_quantensichere_Kryptografie.html
+RETRIEVED: 2026-12-09 by hunter-gov
+---
+
+ BSI - Presse - BSI rät zu zügigem und konsequentem Umstieg auf quantensichere Kryptografie
+Navigation und Service
+ Springe direkt zu:
+Inhalt
+Hauptmenü
+Suche
+Menü
+Menü
+Servicemenü
+Servicemenue
+ Kontakt
+ English
+ Gebärdensprache
+ Leichte Sprache
+ Nutzungsbedingungen
+ Login
+Hauptmenü
+ Das BSI
+ Das BSI
+ Cybernation Deutschland
+ Auftrag
+ Organisation und Aufbau
+ Leitbild
+ Zeitstrahl
+ BSI Standorte
+ Umwelterklärung
+ Themen
+ Alle Themen
+ Staat und Verwaltung
+Unsere Top-Themen
+ Nationales IT-Lagezentrum
+ CERT-Bund
+ Zusammenarbeit mit Bund und Ländern
+ Sicherheitsberatung
+ Mindeststandards Bund
+ Alle Themen
+ Unternehmen und Organisationen
+Unsere Top-Themen
+ Cyber Resilience Act
+ Grundschutz in der Informationssicherheit
+ Threat Intelligence
+ IT-Sicherheitskennzeichen
+ Zertifzierung, Kennzeichnung und Anerkennung
+ Alle Themen
+ Verbraucherinnen und Verbraucher
+Unsere Top-Themen
+ Sicherheit beim Onlineshopping
+ Online-Account absichern
+ Bedrohungen durch Cyber-Kriminelle
+ E-Mail, Social Media, Messenger und Co.
+ Smart Metering & Ladeinfrastruktur
+ Alle Themen
+ Regulierte Wirtschaft
+Unsere Top-Themen
+ NIS-2-regulierte Unternehmen
+ Kritische Infrastrukturen (KRITIS)
+ KRITIS-FAQ
+ Alle Themen
+ IT-Sicherheitsvorfall
+ IT-Sicherheitsvorfall
+ Verbraucherinnen und Verbraucher
+ Unternehmen
+ Kritische Infrastrukturen und meldepflichtige Unternehmen
+ CVD-Richtlinie des BSI
+ Karriere
+ Karriere
+ Willkommen im #TeamBSI
+ Warum BSI?
+ Arbeiten im BSI
+ Einstieg
+ FAQ
+ Stellenangebote
+ Termine
+ Kontakt Personalgewinnung
+ Service
+ Service
+ Presse
+ Mediathek
+ Publikationen
+ Newsletter und Social Media
+ Veranstaltungen
+ Vergaben an Externe
+ Die E-Rechnung im BSI
+ Kosten für Leistungen des BSI
+ Kontakt
+ Fragen & Antworten
+ BSI-Portal
+ <abbr title="Bundesamt für Sicherheit in der Informationstechnik">BSI</abbr>-Portal
+ SucheOeffnen
+Suche
+ Suche 
+ Häufig gesucht
+ Regulierung nach NIS-2 
+ Gefährdungen durch Ransomware
+ Zertifizierung Produkte & Personen (FAQ)
+ Zertifizierung Common Criteria
+ Elektronische Identitäten
+ Digitaler Verbraucherschutz
+ Technische Richtlinien
+ Kritische Infrastrukturen
+ Künstliche Intelligenz
+Sie sind hier:
+ Zur Startseite
+ Service
+ Presse
+BSI rät zu zügigem und konsequentem Umstieg auf quantensichere Kryptografie
+BSI rät zu zügigem und konsequentem Umstieg auf quantensichere Kryptografie
+ Ort Bonn
+ Datum 03.12.2026
+Angesichts der jüngsten Entwicklungen im Bereich der Künstlichen Intelligenz und analog zu internationalen Partnerbehörden, rät das Bundesamt für Sicherheit in der Informationstechnik (BSI) Unternehmen, Behörden und Organisationen zu einem zügigen und konsequenten Umstieg auf quantensichere Kryptografie. Aktuelle Veröffentlichungen von KI-Unternehmen sowie US-amerikanischen Sicherheitsbehörden zu verbreiteten Verschlüsselungsverfahren veranlassen das BSI, diese Empfehlung zu wiederholen.
+Zwar besteht nach aktueller Einschätzung des BSI anhand der vorliegenden Informationen keine unmittelbare und großflächige Gefährdung der derzeit in der Praxis standardmäßig eingesetzten kryptografischen Verfahren. Die rasante Entwicklung der Fähigkeiten der KI-Modelle in der Mathematik stellt aber eine große Herausforderung für die Bewertung von kryptografischen Verfahren dar. Vor diesem Hintergrund ist nicht auszuschließen, dass öffentliche oder nichtöffentliche Resultate generiert werden, die die Sicherheit von kryptografischen Verfahren gefährden können.
+BSI-Präsidentin Claudia Plattner: „Die Entwicklung der mathematischen Fähigkeiten im Bereich der Künstlichen Intelligenz schreitet mit enormer Dynamik voran. Nach den vorliegenden Informationen ist eine Gefährdung aktueller kryptografischer Verfahren in absehbarer Zeit nicht zuverlässig auszuschließen. Klar ist aber auch: eine endgültige Einschätzung des tatsächlichen Risikos für die derzeitigen Standardverfahren und insbesondere zu einem möglichen Zeitpunkt ist derzeit kaum möglich. Mit Blick auf die Verbreitung, die möglichen Folgen unsicherer oder geschwächter Kryptografie und den nötigen Aufwand muss unsere Empfehlung aber zwangsläufig lauten, zügig auf die nächstsichere Form der Verschlüsselung zu migrieren.“
+Das BSI wiederholt seine Empfehlung, den Umstieg auf quantensichere Kryptografie zügig und konsequent voranzutreiben. Anwendungsfälle mit hohem Risiko sollten so früh wie möglich auf quantensichere Verfahren umgestellt werden. Sollten KI-Modelle weitere wesentliche Fortschritte erzielen, die klassische Kryptografie gefährden können, muss damit gerechnet werden, dass bisherige Zeitpläne, die im Zusammenhang mit einer Gefährdung durch Quantencomputer aufgestellt wurden, deutlich verkürzt werden müssen.
+Das BSI empfiehlt analog zu internationalen Partnerbehörden, folgende Schritte möglichst schnell durchzuführen:
+Kryptografische Abhängigkeiten müssen inventarisiert werden.
+Eine Risikoabschätzung für eigene Systeme und Produkte muss durchgeführt werden.
+Es muss eine Priorisierung erfolgen und die Umsetzung begonnen werden.
+Pressekontakt:
+Bundesamt für Sicherheit in der Informationstechnik 
+Pressestelle
+Tel.: 0228-999582-5777
+E-Mail: presse@bsi.bund.de
+Internet: www.bsi.bund.de
+BSI in Social Media
+Weitere Informationen
+Download Nationale Umsetzung der EU-Roadmap zur Umstellung auf Post-Quanten-Kryptografie (PDF)
+BSI TR-02102 Kryptographische Verfahren: Empfehlungen und Schlüssellängen
+Quantentechnologien und quantensichere Kryptografie
+Fußbereich
+ Seite drucken
+Unternavigation aller Website-Bereiche
+ Themen
+ Verbraucherinnen und Verbraucher
+ Unternehmen und Organisationen
+ Staat und Verwaltung
+ Regulierte Wirtschaft
+ Das BSI
+ Leitbild
+ Organisation und Aufbau
+ BSI Standorte
+ Auftrag
+ Kontakt
+ Karriere
+ Arbeiten im BSI
+ Stellenangebote
+ Studium und Ausbildung
+ IT-Sicherheitsvorfall
+ IT-Sicherheitsvorfall
+Folgen Sie uns
+ Das BSI auf Bluesky
+ BSI-Instagram
+ Das BSI auf LinkedIn
+ Das BSI auf Mastodon
+ Newsletterverwaltung
+ Das BSI auf YouTube
+ Das BSI auf Xing
+ RSS
+ Impressum
+ Datenschutz
+ Nutzungsbedingungen
+ Barrierefreiheit
+ © Bundesamt für Sicherheit in der Informationstechnik
+ Top
+ Top
+ Hinweis zur Verwendung von Cookies
+Das BSI speichert keine personenbezogenen Daten der Webseitenbesucher. Details in unserer Datenschutzerklärung
+ OK
+

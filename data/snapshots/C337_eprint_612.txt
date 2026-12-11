@@ -1,0 +1,67 @@
+
+    Improving ML Attacks on LWE with Data Repetition and Stepwise Regression
+      What a lovely hat
+      Is it made out of tin foil?
+            Cryptology ePrint Archive
+                  Papers
+                  Updates from the last:
+                  7 days
+                  31 days
+                  6 months
+                  365 days
+                  Listing by year
+                  All papers
+                  Compact view
+                  Subscribe
+                  How to cite
+                  Harvesting metadata
+                  Submissions
+                  Submit a paper
+                  Revise or withdraw a paper
+                  Acceptance and publishing conditions
+                  About
+                  Goals and history
+                  News
+                  Statistics
+                  Contact
+                    Search
+              Advanced search
+    Paper 2026/612
+    Improving ML Attacks on LWE with Data Repetition and Stepwise Regression
+    Alberto Alfarano, Axiom Math
+    Eshika Saxena, FAIR at Meta
+    Emily Wenger, Duke University
+    François Charton, Axiom Math
+    Kristin Lauter, FAIR at Meta
+    Abstract
+    The Learning with Errors (LWE) problem is a hard math problem in lattice-based cryptography. In the simplest case of binary secrets, it is the subset sum problem, with error. Effective ML attacks on LWE were demonstrated in the case of binary, ternary, and small secrets, succeeding on fairly sparse secrets. The ML attacks recover secrets with up to 3 active bits in the "cruel region" (Nolte et al. 2024) on samples pre-processed with BKZ. We show that using larger training sets and repeated examples enables recovery of denser secrets. Empirically, we observe a power-law relationship between model-based attempts to recover the secrets, dataset size, and repeated examples. We introduce a stepwise regression technique to recover the "cool bits" of the secret.
+    Metadata
+        Available format(s)
+          PDF
+      Category
+        Attacks and cryptanalysis
+      Publication info
+      Preprint. 
+      Keywords
+      learning with errorscryptanalysismachine learning
+      Contact author(s)
+        eshika @ meta comklauter @ meta com
+      History
+      2026-03-30: approved
+      2026-03-27: received
+      See all versions
+      Short URL
+      https://ia.cr/2026/612
+      License
+        CC BY
+  BibTeX 
+    Copy to clipboard
+@misc{cryptoeprint:2026/612,
+      author = {Alberto Alfarano and Eshika Saxena and Emily Wenger and François Charton and Kristin Lauter},
+      title = {Improving {ML} Attacks on {LWE} with Data Repetition and Stepwise Regression},
+      howpublished = {Cryptology {ePrint} Archive, Paper 2026/612},
+      year = {2026},
+      url = {https://eprint.iacr.org/2026/612}
+}
+    Note: In order to protect the privacy of readers, eprint.iacr.org
+    does not use cookies or embedded third party content.

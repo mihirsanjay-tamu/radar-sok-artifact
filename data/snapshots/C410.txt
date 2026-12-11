@@ -1,0 +1,391 @@
+[[BON]]
+META
+dc.identifier = 10.1007/978-3-031-30589-4_8
+dc.description = Given a random function f with domain 
+                
+                  
+                
+                $$[2^n]$$
+                
+               and codomain 
+                
+                  
+                
+                $$[2^m]$$...
+citation_pdf_url = https://link.springer.com/content/pdf/10.1007/978-3-031-30589-4_8.pdf
+citation_fulltext_html_url = https://link.springer.com/chapter/10.1007/978-3-031-30589-4_8
+citation_abstract_html_url = https://link.springer.com/chapter/10.1007/978-3-031-30589-4_8
+citation_inbook_title = Advances in Cryptology – EUROCRYPT 2023
+citation_title = Finding Many Collisions via Reusable Quantum Walks
+citation_publication_date = 2023
+citation_firstpage = 221
+citation_lastpage = 251
+citation_language = en
+citation_doi = 10.1007/978-3-031-30589-4_8
+citation_issn = 1611-3349
+citation_isbn = 978-3-031-30589-4
+citation_conference_series_id = springer/eurocrypt, dblp/eurocrypt
+citation_conference_title = Annual International Conference on the Theory and Applications of Cryptographic Techniques
+citation_conference_abbrev = EUROCRYPT
+citation_author = Bonnetain, Xavier
+citation_author_institution = Université de Lorraine, CNRS, Inria
+citation_author = Chailloux, André
+citation_author_institution = Inria
+citation_author = Schrottenloher, André
+citation_author_institution = Inria, Univ. Rennes, IRISA
+citation_author = Shen, Yixin
+citation_author_institution = Royal Holloway, University of London
+citation_publisher = Springer, Cham
+citation_springer_api_url = http://api.springer.com/xmldata/jats?q=doi:10.1007/978-3-031-30589-4_8&api_key=
+TEXT
+ 
+ Finding Many Collisions via Reusable Quantum Walks | Springer Nature Link 
+ Skip to main content 
+ Advertisement
+ Log in 
+ Menu 
+ Find a journal
+ Publish with us
+ Track your research
+ Search 
+ Saved research 
+ Cart 
+ Home 
+ Advances in Cryptology – EUROCRYPT 2023 
+ Conference paper 
+ Finding Many Collisions via Reusable Quantum Walks
+ Application to Lattice Sieving
+ Conference paper
+ First Online: 16 April 2023 
+ pp 221–251 
+ Cite this conference paper 
+ Save conference paper 
+ View saved research 
+ Advances in Cryptology – EUROCRYPT 2023 
+ (EUROCRYPT 2023) 
+ Xavier Bonnetain 9 , 
+ André Chailloux 10 , 
+ André Schrottenloher 
+ ORCID: orcid.org/0000-0002-1329-8630 11 & 
+ …
+ Yixin Shen 
+ ORCID: orcid.org/0000-0002-8657-9337 12 
+ Show authors 
+ Part of the book series: 
+ Lecture Notes in Computer Science ((LNCS,volume 14008))
+ Included in the following conference series:
+ Annual International Conference on the Theory and Applications of Cryptographic Techniques 
+ 2766 Accesses 
+ 28 Citations 
+ Abstract
+ Given a random function f with domain \([2^n]\) and codomain \([2^m]\) , with \(m \ge n\) , a collision of f is a pair of distinct inputs with the same image. Collision finding is an ubiquitous problem in cryptanalysis, and it has been well studied using both classical and quantum algorithms. Indeed, the quantum query complexity of the problem is well known to be \(\varTheta (2^{m/3})\) , and matching algorithms are known for any value of m .
+ The situation becomes different when one is looking for multiple collision pairs. Here, for \(2^k\) collisions, a query lower bound of \(\varTheta (2^{(2k+m)/3})\) was shown by Liu and Zhandry (EUROCRYPT 2019). A matching algorithm is known, but only for relatively small values of m , when many collisions exist. In this paper, we improve the algorithms for this problem and, in particular, extend the range of admissible parameters where the lower bound is met.
+ Our new method relies on a chained quantum walk algorithm, which might be of independent interest. It allows to extract multiple solutions of an MNRS-style quantum walk, without having to recompute it entirely: after finding and outputting a solution, the current state is reused as the initial state of another walk.
+ As an application, we improve the quantum sieving algorithms for the shortest vector problem (SVP), with a complexity of \(2^{0.2563d + o(d)}\) instead of the previous \(2^{0.2570d + o(d)}\) .
+ Part of this work was done while André Schrottenloher was at CWI, Amsterdam, The Netherlands.
+ This is a preview of subscription content, log in via an institution 
+ to check access.
+ Access this chapter
+ Log in via an institution 
+ Subscribe and save
+ Springer+ 
+ from $39.99 /Month
+ Receive 10 units per month
+ Download 1 article/chapter for 1 unit
+ Get selected eBooks for 7 units
+ Cancel anytime
+ View plans 
+ Buy Now
+ Chapter
+ USD 29.95
+ Price excludes VAT (USA)
+ Available as PDF
+ Read on any device
+ Instant download
+ Own it forever
+ Buy Chapter 
+ eBook
+ USD 99.00
+ Price excludes VAT (USA)
+ Available as EPUB and PDF
+ Read on any device
+ Instant download
+ Own it forever
+ Buy eBook 
+ Softcover Book
+ USD 129.99
+ Price excludes VAT (USA)
+ Compact, lightweight edition
+ Free shipping worldwide - view details 
+ Buy Softcover Book 
+ Tax calculation will be finalised at checkout
+ Purchases are for personal use only
+ Institutional subscriptions
+ Similar content being viewed by others
+ Quantum Multicollision-Finding Algorithm
+ Chapter 
+ © 2017 
+ Improved Quantum Multicollision-Finding Algorithm
+ Chapter 
+ © 2019 
+ On finding quantum multi-collisions in non-uniform random functions
+ Article 
+ Open access 
+ 08 May 2026 
+ Explore related subjects
+ Discover the latest articles, books and news in related subjects, suggested using machine learning. 
+ Algorithms 
+ Atomic Cluster Collisions 
+ Algorithm Analysis and Problem Complexity 
+ Collision processes involving bio-macromolecules 
+ Data Structures 
+ Computational Complexity 
+ Quantum Algorithms and Computational Complexity 
+ Notes
+ 1. For a fixed \(\left| \psi \right\rangle \) , \(\left| \psi ^\bot \right\rangle \) is actually unique up to a global phase.
+ References
+ Aaronson, S., Shi, Y.: Quantum lower bounds for the collision and the element distinctness problems. J. ACM 51 (4), 595–605 (2004)
+ Article 
+ MathSciNet 
+ MATH 
+ Google Scholar 
+ Ambainis, A.: Quantum walk algorithm for element distinctness. SIAM J. Comput. 37 (1), 210–239 (2007)
+ Article 
+ MathSciNet 
+ MATH 
+ Google Scholar 
+ Bernstein, D.J., Jeffery, S., Lange, T., Meurer, A.: Quantum algorithms for the subset-sum problem. In: Gaborit, P. (ed.) PQCrypto 2013. LNCS, vol. 7932, pp. 16–33. Springer, Heidelberg (2013). https://doi.org/10.1007/978-3-642-38616-9_2 
+ Chapter 
+ MATH 
+ Google Scholar 
+ Bonnetain, X., Bricout, R., Schrottenloher, A., Shen, Y.: Improved classical and quantum algorithms for subset-sum. In: Moriai, S., Wang, H. (eds.) ASIACRYPT 2020. LNCS, vol. 12492, pp. 633–666. Springer, Cham (2020). https://doi.org/10.1007/978-3-030-64834-3_22 
+ Chapter 
+ Google Scholar 
+ Bonnetain, X., Chailloux, A., Schrottenloher, A., Shen, Y.: Finding many collisions via reusable quantum walks. IACR Cryptol. ePrint Arch, p. 676 (2022)
+ Google Scholar 
+ Boura, C., Naya-Plasencia, M., Suder, V.: Scrutinizing and improving impossible differential attacks: applications to CLEFIA, Camellia, LBlock and Simon . In: Sarkar, P., Iwata, T. (eds.) ASIACRYPT 2014. LNCS, vol. 8873, pp. 179–199. Springer, Heidelberg (2014). https://doi.org/10.1007/978-3-662-45611-8_10 
+ Chapter 
+ Google Scholar 
+ Brassard, G., Hoyer, P., Mosca, M., Tapp, A.: Quantum amplitude amplification and estimation. Contemp. Math. 305 , 53–74 (2002)
+ Article 
+ MathSciNet 
+ MATH 
+ Google Scholar 
+ Brassard, G., HØyer, P., Tapp, A.: Quantum cryptanalysis of hash and claw-free functions. In: Lucchesi, C.L., Moura, A.V. (eds.) LATIN 1998. LNCS, vol. 1380, pp. 163–169. Springer, Heidelberg (1998). https://doi.org/10.1007/BFb0054319 
+ Chapter 
+ Google Scholar 
+ Chailloux, A., Loyer, J.: Lattice sieving via quantum random walks. In: Tibouchi, M., Wang, H. (eds.) ASIACRYPT 2021. LNCS, vol. 13093, pp. 63–91. Springer, Cham (2021). https://doi.org/10.1007/978-3-030-92068-5_3 
+ Chapter 
+ Google Scholar 
+ Chailloux, A., Naya-Plasencia, M., Schrottenloher, A.: An efficient quantum collision search algorithm and implications on symmetric cryptography. In: Takagi, T., Peyrin, T. (eds.) ASIACRYPT 2017. LNCS, vol. 10625, pp. 211–240. Springer, Cham (2017). https://doi.org/10.1007/978-3-319-70697-9_8 
+ Chapter 
+ Google Scholar 
+ Chi, D.P., Kim, J.: Quantum database search by a single query. In: Williams, C.P. (ed.) QCQC 1998. LNCS, vol. 1509, pp. 148–151. Springer, Heidelberg (1999). https://doi.org/10.1007/3-540-49208-9_11 
+ Chapter 
+ Google Scholar 
+ Dinur, I.: Tight time-space lower bounds for finding multiple collision pairs and their applications. In: Canteaut, A., Ishai, Y. (eds.) EUROCRYPT 2020. LNCS, vol. 12105, pp. 405–434. Springer, Cham (2020). https://doi.org/10.1007/978-3-030-45721-1_15 
+ Chapter 
+ Google Scholar 
+ Flajolet, P., Odlyzko, A.M.: Random mapping statistics. In: Quisquater, J.-J., Vandewalle, J. (eds.) EUROCRYPT 1989. LNCS, vol. 434, pp. 329–354. Springer, Heidelberg (1990). https://doi.org/10.1007/3-540-46885-4_34 
+ Chapter 
+ Google Scholar 
+ Grover, L.K.: A fast quantum mechanical algorithm for database search. In: Proceedings of the Twenty-Eighth Annual ACM Symposium on the Theory of Computing 1996, pp. 212–219. ACM (1996)
+ Google Scholar 
+ Hamoudi, Y., Magniez, F.: Quantum time-space tradeoff for finding multiple collision pairs. In: TQC. LIPIcs, vol. 197, pp. 1:1–1:21. Schloss Dagstuhl - Leibniz-Zentrum für Informatik (2021)
+ Google Scholar 
+ Hosoyamada, A., Naya-Plasencia, M., Sasaki, Y.: Improved attacks on sliscp permutation and tight bound of limited birthday distinguishers. IACR Trans. Symm. Cryptol. 2020 (4), 147–172 (2020)
+ Article 
+ Google Scholar 
+ Hosoyamada, A., Sasaki, Yu., Tani, S., Xagawa, K.: Improved quantum multicollision-finding algorithm. In: Ding, J., Steinwandt, R. (eds.) PQCrypto 2019. LNCS, vol. 11505, pp. 350–367. Springer, Cham (2019). https://doi.org/10.1007/978-3-030-25510-7_19 
+ Chapter 
+ MATH 
+ Google Scholar 
+ Hosoyamada, A., Sasaki, Y., Tani, S., Xagawa, K.: Quantum algorithm for the multicollision problem. Theor. Comput. Sci. 842 , 100–117 (2020)
+ Article 
+ MathSciNet 
+ MATH 
+ Google Scholar 
+ Jaques, S., Schanck, J.M.: Quantum cryptanalysis in the RAM model: claw-finding attacks on SIKE. In: Boldyreva, A., Micciancio, D. (eds.) CRYPTO 2019. LNCS, vol. 11692, pp. 32–61. Springer, Cham (2019). https://doi.org/10.1007/978-3-030-26948-7_2 
+ Chapter 
+ MATH 
+ Google Scholar 
+ Jaques, S., Schrottenloher, A.: Low-gate quantum golden collision finding. In: Dunkelman, O., Jacobson, Jr., M.J., O’Flynn, C. (eds.) SAC 2020. LNCS, vol. 12804, pp. 329–359. Springer, Cham (2021). https://doi.org/10.1007/978-3-030-81652-0_13 
+ Chapter 
+ Google Scholar 
+ Jeffery, S.: Frameworks for Quantum Algorithms. Ph.D. thesis, University of Waterloo, Ontario, Canada (2014). http://hdl.handle.net/10012/8710 
+ Kachigar, G., Tillich, J.-P.: Quantum information set decoding algorithms. In: Lange, T., Takagi, T. (eds.) PQCrypto 2017. LNCS, vol. 10346, pp. 69–89. Springer, Cham (2017). https://doi.org/10.1007/978-3-319-59879-6_5 
+ Chapter 
+ MATH 
+ Google Scholar 
+ Kaplan, M., Leurent, G., Leverrier, A., Naya-Plasencia, M.: Quantum differential and linear cryptanalysis. IACR Trans. Symm. Cryptol. 2016 (1), 71–94 (2016)
+ Article 
+ MATH 
+ Google Scholar 
+ Kirshanova, E., Mårtensson, E., Postlethwaite, E.W., Moulik, S.R.: Quantum algorithms for the approximate k -list problem and their application to lattice sieving. In: Galbraith, S.D., Moriai, S. (eds.) ASIACRYPT 2019. LNCS, vol. 11921, pp. 521–551. Springer, Cham (2019). https://doi.org/10.1007/978-3-030-34578-5_19 
+ Chapter 
+ Google Scholar 
+ Liu, Q., Zhandry, M.: On finding quantum multi-collisions. In: Ishai, Y., Rijmen, V. (eds.) EUROCRYPT 2019. LNCS, vol. 11478, pp. 189–218. Springer, Cham (2019). https://doi.org/10.1007/978-3-030-17659-4_7 
+ Chapter 
+ Google Scholar 
+ Magniez, F., Nayak, A., Roland, J., Santha, M.: Search via quantum walk. SIAM J. Comput. 40 (1), 142–164 (2011)
+ Article 
+ MathSciNet 
+ MATH 
+ Google Scholar 
+ Nielsen, M.A., Chuang, I.: Quantum computation and quantum information (2002)
+ Google Scholar 
+ van Oorschot, P.C., Wiener, M.J.: Parallel collision search with cryptanalytic applications. J. Cryptol. 12 (1), 1–28 (1999)
+ Article 
+ MathSciNet 
+ MATH 
+ Google Scholar 
+ Schnorr, C.: A hierarchy of polynomial time lattice basis reduction algorithms. Theor. Comput. Sci. 53 , 201–224 (1987). https://doi.org/10.1016/0304-3975(87)90064-8 
+ Article 
+ MathSciNet 
+ MATH 
+ Google Scholar 
+ Download references 
+ Acknowledgments
+ A.S. wants to thank Nicolas David and María Naya-Plasencia for discussions on the limited birthday problem. A.S. has been supported by ERC-ADG-ALGSTRONGCRYPTO (project 740972). Y.S. is supported by EPSRC grant EP/S02087X/1 and EP/W02778X/1. This work received funding from the France 2030 program managed by the French National Research Agency under grant agreement No. ANR-22-PETQ-0007 EPiQ and ANR-22-PETQ-0008 PQ-TLS. All authors would like to thank Schloss Dagstuhl and the organizers of the Dagstuhl Seminar 21421 “Quantum Cryptanalysis” where this work was initiated, and the reviewers of EUROCRYPT 2023 for helpful comments.
+ Author information
+ Authors and Affiliations
+ Université de Lorraine, CNRS, Inria, Nancy, France
+ Xavier Bonnetain
+ Inria, Paris, France
+ André Chailloux
+ Inria, Univ. Rennes, IRISA, Rennes, France
+ André Schrottenloher
+ Royal Holloway, University of London, Egham, UK
+ Yixin Shen
+ Authors Xavier Bonnetain View author publications 
+ Search author on: PubMed Google Scholar 
+ André Chailloux View author publications 
+ Search author on: PubMed Google Scholar 
+ André Schrottenloher View author publications 
+ Search author on: PubMed Google Scholar 
+ Yixin Shen View author publications 
+ Search author on: PubMed Google Scholar 
+ Corresponding author
+ Correspondence to
+ André Schrottenloher .
+ Editor information
+ Editors and Affiliations
+ Bar-Ilan University, Ramat Gan, Israel
+ Carmit Hazay
+ Simula UiB, Bergen, Norway
+ Martijn Stam
+ Rights and permissions
+ Reprints and permissions 
+ Copyright information
+ © 2023 International Association for Cryptologic Research
+ About this paper
+ Cite this paper
+ Bonnetain, X., Chailloux, A., Schrottenloher, A., Shen, Y. (2023). Finding Many Collisions via Reusable Quantum Walks.
+ In: Hazay, C., Stam, M. (eds) Advances in Cryptology – EUROCRYPT 2023. EUROCRYPT 2023. Lecture Notes in Computer Science, vol 14008. Springer, Cham. https://doi.org/10.1007/978-3-031-30589-4_8
+ Download citation
+ .RIS 
+ .ENW 
+ .BIB 
+ DOI : https://doi.org/10.1007/978-3-031-30589-4_8 
+ Published : 16 April 2023 
+ Publisher Name : Springer, Cham 
+ Print ISBN : 978-3-031-30588-7 
+ Online ISBN : 978-3-031-30589-4 
+ eBook Packages : Computer Science Computer Science (R0) Springer Nature Proceedings Computer Science 
+ Share this paper
+ Anyone you share the following link with will be able to read this content:
+ Get shareable link Sorry, a shareable link is not currently available for this article.
+ Copy shareable link to clipboard 
+ Provided by the Springer Nature SharedIt content-sharing initiative
+ Keywords
+ Quantum algorithms 
+ quantum walks 
+ collision search 
+ lattice sieving 
+ Publish with us
+ Policies and ethics 
+ Profiles
+ André Schrottenloher 
+ View author profile 
+ Yixin Shen 
+ View author profile 
+ Societies and partnerships
+ International Association for Cryptologic Research (opens in a new tab) 
+ Access this chapter
+ Log in via an institution 
+ Subscribe and save
+ Springer+ 
+ from $39.99 /Month
+ Receive 10 units per month
+ Download 1 article/chapter for 1 unit
+ Get selected eBooks for 7 units
+ Cancel anytime
+ View plans 
+ Buy Now
+ Chapter
+ USD 29.95
+ Price excludes VAT (USA)
+ Available as PDF
+ Read on any device
+ Instant download
+ Own it forever
+ Buy Chapter 
+ eBook
+ USD 99.00
+ Price excludes VAT (USA)
+ Available as EPUB and PDF
+ Read on any device
+ Instant download
+ Own it forever
+ Buy eBook 
+ Softcover Book
+ USD 129.99
+ Price excludes VAT (USA)
+ Compact, lightweight edition
+ Free shipping worldwide - view details 
+ Buy Softcover Book 
+ Tax calculation will be finalised at checkout
+ Purchases are for personal use only
+ Institutional subscriptions
+ Search
+ Search by keyword or author 
+ Search 
+ Navigation
+ Find a journal
+ Publish with us
+ Track your research
+ Footer Navigation
+ Discover content
+ Journals A-Z 
+ Books A-Z 
+ Subjects A-Z 
+ Publish with us
+ Journal finder 
+ Publish your research 
+ Language editing 
+ Open access publishing 
+ Products and services
+ Our products 
+ Librarians 
+ Societies 
+ Partners and advertisers 
+ Our brands
+ Springer 
+ Nature Portfolio 
+ BMC 
+ Palgrave Macmillan 
+ Apress 
+ Discover 
+ Corporate Navigation
+ Your privacy choices/Manage cookies 
+ Your US state privacy rights 
+ Accessibility statement 
+ Terms and conditions 
+ Privacy policy 
+ Help and support 
+ Legal notice 
+ Cancel contracts here 
+ 153.33.83.27 
+ Not affiliated
+ © 2026 Springer Nature
+

@@ -1,0 +1,97 @@
+URL: https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now
+Moving to post-quantum cryptography: How enterprises can prepare now | Google Cloud BlogJump to Content
+Cloud
+Blog
+Contact sales Get started for free 
+Cloud
+Blog
+Solutions & technologyAI & Machine Learning
+API Management
+Application Development
+Application Modernization
+Chrome Enterprise
+Compute
+Containers & Kubernetes
+Data Analytics
+Databases
+DevOps & SRE
+Maps & Geospatial
+SecuritySecurity & Identity
+Threat Intelligence
+Infrastructure
+Infrastructure Modernization
+Networking
+Productivity & Collaboration
+SAP on Google Cloud
+Storage & Data Transfer
+Sustainability
+EcosystemIT Leaders
+IndustriesFinancial Services
+Healthcare & Life Sciences
+Manufacturing
+Media & Entertainment
+Public Sector
+Retail
+Supply Chain
+Telecommunications
+Partners
+Startups & SMB
+Training & Certifications
+Inside Google Cloud
+Google Cloud Next & Events
+Google Cloud Consulting
+Google Maps Platform
+Google Workspace
+Developers & Practitioners
+Transform with Google Cloud
+Contact sales Get started for free 
+Security & Identity
+Moving to post-quantum cryptography: How enterprises can prepare now
+December 4, 2026
+Chris Betz
+CISO, Google Cloud
+Get original CISO insights in your inbox
+The latest on security from Google Cloud's Office of the CISO, twice a month.
+Subscribe 
+On December 2, the National Security Agency (NSA) issued new cybersecurity guidance urging organizations to speed up their transition to post-quantum cryptography (PQC). While there is no immediate crisis, recent progress in human and agentic cryptanalysis underscores that organizations need practical, proven defenses to protect enterprise systems — like hybrid PQC deployments, cryptographic agility, and key rotation.
+Google has long championed this work. In fact, since 2015, Google has been taking proactive steps to protect our systems from future quantum threats. We’ve integrated NIST-standardized PQC algorithms across our core infrastructure, consumer browsers, and cloud services, and earlier this year we proactively moved up our PQC migration timeline to 2029.
+Alongside our industry peers, we strongly support this U.S. government guidance. Organizations should move to NIST-standardized PQC algorithms quickly, focusing on the most critical areas first, understanding that complete migration may take years to complete. To help everyone stay ahead, we’re continuing to share best practices, support public and private partners, and speed up parts of our transition plan.
+Built for this transition
+We began early experiments to protect our systems in Chrome, later expanding to quantum-resilient encryption across our infrastructure. In October 2025, we laid out our phased customer approach across data in transit, digital signatures, and public key infrastructure (PKI). Earlier this year, we announced our 2029 PQC migration timeline and published our Google Cloud PQC roadmap, alongside a public Gemini Notebook to help CISOs and policymakers turn PQC research into action.
+Visualization of our Google Cloud PQC roadmap. Our efforts converge in 2029, and extend beyond it.
+Because we started early, core protections are already running in production — and you can use these additional capabilities today.
+What Google Cloud customers can use today
+To address immediate Store Now, Decrypt Later (SNDL) risks — where adversaries harvest encrypted traffic or keys today to decrypt them later — and build cryptographic agility, Google already provides capabilities that help organizations to inventory cryptographic assets, establish quantum-resistant TLS connections; build, use, and manage PQC keys; and develop post-quantum custom software. 
+Google protects data in transit with post-quantum cryptography across the full journey for users and customers: from devices (Android) and the browser (Google Chrome), to collaboration (Google Workspace, including Gmail SMTP), into cloud services (google.com, *.googleapis.com, Google Cloud load balancers), and internally within our cloud network. To build on that foundation today:
+Map your cryptographic inventory: Build a cryptographic bill of materials (CBOM) of legacy algorithms, keys, and certificates so you can prioritize high-risk assets first. Start with Cloud Asset Inventory for resource discovery, the Cloud KMS asymmetric PQC insights dashboard for keys, and Wiz for PQC Readiness for continuous cloud and hybrid visibility.
+Lock down data in transit: Upgrade your application clients to TLS 1.3 with hybrid key exchange (X25519MLKEM768) to defend against passive traffic harvesting without breaking older clients (and configure ML-KEM-1024 in Chrome where enterprise compliance requires it). Enable organization policies to restrict TLS versions to TLS 1.3 and route access through Google Cloud load balancers.
+Build cryptographic agility: Update to the latest Google Cloud SDKs. gCloud CLI and Terraforms, so your teams can adapt to evolving standards without rewriting apps. Adopt Google Tink to turn PQC signing transitions into standard key rotations, and use Cloud KMS quantum-safe key import (HPKE) to protect long-lived key material in transit.
+Validate early and get guidance: Test existing applications against our quantum-safe APIs and load balancers to catch bottlenecks before they hit production. Use our Gemini Notebook for tailored PQC guidance, or engage Google Cloud's Professional Services Organization (PSO) for hands-on migration support.
+As you take these steps, ensure that you include your vendors and integrate PQC preparedness into your third-party risk-management program. Mandiant consulting services are also available for further help and advice around your PQC transition.
+What’s next for PQC
+We continue to evaluate where further acceleration is warranted across both customer-facing and internal services as research and standards evolve. For details on our roadmap, CISO and board guidance, and migration playbooks, visit our post-quantum cryptography hub.
+The default capabilities described above follow broad NIST PQC standards designed for commercial and public internet interoperability. Contact your Google Cloud account team for strict CNSA 2.0 architecture guidance.
+Posted inSecurity & Identity
+Networking
+Related articles
+AI & Machine Learning
+Scaling the Gemini agent for every business
+By Thomas Kurian • 19-minute read
+Security & Identity
+Cloud CISO Perspectives: The CISO’s role in focusing on preparedness, not panic
+By Jeanette Manfra • 9-minute read
+Security & Identity
+How Confidential Agents can help you achieve continuous compliance
+By Pablo Rodriguez Rodriguez • 6-minute read
+Security & Identity
+Customers cite 319% ROI with Gemini in Google Security Operations
+By Nolan Karpinski • 6-minute read
+Footer Links
+Follow us
+Google Cloud
+Google Cloud Products
+Privacy
+Terms
+Cookies management controls
+Help
+Language‪English‬‪Deutsch‬‪Français‬‪한국어‬‪日本語‬

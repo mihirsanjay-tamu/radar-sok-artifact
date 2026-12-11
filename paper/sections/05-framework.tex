@@ -1,0 +1,112 @@
+\section{The RADAR Framework}
+\label{sec:radar}
+\label{sec:framework}
+We introduce RADAR, a framework for assessing findings from AI-assisted cryptanalysis and the responses to them. AI-assisted cryptanalysis is research in which AI helps find weaknesses in encryption. RADAR does two things. It rates a finding on four plain questions. These questions suit AI-found results because such results arrive with unusual evidence: a machine-checked proof, a run on small cases only, or no details at all. RADAR also labels each government or company response as New, Accelerated, Restated or Undetermined, by asking whether the actor had already said the same thing. Section~\ref{sec:rate} rates each finding. Section~\ref{sec:label} labels what each response changed. Section~\ref{sec:lessons} compares the two and recommends what a disclosure should contain. We applied RADAR to the findings of Section~\ref{sec:findings} and the responses of Section~\ref{sec:responses}, using public sources available on 9 December 2026.
+
+\subsection{Definition}
+\label{sec:def}
+RADAR asks five questions (Table~\ref{tab:radar}). The first four describe a finding. Real-world target asks whether anyone relies on the attacked system, or whether it is only a submitted candidate. Attacker needed asks what an attacker must have. The answer might be an ordinary computer, special access to the system, or a large quantum computer. Distance to practice asks whether the attack works at the sizes real systems use, or only on shrunken test versions. Assurance asks whether anyone independent of the authors has checked the claim. For AI-found results this matters most, because a machine-checked proof, a human check and a withheld result are very different levels of evidence. The fifth question, Response, describes what a government or company changed when it reacted. Each question has a small set of answer values. The values describe the evidence in public sources, not the truth about the system. So ``unknown'' means that public sources do not say. Unknown is a legitimate answer to every question. It is also informative, because it tells a recipient what cannot yet be assessed.
+
+\begin{table}
+  \caption{The five RADAR questions and their answer values.}
+  \label{tab:radar}
+  \begin{tabular}{p{2.5cm}p{5.3cm}}
+    \toprule
+    Question & Answer values \\
+    \midrule
+    Real-world target: is the attacked system actually in use? & deployed or standardized; submitted candidate; none; unknown \\
+    Attacker needed: what must the attacker have? & classical computer; chosen data or special access; large quantum computer; unknown \\
+    Distance to practice: is the attack practical at real parameter sizes? & practical at real sizes; reduced-size or challenge instances only; impractical at real sizes with stated cost; unknown \\
+    Assurance: has anyone independent checked it? & independent human checks reported; machine-checked only; authors or discoverer only; unknown \\
+    Response: what actually changed? & new; accelerated; restated; undetermined \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+We keep the answers separate on purpose. We give the values no numeric weights and combine the answers into no score. The answers are not on a common scale. Needing a large quantum computer is not a larger or smaller amount of the same thing as needing chosen data. A demonstration on a challenge instance cannot be placed between ``practical'' and ``impractical'' by arithmetic. A single score would also hide which question is unanswered. We read the four ratings of a finding side by side, and read the response labels against them.
+
+\subsection{Part 1: How Serious Is Each Finding?}
+\label{sec:rate}
+How serious is each finding? Table~\ref{tab:radar-ratings} rates the three findings of Section~\ref{sec:findings}, with HAWK and reduced-round AES as separate rows. Every cell comes from the cited sources. Where a source does not say, the cell says unknown.
+
+\begin{table*}
+  \caption{RADAR ratings of the findings, as of 9 December 2026. The last four columns answer the first four RADAR questions.}
+  \label{tab:radar-ratings}
+  \begin{tabular}{p{2.6cm}p{2.9cm}p{2.7cm}p{3.5cm}p{3.5cm}}
+    \toprule
+    Finding & Real-world target & Attacker needed & Distance to practice & Assurance \\
+    \midrule
+    Lattice results, 30 November & deployed or standardized (the part relevant to ML-KEM and ML-DSA) & large quantum computer & impractical at real sizes with stated cost (an illustrative floor) & machine-checked only (as of 1 December) \\
+    HAWK, 28 July & submitted candidate (withdrawn 29 July) & unknown & reduced-size or challenge instances only & independent human check reported (one named reviewer) \\
+    Reduced-round AES, 28 July & none (7 of 10 rounds of AES-128) & chosen data or special access & reduced-size or challenge instances only & authors or discoverer only \\
+    Undisclosed finding, 5 December & deployed or standardized, by public wording only & unknown & unknown & unknown \\
+    \bottomrule
+  \end{tabular}
+\end{table*}
+
+\paragraph{Lattice results (30 November).}
+Anthropic published four papers and a Lean 4 formalization with 132 main theorems~\cite{anthropic2026c001}. A formalization is the proofs written so that software can check them. The papers give quantum quasi-polynomial algorithms for module lattices of polylogarithmic rank over power-of-two cyclotomic rings, including search Module-LWE with short secret and error~\cite{anthropic2026c301}. The target is the part relevant to ML-KEM and ML-DSA. These are the NIST standards for establishing shared keys and for digital signatures. The papers treat neither the ML-DSA Module-SIS parameters nor Falcon keys~\cite{anthropic2026c301}. The attacker needs a large quantum computer. Anthropic calls the results ``not practical for the parameter sets of ML-KEM and ML-DSA''~\cite{anthropic2026c301}. The Cryptography Incident Review Group (CIRG) says that for the smallest parameter sets even $2^{1000}$ quantum operations would be far below the attack's cost~\cite{cryptography2026c003}. That figure is an illustrative floor, not a derived bound. CIRG adds that the gain is asymptotic in the ring degree $n$, while the standards fix $n = 256$ and raise the rank $k$~\cite{cryptography2026c003}. AI models wrote the Lean statements. Anthropic leaves their match with the papers to the reader~\cite{anthropic2026c001}. As of 1 December no independent human mathematicians had checked the proofs~\cite{martin2026c323}. Outside statements address consequences for the standards~\cite{cryptography2026c003,crystals2026c312,national2026c313}. We found none reporting a check of the proofs.
+
+\paragraph{HAWK (28 July).}
+HAWK is a digital signature scheme. It was a candidate in NIST's additional signature process and never a standard~\cite{nationalndc306}. The attack lowers the key-recovery cost in the gate-count model from $2^{150}$ to at most $2^{108}$ for HAWK-512~\cite{straznickas2026c303}. For HAWK-1024 it lowers the cost from $2^{288}$ to at most $2^{182}$~\cite{straznickas2026c303}. End-to-end key recovery was shown only on the HAWK-256 challenge parameter~\cite{straznickas2026c303}. The sources we use do not state the attacker model. The HAWK team confirmed the attack and withdrew HAWK on 29 July~\cite{hawk2026c305}. Daniel Apon, the one named outside reviewer, reported without detail that it checked out independently~\cite{hawk2026c305}.
+
+\paragraph{Reduced-round AES (28 July).}
+The result concerns AES-128, a widely used encryption algorithm, reduced to 7 of its 10 rounds. Runtime falls from $2^{99}$ to between $2^{89.3}$ and $2^{91.4}$. But $2^{105}$ chosen plaintexts (inputs the attacker picks) are still needed. The authors could not run the full attack. They tested it three ways: on a smaller cipher, on real 7-round AES-128 with key-assisted shortcuts, and by component experiments~\cite{nasrndc304}. Green calls the result a modest constant-factor improvement on 2013 work, and not practical~\cite{green2026c309}. Green adds that the real speedup is uncertain because the attack cannot be run~\cite{green2026c309}. Only the runtime fell. We found no independent reproduction.
+
+\paragraph{Undisclosed finding (5 December).}
+Anthropic and OpenAI say that researchers at both companies separately found weaknesses in some of the cryptography that protects the internet. They published no names or details~\cite{anthropic2026c327}. They say the weaknesses do not affect NIST's post-quantum standards. They say the weaknesses are not an immediate threat to the public and are unrelated to the lattice papers. They also say these are the discoveries the US government referred to on 2 December~\cite{anthropic2026c327}. That US statement speaks of discoveries affecting ``some cryptography currently in use''. It names no algorithm or deadline~\cite{office2026c004}. This is the whole basis for the first cell. The other three answers are unknown, so outsiders cannot yet rate this finding. The companies do not say that both found the same weakness. One report relayed from the New York Times, unconfirmed by either company, says the finding concerns elliptic curve cryptography. One source told the Times that only a weaker variant appears affected~\cite{abrams2026c329}. We use this report for no cell.
+
+\subsection{Part 2: What Actually Changed?}
+\label{sec:label}
+What did each response actually change? The unit of analysis is one action, commitment or recommendation in a response published on or after 30 November 2026. An example is a promise to adopt new cryptography by a given date. The baseline is the same actor's latest public position on that action before 30 November 2026. In everyday terms, we ask whether the actor had already said this. \emph{New} means the actor's earlier public material has no equivalent. \emph{Accelerated} means the same action with an earlier date or a stronger obligation, so the same plan made sooner or firmer. \emph{Restated} means the same action with the same date and strength, so a repeat. \emph{Undetermined} means no baseline was found after searching, so we cannot tell. We never default to New, because a missed earlier statement would make a repeat look new. Every label needs a verified source for the response. Except for New and Undetermined, it also needs one for the baseline. For New we record where we searched. A label describes what changed. It does not claim that an AI result caused the change. Two independent coding passes labelled each row, and the authors resolved disagreements against these rules. One compound NSA advisory step (triage non-upgradable systems and add live detection of weak cryptography) was split into two rows. The 15 actions of security and infrastructure vendors were coded in a second batch, after the other 34 rows. The second batch used the same rules and the same two passes. This gives 49 rows, from 10 government bodies and 24 companies and other organizations.
+
+Table~\ref{tab:radar-counts} counts the final labels by group. Tables~\ref{tab:radar-labels} and~\ref{tab:radar-labels-companies} in Appendix~\ref{app:responses} list the 49 actions with their final labels. Overall, 21 are Restated, 14 Undetermined, 7 New and 7 Accelerated. Of the 17 government actions, 11 are Restated, 4 Undetermined, 2 Accelerated and none New. Of the 32 industry actions, 10 are Restated, 10 Undetermined, 7 New and 5 Accelerated. Of these, 17 come from platform companies (6 New, 4 Restated, 4 Undetermined, 3 Accelerated). The other 15 come from security and infrastructure vendors (6 Restated, 6 Undetermined, 2 Accelerated, 1 New). Many vendor statements restate product features announced earlier. Only 3 of the 15 vendor actions are New or Accelerated. Of these, only two carry a new date or commitment. One is Sectigo's first-quarter 2027 general availability. The other is Broadcom's commitment to the Executive Order 14412 dates, which are the order's and not Broadcom's own. The New label for Sysdig rests on advice with no measure.
+
+\begin{table}
+  \caption{Final labels of the 49 response actions by group. Platforms are the cloud, browser, certificate and AI companies; vendors are security and infrastructure vendors.}
+  \label{tab:radar-counts}
+  \begin{tabular}{lrrrr}
+    \toprule
+    Label & Government & Platforms & Vendors & All \\
+    \midrule
+    New & 0 & 6 & 1 & 7 \\
+    Accelerated & 2 & 3 & 2 & 7 \\
+    Restated & 11 & 4 & 6 & 21 \\
+    Undetermined & 4 & 4 & 6 & 14 \\
+    All & 17 & 17 & 15 & 49 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\paragraph{Agreement and resolution.}
+To check reliability, we compared the two independent passes. They gave the same label on 38 of the 49 rows and different labels on 11. The 11 were 6 of the 17 government rows, 2 of the 17 platform rows and 3 of the 15 vendor rows. Both halves of the split NSA row count as disagreements, because the passes labelled the compound unit. We resolved the 11 against the rules. Seven became Undetermined, because no verified baseline exists and so there is nothing reliable to compare against. NSA's TLS 1.3 action went here because earlier guidance was read only through summaries. NSA's live detection of weak cryptography went here because no equivalent was found, but only by web search. For ANSSI, the earlier position is known only from secondary sources. The Anthropic and OpenAI migration target and OpenAI's safeguards have no earlier position to compare. For Check Point, the earlier page behind the Restated label is not a verified source. For Fortinet, the earlier record holds no advice to pilot post-quantum IPsec and no readiness plan, so there is no like-for-like baseline. Four became Restated, because the earlier position already contained the action and the response adds no date or stronger obligation. NSA's certificate-authority action is one, since the October 2026 CNSA 2.0 FAQ already set parallel PKI and CNSA 2.0 signing~\cite{national2026c124,national2022c125}. NSA's triage of non-upgradable systems is another. For Canada, the dates and the 2025 recommendation to organizations are unchanged~\cite{canadian2025c138}. Only the audience of the dates widens. Fastly announced in April 2025 that it would roll out ML-KEM across its CDN fleet~\cite{burgess2025c639}. That earlier baseline covers only the CDN rollout, and the December page itself reports origin-side support from January 2026~\cite{thayer2026c637}. On the 38 agreed rows the final label is the shared one, except for two. The authors set those two to Undetermined. New York DFS has an earlier position known only through law-firm summaries. Meta's response is known only through an email to a news organization and gives no date. Every change made during resolution moved a label to Undetermined or Restated, never to New or Accelerated. The weak point is baseline evidence. Where an earlier position cannot be verified, we do not claim a change.
+
+\paragraph{Observations.}
+Government responses mostly repeated earlier positions. Of the 8 NSA actions, 5 are Restated, and the UK NCSC says its advice remains unchanged~\cite{whitehouse2026c102}. NSA's Accelerated action is a stronger directive to ``immediately accelerate'' with no new date~\cite{national2026c005}. NIST's is an announced revised timeline that has not been issued and carries no dates~\cite{national2026c101}. No government action carries a new date. All seven New labels are industry actions. Six come from platform companies and one from a security vendor. Four concern P-256, a standard elliptic curve used in public keys. Three of the four are certificate-authority keys in web certificates. Chrome says it intends to stop trusting such keys from 15 March 2027, and Microsoft sets 23 February 2027 for Windows~\cite{chrome2026c211,microsoft2026c218}. Five industry actions are Accelerated. Three, by platform companies, brought plans forward. Cloudflare moved from 2029 to 2027~\cite{aumasson2026c207}. Google Trust Services plans a January 2027 test endpoint~\cite{google2026c213}. Let's Encrypt is aiming for early February 2027~\cite{aas2026c216}. The other two are by vendors. Sectigo states that general availability of Quantum Ready is planned for the first quarter of 2027~\cite{hassard2026c618}. Broadcom says it is committed to deliver in time for the Executive Order 14412 dates but gives no product dates~\cite{plankers2026c644}.
+
+Stated reasons differ. Cloudflare names AI-accelerated research and the 2 December US statement~\cite{aumasson2026c207}. Its technical analysis says the lattice papers do not affect deployed ML-KEM or ML-DSA~\cite{aumasson2026c208}. Chrome's posts name neither AI nor the NSA~\cite{chrome2026c211,chrome2026c212}. Microsoft's Edge post cites the NSA advisory and not AI~\cite{pflug2026c217}. Mozilla says it understands that there has been a substantial classical advance against at least one widely deployed system, and that the nature was not disclosed to it~\cite{jackson2026c215}. We report these as the actors' own reasons. We do not claim that any change was caused by an AI result. The labels show where timelines moved, not why.
+
+\subsection{Part 3: What Should Happen Next Time?}
+\label{sec:lessons}
+This subsection asks whether each response fit the seriousness of the finding, and what a disclosure should contain so that others can judge. The recommendations are ours. The cited evidence supports them without proving them.
+
+\paragraph{Did the response match the seriousness?}
+Governments that addressed the lattice result responded as its rating suggests. For the undisclosed finding, outsiders cannot judge the fit. The lattice result rates as far from practice and, as of 1 December, only machine-checked. NIST kept its confidence in the standards~\cite{national2026c101}. The NCSC kept its timeline~\cite{whitehouse2026c102}. Restated is the most common government label. Cloudflare moved its date. It cites AI-accelerated research and the US statement~\cite{aumasson2026c207}, which the companies say refers to the undisclosed finding~\cite{anthropic2026c327}. Other responses that moved dates cite the NSA advisory or general guidance, or give no reason~\cite{aas2026c216,google2026c213,chrome2026c211}. Outsiders cannot rate the undisclosed finding on three of four questions. A reader can see what changed but cannot judge whether the change fits the finding. Distance and Assurance can change, since CIRG expects the attack to improve~\cite{cryptography2026c003}. We therefore recommend that a response state which change in the ratings would move its timeline.
+
+\paragraph{What was missing.}
+First, the 5 December finding has no published algorithm names, dates or methods. The companies say they are not publishing them~\cite{anthropic2026c206,anthropic2026c327}. The US statement names no algorithm either~\cite{office2026c004}. Recipients such as the New York regulator~\cite{new2026c108} therefore cannot assess the finding for their systems. Second, as of 1 December no independent human check of the machine-checked lattice proofs had been reported~\cite{martin2026c323}. Third, the disclosure was contested. Several CIRG members received the results on 16 November~\cite{cryptography2026c003}. The CRYSTALS team says Anthropic did not contact it directly~\cite{crystals2026c312}. Bernstein, Maxwell and Aaronson criticise the staged release~\cite{bernstein2026c314,aaronson2026c316}. Schmieg's reply in that thread, however, addresses the technical result~\cite{bernstein2026c314}.
+
+\paragraph{What a disclosure should contain.}
+So that a finding can be rated on all four questions, we recommend that a disclosure:
+\begin{enumerate}
+  \item name the affected algorithm, scheme or system class, or say why it cannot be named, so that Real-world target can be answered;
+  \item state what the attacker needs, and give the cost at real parameter sizes together with whether it is derived or only illustrative, as the CIRG floor was~\cite{cryptography2026c003};
+  \item state what has been run (a challenge instance, a reduced-round variant, or nothing), as the HAWK-256 recovery and the AES component tests were~\cite{straznickas2026c303,nasrndc304};
+  \item state who has checked what, separating independent human checks from machine checks and saying what each check covers;
+  \item give the dates of discovery, private sharing and publication, and who received it;
+  \item say which standards or deployments are not affected, and list the previous public commitments that the response changes, so that Response can be labelled against a baseline.
+\end{enumerate}
+
+\subsection{Limitations}
+\label{sec:limits}
+This subsection states what the ratings and labels can and cannot support. An automated coder did the coding in two passes. The authors resolved disagreements and weakly sourced rows. Labels may still contain coder error. Baselines depend on the public pages we found. An earlier position that we missed would change a label. This is why 14 of the 49 rows are reported as Undetermined and never as New. Vendor labels rest on each company's own pages, which are often marketing in tone. A label such as Restated therefore means that an earlier page already contained the action. It does not mean that the product works as described. Ratings use public sources only, as of 9 December 2026. Several cells are unknown because the sources are silent. A rating may change as new checks appear. The labels describe what changed, not why. We do not claim that any AI result caused any response.

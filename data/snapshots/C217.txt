@@ -1,0 +1,142 @@
+URL: https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/
+ 
+ Post-quantum certificate changes coming to Microsoft Edge - Microsoft Edge Blog
+ Skip to main content
+ Windows Blogs 
+ Windows Experience
+ Devices
+ Windows Developer
+ Microsoft Edge
+ Windows Insider
+ Microsoft 365
+ Microsoft 365
+ Azure
+ Copilot
+ Windows
+ Surface
+ XBOX
+ Deals
+ Small Business
+ Support
+ Windows Apps
+ Outlook
+ OneDrive
+ Microsoft Teams
+ OneNote
+ Microsoft Edge
+ Moving from Skype to Teams
+ Computers
+ Shop XBOX
+ Accessories
+ VR & mixed reality
+ Certified Refurbished
+ Trade-in for cash
+ XBOX Game Pass Ultimate
+ PC Game Pass
+ XBOX games
+ PC games
+ Microsoft AI
+ Microsoft Security
+ Dynamics 365
+ Microsoft 365 for business
+ Microsoft Power Platform
+ Windows 365
+ Small Business
+ Digital Sovereignty
+ Azure
+ Microsoft Developer
+ Microsoft Learn
+ Support for AI marketplace apps
+ Microsoft Tech Community
+ Microsoft Marketplace
+ Software companies
+ Visual Studio
+ Microsoft Rewards
+ Free downloads & security
+ Education
+ Gift cards
+ Licensing
+ Unlocked stories
+ View Sitemap
+ / Microsoft Edge Blog
+ Share on Facebook
+Share on X
+Share on LinkedIn
+Share on Threads
+Subscribe to RSS
+ Post-quantum certificate changes coming to Microsoft Edge
+ Written By
+ Kyle Pflug
+ published
+ December 4, 2026
+Recent developments, including the U.S. National Security Agency’s December 2 advisory, make it clear that moving the web to post-quantum cryptography (PQC) has become more urgent. To protect our customers and their data, we’re accelerating the PQC timeline for Microsoft Edge.
+By March 15, 2027, Edge plans to stop trusting ECDSA P-256 (secp256r1) keys in certification authority (CA) certificates. Edge is also working towards supporting Merkle Tree Certificates for post-quantum authentication in early 2027. These changes also apply to apps using Microsoft WebView2.
+Certificates that chain to an ECDSA P-256 CA
+By March 15, 2027, Edge will stop trusting any site certificate that chains to a CA with an ECDSA P-256 key. Visitors to the site will see a full-page warning.
+To remain trusted, the site needs a replacement certificate whose chain has no ECDSA P-256 CA keys. We recommend sites choose a CA that complies with CNSA 1.0.
+Site owners should check the key of CA certificates in your site’s chain, including the root. If any of them uses ECDSA P-256, ask your hosting provider or CA for a new certificate and deploy it before March 15, 2027. We also strongly recommend these changes to your server:
+Move the key in your site’s own certificate off ECDSA P-256.
+Turn on hybrid ML-KEM key agreement with X25519MLKEM768 now, to further protect against attackers who record traffic now to decrypt later.
+Post-quantum authentication with Merkle Tree Certificates
+Hybrid key agreement protects the confidentiality of a connection. A full move to post-quantum cryptography on the web also requires post-quantum authentication through Merkle Tree Certificates (MTCs). We’re working with the Microsoft Trusted Root Program and CAs so that MTCs are available in Edge in early 2027.
+Questions and feedback
+We will share updates in early 2027 via release notes and M365 Message center. To report a problem with how Edge handles a certificate, select Settings and more > Help and feedback > Send feedback.
+The Microsoft Trusted Root Program defines the root store that Edge uses to verify HTTPS certificates. CAs can find the details in the December 4 TRP announcements on GitHub. CAs with questions about these changes can email the Microsoft Trusted Root Program at [email protected].
+ Surface Laptop Ultra 
+ Surface Pro 
+ Surface Laptop 
+ Surface RTX Spark Dev Box 
+ Explore Copilot 
+ Explore Microsoft products 
+ Windows 11 apps 
+ Account profile 
+ Download Center 
+ Microsoft Store support 
+ Returns 
+ Order tracking 
+ Certified Refurbished 
+ Why buy from Microsoft Store 
+ Flexible Payments 
+ Microsoft in education 
+ Devices for education 
+ Microsoft Teams for Education 
+ Microsoft 365 Education 
+ How to buy for your school 
+ Educator training and development 
+ Deals for students and parents 
+ AI for education 
+ Microsoft AI 
+ Microsoft Security 
+ Dynamics 365 
+ Microsoft 365 
+ Microsoft Power Platform 
+ Microsoft Teams 
+ Microsoft Copilot 
+ Small Business 
+ Azure 
+ Microsoft Developer 
+ Microsoft Learn 
+ Support for AI marketplace apps 
+ Microsoft Tech Community 
+ Microsoft Marketplace 
+ Software companies 
+ Visual Studio 
+ Careers 
+ About Microsoft 
+ Company news 
+ Privacy at Microsoft 
+ Investors 
+ Diversity and inclusion 
+ Accessibility 
+ Sustainability 
+ Your Privacy Choices
+ Consumer Health Privacy
+ Sitemap
+ Contact Microsoft
+ Privacy 
+ Manage cookies
+ Terms of use
+ Trademarks
+ Safety & eco
+ Recycling
+ About our ads

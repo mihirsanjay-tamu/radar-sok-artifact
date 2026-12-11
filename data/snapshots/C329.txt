@@ -1,0 +1,174 @@
+Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness
+News
+Featured
+Latest
+Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach
+Hackers flood GitHub with fake Windows apps to spread infostealers
+HashiCorp GitHub breach exposes keys used to publish software
+TeamViewer urges customers to patch max severity RCE chain
+HashiCorp confirms Terraform cloud breach, suspends services
+Bare metal host Latitude.sh breach led to customer server hacks
+ClickFix attacks install OpenCode AI agent to steal victim’s data
+Learn to automate real work with this Claude course for $14.97
+Tutorials
+Latest
+Popular
+How to access the Dark Web using the Tor Browser
+How to enable Kernel-mode Hardware-enforced Stack Protection in Windows 11
+How to use the Windows Registry Editor
+How to backup and restore the Windows Registry
+How to start Windows in Safe Mode
+How to remove a Trojan, Virus, Worm, or other Malware
+How to show hidden files in Windows 7
+How to see hidden files in Windows
+Webinars
+Downloads
+Latest
+Most Downloaded
+Qualys BrowserCheck
+STOPDecrypter
+AuroraDecrypter
+FilesLockerDecrypter
+AdwCleaner
+ComboFix
+RKill
+Junkware Removal Tool
+Deals
+Categories
+eLearning
+IT Certification Courses
+Gear + Gadgets
+Security
+VPNs
+Popular
+Best VPNs
+How to change IP address
+Access the dark web safely
+Best VPN for YouTube
+Forums
+More
+Virus Removal Guides
+Startup Database
+Uninstall Database
+Glossary
+Send us a Tip!
+Welcome Guide
+Home
+News
+Security
+Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness
+Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness
+By Lawrence Abrams
+December 8, 2026
+05:56 PM
+0
+Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC).
+The restrictions come after Anthropic and OpenAI announced they independently discovered mathematical weaknesses in cryptography used to secure the internet while testing unreleased AI models.
+In an announcement published today, Anthropic said it is prohibiting users from developing new or improved attacks against widely used cryptography or solving the underlying mathematical problems that secure it.
+The new safeguards are already active in Claude Opus 5.5, Fable 5.2, and Mythos 5.2, and apply to all customers, including security researchers participating in Anthropic's Cyber Verification Program.
+The restrictions cover attacks against existing cryptographic algorithms, their post-quantum replacements, and secure communications protocols.
+However, Anthropic says the safeguards are not intended to prevent users from identifying vulnerabilities in cryptographic implementations, fixing insecure configurations, or adding encryption to applications.
+The company says that the restrictions may mistakenly block legitimate mathematical and cryptographic research but estimates that fewer than 0.006% of Claude Opus sessions will be impacted.
+AI models reportedly discover ECC weakness
+Last week, the National Security Agency (NSA) urged owners, operators, and vendors of national security systems to accelerate their transition to post-quantum cryptography after learning about recent discoveries affecting the security of existing cryptographic systems.
+In a joint statement on Saturday, OpenAI and Anthropic confirmed that they had independently discovered weaknesses in cryptography while testing unreleased AI models.
+The companies explained that the discoveries concern weaknesses in the underlying mathematics rather than vulnerabilities in software implementing cryptographic algorithms.
+While neither company disclosed the affected algorithms, The New York Times reported on Monday that the discoveries involve a mathematical attack against elliptic curve cryptography (ECC).
+According to the report, Anthropic first discovered the weakness in October, with OpenAI largely replicating the findings in November.
+ECC is a widely used form of cryptography that helps secure web browsing, encrypted messaging, banking transactions, and cryptocurrencies. The technology relies on mathematical problems that are relatively easy for computers to perform in one direction but very difficult to reverse.
+This allows computers to generate a pair of cryptographic keys, one public and one private, that can be used to secure communications and verify digital signatures.
+While the public key can be shared with anyone, the private key must remain secret, as it is used to protect sensitive information.
+ECC's security has historically relied on the fact that calculating the private key from the public key requires tremendous computing power.
+However, if researchers discover mathematical weaknesses that make this process significantly easier, attackers could potentially recover private keys, decrypt protected communications, impersonate websites, or forge digital signatures.
+Quantum computers strong enough to break widely used cryptography have long been expected to be years away, giving organizations time to migrate to post-quantum cryptography.
+However, AI models have demonstrated a growing ability to solve complex mathematical problems and uncover previously unknown weaknesses in cryptography, potentially leaving organizations with less time to migrate to more secure cryptography.
+Sources told The New York Times that exploiting the newly discovered weakness in ECC does not require a quantum computer.
+The NSA has also warned that attackers are already collecting encrypted information in hopes of decrypting it once the necessary weaknesses are discovered, a technique known as "Harvest Now, Decrypt Later" (HNDL).
+While this strategy has long been associated with the development of quantum computers, advances in AI-assisted cryptanalysis could potentially allow adversaries to decrypt previously collected information sooner than expected.
+However, one source told The New York Times that the weakness appears to affect only a weaker variant of ECC. The specific elliptic curve affected, the severity of the weakness, and the computing resources required to exploit it remain undisclosed.
+The reported discovery may also explain why Google suddenly announced last week that Chrome will stop trusting certificate authorities using ECDSA P-256 keys starting March 15, 2027.
+P-256 is one of several standardized elliptic curves used in ECC, with alternatives such as P-384 offering higher security against known conventional attacks.
+In addition to the upcoming restrictions on certificate authorities, Google urged website operators using ECDSA P-256 keys to migrate to alternatives.
+While Google is specifically targeting P-256, neither Google nor the AI companies have confirmed that P-256 is affected by the newly discovered weakness.
+Microsoft also called for new AI safety regulations today, including restrictions on private parties deploying AI applications designed to break encryption.
+Despite the growing concerns, the U.S. government has said there is no immediate widespread threat to cryptography currently in use.
+OpenAI and Anthropic have also said their discoveries do not affect the post-quantum cryptographic standards developed by NIST and that they are strengthening safeguards to prevent their AI models from developing new attacks against widely used cryptography.
+3,000 AI builds later, ask us anything
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question
+Related Articles:
+Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings
+Anthropic, OpenAI confirm flaws in cryptography securing the internet
+Anthropic cryptography disclosure draws backlash after RSA panic
+Mozilla, Google, Apple block compromised eMudhra CA certificates
+Cryptography
+ECC
+Elliptic Curve Cryptography
+Encryption
+P-256
+Lawrence Abrams
+Lawrence Abrams is the owner and Editor in Chief of BleepingComputer.com. Lawrence's area of expertise includes Windows, malware removal, and computer forensics. Lawrence Abrams is a co-author of the Winternals Defragmentation, Recovery, and Administration Field Guide and the technical editor for Rootkits for Dummies.
+Previous Article
+Next Article
+Post a Comment Community Rules
+You need to login in order to post a comment
+Not a member yet? Register Now
+You may also like:
+Popular Stories
+Principal Financial Group hit by cyberattack, takes systems offline
+Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days
+Microsoft warns of Exchange Server zero-day exploited in attacks
+Sponsor Posts
+Overdue a password health-check? Audit your Active Directory for free
+Join the 2026 Onion Intelligence Awards. Come for the levity. Leave the tomatoes at home.
+Breaking CVEs, attacker AI, real tradecraft. Join Huntress experts live monthly. No pitches, just hacks.
+The SharePoint zero-day caught MSPs without a patch. Here's what should already be running.
+Hacking can start with a prompt. See how Norton Safe AI checks supported agents’ actions before they run.
+CTM360’s FameBait report tracks 36,000+ scam URLs and shows how ads impersonating MrBeast, Jake Paul, and Post Malone promoted casino web apps
+Follow us:
+Main Sections
+News
+Webinars
+VPN Buyer Guides
+SysAdmin Software Guides
+Downloads
+Virus Removal Guides
+Tutorials
+Startup Database
+Uninstall Database
+Glossary
+Community
+Forums
+Forum Rules
+Chat
+Useful Resources
+Welcome Guide
+Sitemap
+Company
+About BleepingComputer
+Contact Us
+Send us a Tip!
+Advertising
+Write for BleepingComputer
+Social & Feeds
+Changelog
+Terms of Use - Privacy Policy - Ethics Statement - Affiliate Disclosure
+Copyright @ 2003 - 2026 Bleeping Computer® LLC - All Rights Reserved
+Login
+Username
+Password
+Remember Me
+Sign in anonymously
+Sign in with Twitter
+Not a member yet? Register Now
+Reporter
+Help us understand the problem. What is going on with this comment?
+Spam
+Abusive or Harmful
+Inappropriate content
+Strong language
+Other
+Read our posting guidelinese to learn what content is prohibited.
+Submitting...
+SUBMIT

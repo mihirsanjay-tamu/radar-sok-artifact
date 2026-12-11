@@ -1,0 +1,142 @@
+[[C403b]]
+META
+citation_title = On Lattices, Learning with Errors, Random Linear Codes, and Cryptography
+citation_author = Regev, Oded
+citation_date = 2024/01/08
+citation_online_date = 2024/01/08
+citation_pdf_url = https://arxiv.org/pdf/2401.03703
+citation_arxiv_id = 2401.03703
+citation_abstract = Our main result is a reduction from worst-case lattice problems such as GapSVP and SIVP to a certain learning problem. This learning problem is a natural extension of the `learning from parity with error' problem to higher moduli. It can also be viewed as the problem of decoding from a random linear
+TEXT
+ 
+ [2401.03703] On Lattices, Learning with Errors, Random Linear Codes, and Cryptography 
+ Skip to main content 
+ Search 
+ Submit 
+ Donate 
+ Log in 
+ Search arXiv 
+ Press Enter to search · Advanced search 
+--> 
+ Computer Science > Cryptography and Security
+ arXiv:2401.03703 (cs)
+ [Submitted on 8 Jan 2024]
+ Title: On Lattices, Learning with Errors, Random Linear Codes, and Cryptography
+ Authors: Oded Regev 
+ View a PDF of the paper titled On Lattices, Learning with Errors, Random Linear Codes, and Cryptography, by Oded Regev
+ View PDF 
+ HTML (experimental) 
+ Abstract: Our main result is a reduction from worst-case lattice problems such as GapSVP and SIVP to a certain learning problem. This learning problem is a natural extension of the `learning from parity with error' problem to higher moduli. It can also be viewed as the problem of decoding from a random linear code. This, we believe, gives a strong indication that these problems are hard. Our reduction, however, is quantum. Hence, an efficient solution to the learning problem implies a quantum algorithm for GapSVP and SIVP. A main open question is whether this reduction can be made classical (i.e., non-quantum).
+We also present a (classical) public-key cryptosystem whose security is based on the hardness of the learning problem. By the main result, its security is also based on the worst-case quantum hardness of GapSVP and SIVP. The new cryptosystem is much more efficient than previous lattice-based cryptosystems: the public key is of size $\tilde{O}(n^2)$ and encrypting a message increases its size by a factor of $\tilde{O}(n)$ (in previous cryptosystems these values are $\tilde{O}(n^4)$ and $\tilde{O}(n^2)$, respectively). In fact, under the assumption that all parties share a random bit string of length $\tilde{O}(n^2)$, the size of the public key can be reduced to $\tilde{O}(n)$.
+ Comments: 
+ Identical to the version posted in 2009, apart from fixing a bug in the proof of Claim 3.13 
+ Subjects: 
+ Cryptography and Security (cs.CR) ; Computational Complexity (cs.CC); Quantum Physics (quant-ph) 
+ Cite as: 
+ arXiv:2401.03703 [cs.CR] 
+ (or 
+ arXiv:2401.03703v1 [cs.CR] for this version)
+ https://doi.org/10.48550/arXiv.2401.03703 
+ Focus to learn more 
+ arXiv-issued DOI via DataCite
+ Journal reference: 
+ Journal of the ACM, Volume 56, Issue 6, Article 34 (2009) 
+ Submission history
+ From: Oded Regev [ view email ] 
+ [v1] 
+ Mon, 8 Jan 2024 07:14:54 UTC (326 KB)
+ Full-text links: 
+ Access Paper:
+View a PDF of the paper titled On Lattices, Learning with Errors, Random Linear Codes, and Cryptography, by Oded Regev
+ View PDF 
+ HTML (experimental) 
+ TeX Source
+ view license 
+ Additional Features
+ Audio Summary 
+ Current browse context:
+ cs.CR
+ < prev 
+ | 
+ next > 
+ new 
+ | 
+ recent 
+ | 2024-01 
+ Change to browse by:
+ cs 
+ cs.CC 
+ quant-ph 
+ References & Citations
+ INSPIRE HEP 
+ SciX 
+ Google Scholar 
+ Semantic Scholar 
+ export BibTeX citation 
+ Loading... 
+ BibTeX formatted citation
+ × 
+ loading... 
+ Data provided by: 
+ Bookmark
+ Bibliographic Tools 
+ Bibliographic and Citation Tools
+ Bibliographic Explorer Toggle 
+ Bibliographic Explorer ( What is the Explorer? ) 
+ Connected Papers Toggle 
+ Connected Papers ( What is Connected Papers? ) 
+ Litmaps Toggle 
+ Litmaps ( What is Litmaps? ) 
+ scite.ai Toggle 
+ scite Smart Citations ( What are Smart Citations? ) 
+ Code, Data, Media 
+ Code, Data and Media Associated with this Article
+ alphaXiv Toggle 
+ alphaXiv ( What is alphaXiv? ) 
+ Links to Code Toggle 
+ CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) 
+ DagsHub Toggle 
+ DagsHub ( What is DagsHub? ) 
+ GotitPub Toggle 
+ Gotit.pub ( What is GotitPub? ) 
+ Huggingface Toggle 
+ Hugging Face ( What is Huggingface? ) 
+ ScienceCast Toggle 
+ ScienceCast ( What is ScienceCast? ) 
+ Demos 
+ Demos
+ Replicate Toggle 
+ Replicate ( What is Replicate? ) 
+ Spaces Toggle 
+ Hugging Face Spaces ( What is Spaces? ) 
+ Spaces Toggle 
+ TXYZ.AI ( What is TXYZ.AI? ) 
+ Related Papers 
+ Recommenders and Search Tools
+ Link to Influence Flower 
+ Influence Flower ( What are Influence Flowers? ) 
+ Core recommender toggle 
+ CORE Recommender ( What is CORE? ) 
+ Author 
+ Venue 
+ Institution 
+ Topic 
+ About arXivLabs
+ arXivLabs: experimental projects with community collaborators
+ arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+ Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+ Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .
+ Which authors of this paper are endorsers? |
+ Disable MathJax ( What is MathJax? )
+ We gratefully acknowledge support from our major funders ,
+ member institutions , ,
+ and all contributors.
+ About · 
+ Help · 
+ Contact · 
+ Subscribe · 
+ Copyright · 
+ Privacy · 
+ Accessibility · 
+ Operational Status (opens in new tab) 
+ 

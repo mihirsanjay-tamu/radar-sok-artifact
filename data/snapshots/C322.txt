@@ -1,0 +1,122 @@
+[2612.00760] Post-AI Cryptography: Is Cryptographic Security Ready for AI-Driven Cryptanalysis?
+Skip to main content
+Search
+Submit
+Donate
+Log in
+Search arXiv
+Press Enter to search · Advanced search
+Computer Science > Cryptography and Security
+arXiv:2612.00760 (cs)
+[Submitted on 1 Dec 2026]
+Title:Post-AI Cryptography: Is Cryptographic Security Ready for AI-Driven Cryptanalysis?
+Authors:Ali Mohammadi Ruzbahani, Abbas Yazdinejad, Hadis Karimipour
+View a PDF of the paper titled Post-AI Cryptography: Is Cryptographic Security Ready for AI-Driven Cryptanalysis?, by Ali Mohammadi Ruzbahani and Abbas Yazdinejad and Hadis Karimipour
+View PDF
+HTML (experimental)
+Abstract:Advances in artificial intelligence affect both the cost of cryptanalytic attacks and the process of discovering them. In 2026, research with frontier language models led to the withdrawal of a lattice signature candidate from the NIST process, improved an attack on seven-round AES-128, and produced quasi-polynomial quantum algorithms for small-rank module lattices over power-of-two cyclotomic rings. None of them threatens a deployed standard, yet together they show that security parameters are calibrated against the best known attacks while the rate at which better attacks are found is no longer constant. We propose Post-AI Cryptography, a research paradigm for the design, evaluation, and lifecycle management of cryptographic systems under adversaries that use AI to discover, optimize, and operationalize cryptanalytic methods, built around three concepts. The cryptanalytic discovery gap, measured in bits, separates the best known attack from the best possible one; certifying a bound on it that implies superpolynomial key-recovery hardness would separate P from NP. The confidence premium, a difference of probabilities, is the protection owed only to attacks not yet found; any discovery mechanism that is complete in the limit erodes it, while residual risk stays capped by the defender's uncertainty about true hardness. The discovery-aware security level states in bits what holds over a protection horizon when AI may speed up discovery, enlarge individual improvements, or open new lines of attack, with tail bounds and a sensitivity analysis based on historical jumps. We also formalize an AI-augmented adversary, derive five design principles, and outline a research agenda.
+Subjects:
+Cryptography and Security (cs.CR); Artificial Intelligence (cs.AI)
+Cite as:
+arXiv:2612.00760 [cs.CR]
+(or
+arXiv:2612.00760v1 [cs.CR] for this version)
+https://doi.org/10.48550/arXiv.2612.00760
+Focus to learn more
+arXiv-issued DOI via DataCite (pending registration)
+Submission history
+From: Ali Mohammadi Ruzbahani [view email]
+[v1]
+Tue, 1 Dec 2026 02:29:36 UTC (160 KB)
+Full-text links:
+Access Paper:
+View a PDF of the paper titled Post-AI Cryptography: Is Cryptographic Security Ready for AI-Driven Cryptanalysis?, by Ali Mohammadi Ruzbahani and Abbas Yazdinejad and Hadis Karimipour
+View PDF
+HTML (experimental)
+TeX Source
+view license
+Additional Features
+Audio Summary
+Current browse context:
+cs.CR
+< prev
+|
+next >
+new
+|
+recent
+| 2026-12
+Change to browse by:
+cs
+cs.AI
+References & Citations
+SciX
+Google Scholar
+Semantic Scholar
+export BibTeX citation
+Loading...
+BibTeX formatted citation
+×
+loading...
+Data provided by:
+Bookmark
+Bibliographic Tools
+Bibliographic and Citation Tools
+Bibliographic Explorer Toggle
+Bibliographic Explorer (What is the Explorer?)
+Connected Papers Toggle
+Connected Papers (What is Connected Papers?)
+Litmaps Toggle
+Litmaps (What is Litmaps?)
+scite.ai Toggle
+scite Smart Citations (What are Smart Citations?)
+Code, Data, Media
+Code, Data and Media Associated with this Article
+alphaXiv Toggle
+alphaXiv (What is alphaXiv?)
+Links to Code Toggle
+CatalyzeX Code Finder for Papers (What is CatalyzeX?)
+DagsHub Toggle
+DagsHub (What is DagsHub?)
+GotitPub Toggle
+Gotit.pub (What is GotitPub?)
+Huggingface Toggle
+Hugging Face (What is Huggingface?)
+ScienceCast Toggle
+ScienceCast (What is ScienceCast?)
+Demos
+Demos
+Replicate Toggle
+Replicate (What is Replicate?)
+Spaces Toggle
+Hugging Face Spaces (What is Spaces?)
+Spaces Toggle
+TXYZ.AI (What is TXYZ.AI?)
+Related Papers
+Recommenders and Search Tools
+Link to Influence Flower
+Influence Flower (What are Influence Flowers?)
+Core recommender toggle
+CORE Recommender (What is CORE?)
+Author
+Venue
+Institution
+Topic
+About arXivLabs
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.
+Which authors of this paper are endorsers? |
+Disable MathJax (What is MathJax?)
+We gratefully acknowledge support from our major funders,
+member institutions, ,
+and all contributors.
+About ·
+Help ·
+Contact ·
+Subscribe ·
+Copyright ·
+Privacy ·
+Accessibility ·
+Operational Status (opens in new tab)

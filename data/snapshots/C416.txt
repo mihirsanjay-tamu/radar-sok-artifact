@@ -1,0 +1,132 @@
+[[C416]]
+META
+citation_title = How to factor 2048 bit RSA integers with less than a million noisy qubits
+citation_author = Gidney, Craig
+citation_date = 2025/05/21
+citation_online_date = 2025/05/21
+citation_pdf_url = https://arxiv.org/pdf/2505.15917
+citation_arxiv_id = 2505.15917
+citation_abstract = Planning the transition to quantum-safe cryptosystems requires understanding the cost of quantum attacks on vulnerable cryptosystems. In Gidney+Eker{\aa} 2019, I co-published an estimate stating that 2048 bit RSA integers could be factored in eight hours by a quantum computer with 20 million noisy q
+TEXT
+ 
+ [2505.15917] How to factor 2048 bit RSA integers with less than a million noisy qubits 
+ Skip to main content 
+ Search 
+ Submit 
+ Donate 
+ Log in 
+ Search arXiv 
+ Press Enter to search · Advanced search 
+--> 
+ Quantum Physics
+ arXiv:2505.15917 (quant-ph)
+ [Submitted on 21 May 2025]
+ Title: How to factor 2048 bit RSA integers with less than a million noisy qubits
+ Authors: Craig Gidney 
+ View a PDF of the paper titled How to factor 2048 bit RSA integers with less than a million noisy qubits, by Craig Gidney
+ View PDF 
+ HTML (experimental) 
+ Abstract: Planning the transition to quantum-safe cryptosystems requires understanding the cost of quantum attacks on vulnerable cryptosystems. In Gidney+Ekerå 2019, I co-published an estimate stating that 2048 bit RSA integers could be factored in eight hours by a quantum computer with 20 million noisy qubits. In this paper, I substantially reduce the number of qubits required. I estimate that a 2048 bit RSA integer could be factored in less than a week by a quantum computer with less than a million noisy qubits. I make the same assumptions as in 2019: a square grid of qubits with nearest neighbor connections, a uniform gate error rate of $0.1\%$, a surface code cycle time of 1 microsecond, and a control system reaction time of $10$ microseconds.
+The qubit count reduction comes mainly from using approximate residue arithmetic (Chevignard+Fouque+Schrottenloher 2024), from storing idle logical qubits with yoked surface codes (Gidney+Newman+Brooks+Jones 2023), and from allocating less space to magic state distillation by using magic state cultivation (Gidney+Shutty+Jones 2024). The longer runtime is mainly due to performing more Toffoli gates and using fewer magic state factories compared to Gidney+Ekerå 2019. That said, I reduce the Toffoli count by over 100x compared to Chevignard+Fouque+Schrottenloher 2024.
+ Subjects: 
+ Quantum Physics (quant-ph) 
+ Cite as: 
+ arXiv:2505.15917 [quant-ph] 
+ (or 
+ arXiv:2505.15917v1 [quant-ph] for this version)
+ https://doi.org/10.48550/arXiv.2505.15917 
+ Focus to learn more 
+ arXiv-issued DOI via DataCite
+ Submission history
+ From: Craig Gidney [ view email ] 
+ [v1] 
+ Wed, 21 May 2025 18:11:44 UTC (5,580 KB)
+ Full-text links: 
+ Access Paper:
+View a PDF of the paper titled How to factor 2048 bit RSA integers with less than a million noisy qubits, by Craig Gidney
+ View PDF 
+ HTML (experimental) 
+ TeX Source
+ view license 
+ Current browse context:
+ quant-ph
+ < prev 
+ | 
+ next > 
+ new 
+ | 
+ recent 
+ | 2025-05 
+ References & Citations
+ INSPIRE HEP 
+ SciX 
+ Google Scholar 
+ Semantic Scholar 
+ export BibTeX citation 
+ Loading... 
+ BibTeX formatted citation
+ × 
+ loading... 
+ Data provided by: 
+ Bookmark
+ Bibliographic Tools 
+ Bibliographic and Citation Tools
+ Bibliographic Explorer Toggle 
+ Bibliographic Explorer ( What is the Explorer? ) 
+ Connected Papers Toggle 
+ Connected Papers ( What is Connected Papers? ) 
+ Litmaps Toggle 
+ Litmaps ( What is Litmaps? ) 
+ scite.ai Toggle 
+ scite Smart Citations ( What are Smart Citations? ) 
+ Code, Data, Media 
+ Code, Data and Media Associated with this Article
+ alphaXiv Toggle 
+ alphaXiv ( What is alphaXiv? ) 
+ Links to Code Toggle 
+ CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) 
+ DagsHub Toggle 
+ DagsHub ( What is DagsHub? ) 
+ GotitPub Toggle 
+ Gotit.pub ( What is GotitPub? ) 
+ Huggingface Toggle 
+ Hugging Face ( What is Huggingface? ) 
+ ScienceCast Toggle 
+ ScienceCast ( What is ScienceCast? ) 
+ Demos 
+ Demos
+ Replicate Toggle 
+ Replicate ( What is Replicate? ) 
+ Spaces Toggle 
+ Hugging Face Spaces ( What is Spaces? ) 
+ Spaces Toggle 
+ TXYZ.AI ( What is TXYZ.AI? ) 
+ Related Papers 
+ Recommenders and Search Tools
+ Link to Influence Flower 
+ Influence Flower ( What are Influence Flowers? ) 
+ Core recommender toggle 
+ CORE Recommender ( What is CORE? ) 
+ Author 
+ Venue 
+ Institution 
+ Topic 
+ About arXivLabs
+ arXivLabs: experimental projects with community collaborators
+ arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+ Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+ Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .
+ Which authors of this paper are endorsers? |
+ Disable MathJax ( What is MathJax? )
+ We gratefully acknowledge support from our major funders ,
+ member institutions , ,
+ and all contributors.
+ About · 
+ Help · 
+ Contact · 
+ Subscribe · 
+ Copyright · 
+ Privacy · 
+ Accessibility · 
+ Operational Status (opens in new tab) 
+ 

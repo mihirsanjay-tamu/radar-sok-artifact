@@ -1,0 +1,170 @@
+SOURCE: https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261012_Leitlinie-PQC.html
+RETRIEVED: 2026-12-09 by hunter-gov
+---
+
+ BSI - Presse - Umstellung auf Post-Quanten-Kryptografie: Leitlinie zur nationalen Umsetzung der EU-Roadmap veröffentlicht
+Navigation und Service
+ Springe direkt zu:
+Inhalt
+Hauptmenü
+Suche
+Menü
+Menü
+Servicemenü
+Servicemenue
+ Kontakt
+ English
+ Gebärdensprache
+ Leichte Sprache
+ Nutzungsbedingungen
+ Login
+Hauptmenü
+ Das BSI
+ Das BSI
+ Cybernation Deutschland
+ Auftrag
+ Organisation und Aufbau
+ Leitbild
+ Zeitstrahl
+ BSI Standorte
+ Umwelterklärung
+ Themen
+ Alle Themen
+ Staat und Verwaltung
+Unsere Top-Themen
+ Nationales IT-Lagezentrum
+ CERT-Bund
+ Zusammenarbeit mit Bund und Ländern
+ Sicherheitsberatung
+ Mindeststandards Bund
+ Alle Themen
+ Unternehmen und Organisationen
+Unsere Top-Themen
+ Cyber Resilience Act
+ Grundschutz in der Informationssicherheit
+ Threat Intelligence
+ IT-Sicherheitskennzeichen
+ Zertifzierung, Kennzeichnung und Anerkennung
+ Alle Themen
+ Verbraucherinnen und Verbraucher
+Unsere Top-Themen
+ Sicherheit beim Onlineshopping
+ Online-Account absichern
+ Bedrohungen durch Cyber-Kriminelle
+ E-Mail, Social Media, Messenger und Co.
+ Smart Metering & Ladeinfrastruktur
+ Alle Themen
+ Regulierte Wirtschaft
+Unsere Top-Themen
+ NIS-2-regulierte Unternehmen
+ Kritische Infrastrukturen (KRITIS)
+ KRITIS-FAQ
+ Alle Themen
+ IT-Sicherheitsvorfall
+ IT-Sicherheitsvorfall
+ Verbraucherinnen und Verbraucher
+ Unternehmen
+ Kritische Infrastrukturen und meldepflichtige Unternehmen
+ CVD-Richtlinie des BSI
+ Karriere
+ Karriere
+ Willkommen im #TeamBSI
+ Warum BSI?
+ Arbeiten im BSI
+ Einstieg
+ FAQ
+ Stellenangebote
+ Termine
+ Kontakt Personalgewinnung
+ Service
+ Service
+ Presse
+ Mediathek
+ Publikationen
+ Newsletter und Social Media
+ Veranstaltungen
+ Vergaben an Externe
+ Die E-Rechnung im BSI
+ Kosten für Leistungen des BSI
+ Kontakt
+ Fragen & Antworten
+ BSI-Portal
+ <abbr title="Bundesamt für Sicherheit in der Informationstechnik">BSI</abbr>-Portal
+ SucheOeffnen
+Suche
+ Suche 
+ Häufig gesucht
+ Regulierung nach NIS-2 
+ Gefährdungen durch Ransomware
+ Zertifizierung Produkte & Personen (FAQ)
+ Zertifizierung Common Criteria
+ Elektronische Identitäten
+ Digitaler Verbraucherschutz
+ Technische Richtlinien
+ Kritische Infrastrukturen
+ Künstliche Intelligenz
+Sie sind hier:
+ Zur Startseite
+ Service
+ Presse
+Umstellung auf Post-Quanten-Kryptografie: Leitlinie zur nationalen Umsetzung der EU-Roadmap veröffentlicht
+Umstellung auf Post-Quanten-Kryptografie: Leitlinie zur nationalen Umsetzung der EU-Roadmap veröffentlicht
+ Ort Bonn
+ Datum 12.10.2026
+ Quelle: © peshkov / Fotolia.com
+Quantencomputer stellen eine immer realer werdende Bedrohung für die Sicherheit von kryptografischen Verfahren und damit für die Cybersicherheit an sich dar. Das Bundesministerium des Innern (BMI), das Bundesministerium für Digitales und Staatsmodernisierung (BMDS) und das Bundesamt für Sicherheit in der Informationstechnik (BSI) veröffentlichen nun gemeinsam die Leitlinie zur Umsetzung der EU-Roadmap zu Post-Quanten-Kryptografie für Deutschland. Sie geht zurück auf eine Initiative der EU-Mitgliedsstaaten, die Empfehlungen für eine EU-weit koordinierte Umstellung auf quantensichere Kryptografie, sogenannte Post-Quanten-Kryptografie (PQC), vorgelegt hatten.
+Ziele der Leitlinie
+Die nationale Leitlinie richtet sich insbesondere an Bundes-, Landes- und Kommunalverwaltungen sowie an Organisationen und Unternehmen, darunter Betreiber kritischer Infrastrukturen. Sie gibt strukturierte Empfehlungen für den Übergang zu quantensicherer Kryptografie und bestätigt die Zeitpläne der europäischen Roadmap: Anwendungsfälle mit hohem Risiko sollten so früh wie möglich auf quantensichere Verfahren umgestellt werden; für diese Systeme soll die Migration spätestens bis Ende 2030 abgeschlossen sein. Bis 2035 sollte die gesamte Umstellung weitgehend abgeschlossen sein.
+Die in der nationalen Leitlinie empfohlenen Maßnahmen umfassen insbesondere die Festlegung klarer Verantwortlichkeiten und verbindlicher Fristen für die Umstellung, die Berücksichtigung von Post-Quanten-Kryptografie entsprechend dem Stand der Technik, die systematische Bewertung des Quantenrisikos und dessen Verankerung im Risikomanagement sowie die frühzeitige Einbindung von Herstellern und Lieferketten.
+Zukunftsweisendes Vorgehen im Hinblick auf weitere Veränderungen
+Im Rahmen der Umstellung auf Post-Quanten-Kryptografie ist es besonders wichtig, Systemarchitekturen, Beschaffungsprozesse und Risikomanagement so zu gestalten, dass kryptografische Verfahren oder deren Einstellungen, z.B. Schlüssellängen, bei neuen Erkenntnissen oder veränderten Bedrohungslagen zügig und kontrolliert ausgetauscht werden können („Kryptoagilität“). Dies gewinnt auch vor dem Hintergrund aktueller Entwicklungen im Bereich der Künstlichen Intelligenz an Bedeutung: KI erhöht die Dynamik in der Sicherheitsforschung und beschleunigt zunehmend auch Methoden für Angriffe auf kryptografische Verfahren.
+Mit der Leitlinie schaffen BMI, BMDS und BSI eine Grundlage für die koordinierte Umstellung auf quantensichere Kryptografie in Deutschland und geben öffentlichen wie privaten Akteuren einen Orientierungsrahmen für die anstehenden Schritte dieser Umstellung.
+Pressekontakt:
+Bundesamt für Sicherheit in der Informationstechnik 
+Pressestelle
+Tel.: 0228-999582-5777
+E-Mail: presse@bsi.bund.de
+Internet: www.bsi.bund.de
+BSI in Social Media
+Weitere Informationen
+Download Nationale Umsetzung der EU-Roadmap zur Umstellung auf Post-Quanten-Kryptografie (PDF)
+Fußbereich
+ Seite drucken
+Unternavigation aller Website-Bereiche
+ Themen
+ Verbraucherinnen und Verbraucher
+ Unternehmen und Organisationen
+ Staat und Verwaltung
+ Regulierte Wirtschaft
+ Das BSI
+ Leitbild
+ Organisation und Aufbau
+ BSI Standorte
+ Auftrag
+ Kontakt
+ Karriere
+ Arbeiten im BSI
+ Stellenangebote
+ Studium und Ausbildung
+ IT-Sicherheitsvorfall
+ IT-Sicherheitsvorfall
+Folgen Sie uns
+ Das BSI auf Bluesky
+ BSI-Instagram
+ Das BSI auf LinkedIn
+ Das BSI auf Mastodon
+ Newsletterverwaltung
+ Das BSI auf YouTube
+ Das BSI auf Xing
+ RSS
+ Impressum
+ Datenschutz
+ Nutzungsbedingungen
+ Barrierefreiheit
+ © Bundesamt für Sicherheit in der Informationstechnik
+ Top
+ Top
+ Hinweis zur Verwendung von Cookies
+Das BSI speichert keine personenbezogenen Daten der Webseitenbesucher. Details in unserer Datenschutzerklärung
+ OK
+

@@ -1,0 +1,218 @@
+SOURCE: https://www.eweek.com/news/south-korea-post-quantum-cryptography-2031-apac/
+RETRIEVED: 2026-12-09 by hunter-gov
+---
+ South Korea Moves PQC Deadline for Critical Systems to 2031 | eWeek 
+ Skip to content 
+ Newsletter 
+ Video 
+ Blogs 
+ Events 
+ Latest News 
+ Resources 
+ Artificial Intelligence 
+ Big Data & Analytics 
+ Cloud 
+ Networking 
+ Cybersecurity 
+ Applications 
+ IT Management 
+ Storage 
+ Mobile 
+ Small Business 
+ Development 
+ Database 
+ Servers 
+ Android 
+ Apple 
+ Innovation 
+ PC Hardware 
+ Reviews 
+ Search Engines 
+ Virtualization 
+ Confident Compliance Starts Here Always-On Tax Compliance For a Changing World The Future of Corporate Payments Powering Enterprise Data Resilience Bring AI to Your Data Videos Partner Content 
+ Video 
+ Blogs 
+ Events 
+EN
+ English Deutsch Français 日本語 Português 
+ Newsletter 
+Latest News
+Latest News 
+Top Articles View AllLatest News 
+Loading stories 
+ Resources 
+Resources 
+ Resource Hubs 
+ Confident Compliance Starts Here Always-On Tax Compliance For a Changing World The Future of Corporate Payments Powering Enterprise Data Resilience Bring AI to Your Data Videos Partner Content 
+ Featured Resources 
+ Link to The Real AI Power Play: Who Controls Your Enterprise Data Layer? 
+ The Real AI Power Play: Who Controls Your Enterprise Data Layer? 
+ IT and data teams were promised that AI would make work easier. Instead, it's created new layers of complexity. 
+ Link to Building the Backbone of Agentic AI with Trusted, Context-Rich Data 
+ Building the Backbone of Agentic AI with Trusted, Context-Rich Data 
+ In this 10-minute take video, Reltio Principal Solutions Consultant Guy Vorster explains how organizations can overcome fragmented data challenges to power AI agents. 
+ Link to IHG scales real-time, trusted data across global brands 
+ IHG scales real-time, trusted data across global brands 
+ Accelerating time to value while powering data-driven engagement 
+Link to Dell’s Vrashank Jain on Enterprise AI Data Readiness and AI Data Platform Infrastructure
+Dell’s Vrashank Jain on Enterprise AI Data Readiness and AI Data Platform Infrastructure
+AI success depends on whether enterprise data is ready, reachable, and close enough to the workloads that need it. In this eSpeaks episode, Dell Technologies’ Vrashank Jain explains why fragmented data, weak metadata, slow pipelines, and poor data locality can stall AI projects before models ever reach production.
+Link to BMC’s Jennifer Margules on Intelligent Enterprise Orchestration
+BMC’s Jennifer Margules on Intelligent Enterprise Orchestration
+In this episode of eSpeaks, Jennifer Margles, Director of Product Management at BMC Software, discusses the transition from traditional job scheduling to the era of the autonomous enterprise.
+Link to Global-First Finance: Building Scalable, Compliant Operations in an Uncertain World
+Global-First Finance: Building Scalable, Compliant Operations in an Uncertain World
+eSpeaks’ Corey Noles talks with Rob Israch, President of Tipalti, about what it means to lead with Global-First Finance and how companies can build scalable, compliant operations in an increasingly uncertain world. They explore how automation, AI, and integrated platforms are helping finance teams tackle today’s biggest challenges, from cross-border compliance and FX volatility to […]
+Artificial Intelligence
+Artificial Intelligence 
+Top Articles View AllArtificial Intelligence 
+Loading stories 
+Big Data & Analytics
+Big Data & Analytics 
+Top Articles View AllBig Data & Analytics 
+Loading stories 
+Cloud
+Cloud 
+Top Articles View AllCloud 
+Loading stories 
+Networking
+Networking 
+Top Articles View AllNetworking 
+Loading stories 
+ Cybersecurity Cybersecurity 
+ Applications Applications 
+ IT Management IT Management 
+ Storage Storage 
+ Mobile Mobile 
+ Small Business Small Business 
+ Development Development 
+ Database Database 
+ Servers Servers 
+ Android Android 
+ Apple Apple 
+ Innovation Innovation 
+ PC Hardware PC Hardware 
+ Reviews Reviews 
+ Search Engines Search Engines 
+More 
+ Virtualization Virtualization 
+ Latest News 
+South Korea Moves Quantum-Safe Encryption Deadline Up to 2031
+ South Korea’s NIS moved its post-quantum target for critical systems from 2035 to 2031 and released draft standards. See how the date compares globally. 
+By Hira Mushtaq 
+Nov 20, 20263 min read Listen to this article Listening 
+ Read in:
+ Deutsch , Français , 日本語 
+ Add eWeek to favorites 
+eWeek content and product recommendations are editorially independent. We may make money when you click on links to our partners. Learn More 
+ South Korea moved its target for migrating critical systems to post-quantum cryptography from 2035 to 2031. Image: AI-generated illustration 
+A file encrypted on a South Korean government server this year may need to stay secret for decades. If an adversary copies it today, the encryption only has to fail once, whenever a powerful enough quantum computer arrives.
+On Nov. 16, South Korea’s National Intelligence Service (NIS) and the National Security Research Institute published draft cryptographic safety standards and a post-quantum cryptography (PQC) transition guidebook for government agencies and public institutions. 
+The NIS also said the government had moved its PQC target for critical systems, such as those handling state secrets and key infrastructure, from 2035 to 2031.
+The new date gives agencies, and the vendors that sell them encryption products, four fewer years to migrate their most sensitive systems.
+What the Two Drafts Cover
+The NIS released both documents as drafts to collect feedback from agencies. According to the NIS, the package includes:
+Cryptographic safety standards: Criteria for choosing cryptography, with permitted, restricted, and prohibited periods of use for each algorithm.
+PQC transition guidebook: Preparation steps, phased procedures, and a method for ranking systems by criticality and security risk.
+Key management guideline: A separate guideline due by the end of 2026.
+Final versions: Scheduled for the first half of 2027.
+ Advertisement 
+Kim Chang-seop, third deputy director of the NIS, said Q-Day, when quantum computers could break today’s encryption, is approaching, and that information collected now could be decrypted later.
+Ranking systems require knowing where cryptography runs. In the US, the Government Accountability Office (GAO) found gaps in inventory, funding, and testing across 24 federal agencies.
+How Seoul’s 2031 Date Compares
+Scopes differ, but several national targets now fall in 2030 or 2031:
+GovernmentTargetScope
+South Korea
+2031, moved from 2035
+Critical systems, such as state secrets and infrastructure
+United States
+End of 2030 for key establishment; end of 2031 for signatures
+High-value assets and high-impact federal systems
+United Kingdom
+2031 for highest-priority migration; 2035 for full migration
+UK organizations
+Germany
+End of 2030 for high-risk systems; largely complete by 2035
+High-risk systems
+The US dates come from Executive Order 14412 and the UK dates from the National Cyber Security Centre’s migration timelines. Germany’s guideline also calls for a first cryptographic inventory by the end of 2026.
+What eWeek Found: 2031 Is a Critical-Systems Date, Not a Finish Line
+The 2031 figure covers critical systems only. The NIS announcement does not say whether 2035 still applies to the rest of the public sector.
+A single date also hides a split the US order makes explicit: key establishment by 2030, signatures by 2031. That gap matters. MITRE found in September that general-release PQC key establishment support had reached five of six applicable technology categories, compared with two of eight for signatures.
+Coverage of the drafts does not say which algorithms fall into each period or how the four Korean Post-Quantum Cryptography (KpqC) algorithms selected in January 2025 relate to National Institute of Standards and Technology (NIST) standards. What to watch:
+For vendors selling to Korea’s public sector: When your algorithms move from permitted to restricted, and whether the final rules require KpqC, NIST, or either.
+For multinationals: Whether one migration plan can meet the Korean and US deadlines.
+For security teams: The key management guideline due by the end of 2026.
+If the final standards restrict common algorithms before 2031, some products could face an earlier deadline than the headline date.
+For suppliers to South Korea’s public sector, the final standards could determine which products need upgrades first. The draft standards set out periods for permitted, restricted, and prohibited use by algorithm. 
+A restriction that takes effect before 2031 could move up an upgrade for an affected product. The planned release of the final standards in the first half of 2027 is the next milestone to watch for those details. 
+ Advertisement 
+Subscribe to the Quantum State newsletter from eWeek to stay ahead of quantum computing and real-world applications shaping the next era of technology.
+ Listen to this article 
+ Advertisement 
+ Advertisement 
+ Hira Mushtaq 
+Author
+Hira Mushtaq is a B2B SaaS and technology content strategist, writer, and editor with 5+ years of experience shaping complex ideas into authoritative, business-focused content. She specializes in thought leadership, technical content, case studies, and SEO/AEO strategies that strengthen brand authority and drive organic growth. Her expertise spans quantum computing, SaaS, AI, enterprise technology, APIs, automation, and emerging technologies.
+More about Hira Mushtaq All stories by Hira Mushtaq 
+ Add eWeek to favorites 
+ Advertisement 
+Stay ahead of the tech moves that matter, from today's game-changers to tomorrow's breakthroughs.
+Get a free daily email with the tech trends and insights tech leaders need.
+Enter your emailJoin for free
+By subscribing, you agree to receive emails from eWeek. You can unsubscribe at any time. View our Terms and Privacy Policy. 
+ Advertisement 
+More from Hira Mushtaq
+Italy Cyber Agency Urges Firms to Start Post-Quantum Migration Now
+SAP’s Quantum Truck-Loading Demo: What the Simulator Showed
+Riverlane Raises $140M as Rigetti Looks to Scale Error Correction
+EU Quantum Funding: What Comes Next for Equal1 and Qblox
+ Advertisement 
+Recommended for you
+ Latest News 
+ Latest News Google Cloud’s 2029 Quantum-Security Roadmap: What You Need to Know 
+Google Cloud’s 2029 post-quantum cryptography roadmap outlines how it plans to prepare its infrastructure for quantum threats and what enterprises must do.
+ Matt Gonzales 
+Aug 28, 2026
+ Latest News 
+ Latest News Germany Urges Post-Quantum Migration by End of 2026, Targets 2035 
+Germany’s BMI, BMDS, and BSI set a post-quantum migration timeline: a first crypto inventory by end-2026 and high-risk systems moved by 2030.
+ Hira Mushtaq 
+Oct 22, 2026
+ Latest News 
+ Latest News MITRE Reports Post-Quantum Signature Gaps Ahead of Federal Deadline 
+MITRE rated post-quantum readiness across eight enterprise technologies. Key exchange ships widely, while signatures and validated modules still lag.
+ Hira Mushtaq 
+Oct 20, 2026
+ Latest News 
+ Latest News IBM Think 2023: AI and Quantum Computing 
+At its recent Think 2023 conference, IBM focused on two areas – AI and quantum computing – that it believes will be essential to its enterprise customers. Let’s look at the details. Why should organizations consider AI or quantum computing? The technologies are not mutually exclusive but deserve separate answers. In the former case, AI […]
+ Charles King 
+May 18, 2023 
+ Loading more content… 
+ eWeek has the latest technology news and analysis, buying guides, and product reviews for IT professionals and technology buyers. The site's focus is on innovative solutions and covering in-depth technical content. eWeek stays on the cutting edge of technology news and IT trends through interviews and expert analysis. Gain insight from top innovators and thought leaders in the fields of IT, business, enterprise software, startups, and more. 
+facebook 
+linkedin 
+youtube 
+rss 
+x 
+Sections
+ Latest News 
+ Artificial Intelligence 
+ Big Data & Analytics 
+ Cloud 
+ Networking 
+Explore
+ Video 
+ Blogs 
+ Events 
+Company
+ About us 
+ Contact us 
+ Advertise with us 
+ Editorial Policy 
+ Terms of Service 
+ Privacy Policy 
+ California - Do Not Sell My Information 
+ Property of TechnologyAdvice. © 2026 TechnologyAdvice. All Rights Reserved 
+ Advertiser Disclosure: Some of the products that appear on this site are from companies from which TechnologyAdvice receives compensation. This compensation may impact how and where products appear on this site including, for example, the order in which they appear. TechnologyAdvice does not include all companies or all types of products available in the marketplace. 
+ 

@@ -1,0 +1,269 @@
+SOURCE: https://www.cyber.gov.au/blog/ai-and-the-future-of-cryptography
+RETRIEVED: 2026-12-09 by hunter-gov
+NOTE: Retrieved from the Wayback Machine copy of this URL because the live host refuses automated requests. Page shows "Last reviewed 02 Dec 2026".
+---
+
+ AI and the future of cryptography | cyber.gov.au
+ Skip to main content
+ west
+ Back
+ search
+ Search
+What are you looking for?
+You can search for keywords to find pages that can help you e.g. scam
+ Smart search
+Popular searches:
+Artificial intelligence
+Information security manual
+ IRAP
+ report
+ Report
+ east
+ Partner Portal Login
+ east
+ Language: English
+Main navigation
+ Stay secure
+ Stay secure
+ keyboard_arrow_down
+ Access publications and alerts
+ Access publications and alerts
+ keyboard_arrow_down
+ Recover from a cyber incident
+ Recover from a cyber incident
+ keyboard_arrow_down
+ Submit a report
+ Submit a report
+ keyboard_arrow_down
+ What we do
+ What we do
+ keyboard_arrow_down
+ Stay secure
+Practical advice to help protect yourself, your family or your business online.
+ Sign up for alerts
+ east
+ Guidance
+ Protect yourself and your family online
+ east
+ Small business hub
+ east
+ Watch out for threats
+ east
+ Resources
+ Cyber Health Check Tool
+ east
+ Translated Information
+ east
+What's New
+ Cyber Action Year 2026
+Take action to protect your networks and digital infrastructure.
+ Access publications and alerts
+Find our latest cyber security guidance, threat reports, alerts and advisories.
+ Sign up for alerts
+ east
+ Publications
+ Guidance for business leaders
+ east
+ Guidance for larger business and government
+ east
+ Cyber security frameworks
+ east
+ Alerts, advisories and reports
+ Alerts and advisories
+ east
+ Reports and statistics
+ east
+What's New
+ Blogs
+Learn about latest cyber security trends and threats from Australia’s leading cyber security experts.
+ Recover from a cyber incident
+Know what to do after a cyber incident to reduce harm, protect your accounts and recover.
+ How to recover
+ Recover from malware
+ east
+ Recover from account compromise
+ east
+ Recover from hacking
+ east
+ Recover from scams
+ east
+ Recover from identity theft
+ east
+ Recover from a data breach
+ east
+ Where to get help
+ Help during a cybercrime
+ east
+ Help during a cyber security incident
+ east
+ Submit a report
+Report a cybercrime, incident, vulnerability or ransomware payment.
+ Report an issue
+ Report a cybercrime to police
+ east
+ Report a cyber security incident
+ east
+ Report a cyber security vulnerability
+ east
+ Regulatory reporting
+ Single Reporting Portal
+ east
+ Ransomware payment and cyber extortion payment reporting
+ east
+ How ASD protects your privacy: limited use obligation
+ east
+ What we do
+Find out what we do, learn how to get involved, and access our latest news and resources.
+ Sign up for alerts
+ east
+ Engagement request
+ east
+ About us
+ Who we are
+ east
+ Work with us
+ east
+ Contact us
+ east
+ News and programs
+ News and updates
+ east
+ Programs
+ east
+ Media library
+ east
+Opportunities
+Become a cyber security partner
+Join the Australian Signals Directorate’s Partnership Program and help build a more secure online Australia.
+ Learn more
+ east
+ Listen
+ article
+ Blogs
+AI and the future of cryptography
+Last reviewed
+02 Dec 2026
+|
+ print
+ Print page
+ Print page
+ email
+ Email or share link
+ chevron_right
+ Print or share
+ chevron_right
+ Print page
+Audience
+ Large organisations and critical infrastructure
+ Government
+Topics
+ Artificial intelligence
+ Cryptography
+ Quantum
+ eye_tracking
+At a glance
+ Calculating...
+On 1 December 2026, Anthropic published research, produced with the help of unreleased AI models, describing a new theoretical attack on lattice-based post-quantum cryptography.
+AI will have a significant effect on cryptography, as it is having across cyber security. Used responsibly, it allows cryptographic foundations to be tested faster and more thoroughly than ever before.
+Organisations should continue and, where possible, accelerate their transition to post-quantum cryptography (PQC) while building cryptographic agility, so they can change algorithms quickly as threats and standards evolve. This blog is intended for government entities, critical infrastructure operators, technology vendors and large organisations.
+Anthropic’s findings in context
+On 1 December 2026, Anthropic released four theoretical papers on lattice cryptography. Lattices are the mathematics behind many post-quantum cryptographic algorithms, including the standards that ASD recommends in the Information Security Manual.
+As stated by Anthropic, these findings "do not have practical, real-world consequences for today's security systems".
+Before publication, Anthropic responsibly shared its findings with the Cryptography Incident Review Group (CIRG), a newly formed panel of 21 independent cryptographers. The CIRG's initial assessment found, among other findings, that the attack requires a large-scale quantum computer, and computation that is far beyond practical reach today.
+The CIRG also noted that the speedup does not directly apply to the way ML-KEM and ML-DSA, the NIST post-quantum standards, are designed.
+AI is accelerating cryptographic research
+These developments are not unexpected. In July 2026, Anthropic reported that its Claude Mythos Preview model identified new weaknesses in HAWK, a candidate post-quantum signature scheme, and in a reduced-round version of the Advanced Encryption Standard (AES). As we noted in Frontier models and their impact on cyber security, AI is lowering the cost, effort and expertise required to find weaknesses. Cryptography is no exception.
+This is the system working as intended. Cryptographic algorithms earn trust by withstanding sustained public scrutiny. Weaknesses identified in theory, responsibly disclosed and independently reviewed lead to stronger standards.
+We should expect AI to find more of these weaknesses. By ensuring these findings are used to strengthen algorithms before they can be exploited, the end result is more secure cryptography.
+Continue your transition to post-quantum cryptography
+Organisations should continue and, where possible accelerate for high risk use cases, their transition to post-quantum encryption to prepare for future cryptography developments. Organisations should follow ASD’s Information security manual (ISM) to review up to date advice on adopting ASD-approved post-quantum cryptographic algorithms.
+The CIRG advise that delaying the transition would prolong reliance on algorithms that can be broken with far fewer quantum resources than this new attack requires.
+ASD’s Planning for post-quantum cryptography guidance introduces the LATICE framework, providing a practical starting point.
+As cryptographic research is enhanced with AI, the need to change algorithms may come sooner, and more often, than organisations expect. As organisations and vendors transition to post-quantum cryptography, they should build cryptographic agility: the ability to replace algorithms quickly without disrupting operations. Our Post-quantum questions to ask your vendors publication can help test vendor readiness.
+Conclusion
+ASD's assessment is consistent with that of the National Cyber Security Centre (NCSC) in the United Kingdom, which has stated that Anthropic's research does not represent a threat to deployed post-quantum cryptographic standards and that organisations should continue preparing for the transition to post-quantum cryptography. Like ASD, the NCSC emphasises that cryptographic agility remains an important part of managing evolving technologies and threats.
+By harnessing AI to identify weaknesses before they can be exploited, we will be able to achieve more secure outcomes. ASD will continue to monitor developments in AI and cryptography in close consultation with Five Eyes partners, and will update the ISM as cryptographic algorithms undergo scrutiny.
+Further information
+Planning for post-quantum cryptography
+Start planning for post-quantum cryptography now
+Post-quantum questions to ask your vendors
+Information security manual
+Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)
+Discovering cryptographic weaknesses with Claude (Anthropic)
+Considerations for Achieving Crypto Agility (NIST)
+ 1300 CYBER1
+ (1300 292 371)
+ Australian Cyber Security Hotline
+ language
+ Translated resources
+ rss_feed
+ Popular links
+ ASD Essentials
+ east
+ Information security manual
+ east
+ IRAP
+ east
+ Privacy and terms
+ Privacy
+ east
+ Disclaimer
+ east
+ Copyright
+ east
+ Tools and accessibility
+ Glossary
+ east
+ Accessibility
+ east
+ View all content
+ east
+ Contact and social
+ Contact us
+ east
+ Careers
+ east
+ Social media terms of use
+ east
+The Australian Government acknowledges the Traditional Owners of Country throughout Australia and acknowledges their continuing connection to land, waters and community. We pay our respects to the people, the cultures and the Elders past and present.
+ Authorised by the Australian Government, Canberra
+ Was this helpful?
+ Yes
+Yes this was helpful
+ No
+No this was not helpful
+ Feedback
+Thanks for your feedback!
+We welcome additional feedback below.
+ How easy was it to find information?
+ Very easy
+ Easy
+ Neither easy nor difficult
+ Difficult
+ Very difficult
+ I wasn't looking for specific information
+ How easy was it to understand this information?
+ Very easy
+ Easy
+ Neither easy nor difficult
+ Difficult
+ Very difficult
+ I did not read enough to say
+ After reading this, how confident are you that you know what to do next?
+ Very confident
+ Confident
+ Neither confident nor unconfident
+ Not very confident
+ Not at all confident
+ No action or next step is relevant to me
+ Overall, how satisfied were you with your experience on this website today?
+ Very satisfied
+ Satisfied
+ Neither satisfied nor dissatisfied
+ Dissatisfied
+ Very dissatisfied
+ Any recommended improvements or other comments?
+ Leave this field blank
+ vertical_align_top
+ Back to top
+

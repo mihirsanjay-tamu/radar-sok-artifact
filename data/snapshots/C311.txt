@@ -1,0 +1,141 @@
+Chris Peikert on X: "Now that Anthropic's papers on lattice cryptography are finally public, let's shed some light on them -- including a few less-obvious points and new questions they raise...
+https://t.co/kXwNmglJpz" / X
+Post
+Log inSign up
+Post
+Log inSign up
+Chris Peikert on X: "Now that Anthropic's papers on lattice cryptography are finally public, let's shed some light on them -- including a few less-obvious points and new questions they raise...
+https://t.co/kXwNmglJpz"
+Conversation
+Chris Peikert
+@ChrisPeikert
+Now that Anthropic's papers on lattice cryptography are finally public, let's shed some light on them -- including a few less-obvious points and new questions they raise...
+Anthropic
+@AnthropicAI
+Nov 30
+Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making
+11:19 PM · Nov 30, 2026·
+245.1K
+Views
+46
+351
+1.2K
+486
+Log in or sign up for X
+See what’s happening and join the conversation
+Continue with phoneContinue with AppleContinue with Google
+or
+Log in with username or email
+Relevant people
+Chris Peikert@ChrisPeikertFollow
+Cryptographer (lattices/post-quantum), Professor @UMichCSE, CS(cientific)O @Algorand, PhD @MIT_CSAIL. Previously @gatech_scs. Here I speak for myself.
+What’s happening
+Show moreTerms·Privacy·Cookies·Accessibility·US TIDA·Ads Info·More© 2026 X Corp.
+Chris Peikert
+@ChrisPeikert
+Now that Anthropic's papers on lattice cryptography are finally public, let's shed some light on them -- including a few less-obvious points and new questions they raise...
+Anthropic
+@AnthropicAI
+Nov 30
+Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making
+11:19 PM · Nov 30, 2026·
+245.1K
+Views
+46
+351
+1.2K
+486
+Chris Peikert
+@ChrisPeikert
+Nov 30
+Q1: Does the headline quantum attack break all of lattice cryptography?
+A1: No -- it applies to "module" lattices with a certain kind of algebraic "structure" used in PQC standards like ML-KEM and ML-DSA (and FHE).
+3
+13
+256
+24K
+Chris Peikert
+@ChrisPeikert
+Nov 30
+Anthropic said it did not make any advance in attacking mainstream "unstructured" lattice proposals like FrodoKEM.
+It even improved the theoretical foundation for unstructured-lattice systems.
+Both are reason for increased confidence in unstructured lattices.
+3
+17
+232
+22K
+Chris Peikert
+@ChrisPeikert
+Nov 30
+Q2: How does the attack do on those "structured" module lattices?
+A2: it's "quasi-polynomial" in the structure degree n -- wow!
+But also: much worse than exponential in the module *rank* k. (See those powers of k in the exponent.)
+These are asymptotics; concrete numbers below.
+View media
+3
+10
+170
+19K
+Chris Peikert
+@ChrisPeikert
+Nov 30
+This matters because ML-KEM/DSA actually keep n=256 fixed, and scale up to higher security levels by increasing k (slightly).
+Can the dependence on k be improved? So far our attempts with (public) models haven't succeeded, but it's a good question to keep investigating.
+2
+11
+155
+27K
+Chris Peikert
+@ChrisPeikert
+Nov 30
+Q3: what is the *concrete* (not asymptotic) cost of this attack on ML-KEM/DSA?
+A3: it's "(ultra-)galactic" -- far more than 2¹⁰⁰⁰ quantum ops, even with very attacker-favorable assumptions and counting only one main subroutine.
+This is much costlier than prior known attacks.
+4
+27
+215
+24K
+Chris Peikert
+@ChrisPeikert
+Nov 30
+Q4: what makes it so concretely expensive?
+A4: one big reason: the attack blows up the public-key lattice to galactic dimensions, by taking high "wedge" and "tensor" products.
+Even writing down a vector of this dimension is infeasible. Can this blowup be avoided? Good question!
+View media
+View media
+2
+12
+145
+20K
+Chris Peikert
+@ChrisPeikert
+Nov 30
+So, we currently have a vast difference of "meaning" between the asymptotic (quasi-polynomial!) and the concrete (ultra-galactic!).
+Will it persist? Good question -- new ideas would be needed to close the gap.
+This is uncomfortable, largely new territory for cryptography.
+2
+12
+170
+14K
+Chris Peikert
+@ChrisPeikert
+Nov 30
+See CIRG's statement about the results for more thoughts.
+cirg.org/statements/1/
+8
+10
+131
+12K
+FrugalBC
+@frugalbc
+Dec 1
+Here is what JAWs had to say:
+John Woods
+@JohnAlanWoods
+Nov 30
+JFC, a galactic, asymptotic algo in a quantum context?
+What a fucking nothing burger.
+Tldr: crypto is fine, even the quantum stuff.
+2
+37
+5.2K

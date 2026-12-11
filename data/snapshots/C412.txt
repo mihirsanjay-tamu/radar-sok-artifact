@@ -1,0 +1,346 @@
+[[C412]]
+META
+dc.identifier = 10.1007/978-3-031-38548-3_2
+dc.description = Guo and Johansson (ASIACRYPT 2021), and MATZOV (tech. report 2022) have independently claimed improved attacks against various NIST lattice candidates by adding a Fast Fourier Transform (FFT) trick on top of the so-called Dual-Sieve attack. Recently, there was...
+citation_pdf_url = https://link.springer.com/content/pdf/10.1007/978-3-031-38548-3_2.pdf
+citation_fulltext_html_url = https://link.springer.com/chapter/10.1007/978-3-031-38548-3_2
+citation_abstract_html_url = https://link.springer.com/chapter/10.1007/978-3-031-38548-3_2
+citation_inbook_title = Advances in Cryptology – CRYPTO 2023
+citation_title = Does the Dual-Sieve Attack on Learning with Errors Even Work?
+citation_publication_date = 2023
+citation_firstpage = 37
+citation_lastpage = 69
+citation_language = en
+citation_doi = 10.1007/978-3-031-38548-3_2
+citation_issn = 1611-3349
+citation_isbn = 978-3-031-38548-3
+citation_conference_series_id = springer/crypto, dblp/crypto
+citation_conference_title = Annual International Cryptology Conference
+citation_conference_abbrev = CRYPTO
+citation_author = Ducas, Léo
+citation_author_institution = CWI, Cryptology Group
+citation_author_institution = Leiden University
+citation_author = Pulles, Ludo N.
+citation_author_institution = CWI, Cryptology Group
+citation_publisher = Springer, Cham
+citation_springer_api_url = http://api.springer.com/xmldata/jats?q=doi:10.1007/978-3-031-38548-3_2&api_key=
+TEXT
+ 
+ Does the Dual-Sieve Attack on Learning with Errors Even Work? | Springer Nature Link 
+ Skip to main content 
+ Advertisement
+ Log in 
+ Menu 
+ Find a journal
+ Publish with us
+ Track your research
+ Search 
+ Saved research 
+ Cart 
+ Home 
+ Advances in Cryptology – CRYPTO 2023 
+ Conference paper 
+ Does the Dual-Sieve Attack on Learning with Errors Even Work?
+ Conference paper
+ First Online: 09 August 2023 
+ pp 37–69 
+ Cite this conference paper 
+ Save conference paper 
+ View saved research 
+ Advances in Cryptology – CRYPTO 2023 
+ (CRYPTO 2023) 
+ Léo Ducas 
+ ORCID: orcid.org/0000-0003-2510-4829 9 , 10 & 
+ Ludo N. Pulles 
+ ORCID: orcid.org/0000-0002-8014-9221 9 
+ Part of the book series: 
+ Lecture Notes in Computer Science ((LNCS,volume 14083))
+ Included in the following conference series:
+ Annual International Cryptology Conference 
+ 2454 Accesses 
+ 37 Citations 
+ Abstract
+ Guo and Johansson (ASIACRYPT 2021), and MATZOV (tech. report 2022) have independently claimed improved attacks against various NIST lattice candidates by adding a Fast Fourier Transform (FFT) trick on top of the so-called Dual-Sieve attack. Recently, there was more follow up work in this line adding new practical improvements.
+ However, from a theoretical perspective, all of these works are painfully specific to Learning with Errors, while the principle of the Dual-Sieve attack is more general (Laarhoven & Walter, CT-RSA 2021). More critically, all of these works are based on heuristics that have received very little theoretical and experimental attention.
+ This work attempts to rectify the above deficiencies of the literature. We first propose a generalization of the FFT trick by Guo and Johansson to arbitrary Bounded Distance Decoding instances. This generalization offers a new improvement to the attack.
+ We then theoretically explore the underlying heuristics and show that these are in contradiction with formal, unconditional theorems in some regimes, and with well-tested heuristics in other regimes. The specific instantiations of the recent literature fall into this second regime.
+ We confirm these contradictions with experiments, documenting several phenomena that are not predicted by the analysis, including a “waterfall-floor” phenomenon, reminiscent of Low-Density Parity-Check decoding failures.
+ We conclude that the success probability of the recent Dual-Sieve-FFT attacks are presumably significantly overestimated. We further discuss the adequate way forward towards fixing the attack and its analysis.
+ This is a preview of subscription content, log in via an institution 
+ to check access.
+ Access this chapter
+ Log in via an institution 
+ Subscribe and save
+ Springer+ 
+ from $39.99 /Month
+ Receive 10 units per month
+ Download 1 article/chapter for 1 unit
+ Get selected eBooks for 7 units
+ Cancel anytime
+ View plans 
+ Buy Now
+ Chapter
+ USD 29.95
+ Price excludes VAT (USA)
+ Available as PDF
+ Read on any device
+ Instant download
+ Own it forever
+ Buy Chapter 
+ eBook
+ USD 99.00
+ Price excludes VAT (USA)
+ Available as EPUB and PDF
+ Read on any device
+ Instant download
+ Own it forever
+ Buy eBook 
+ Softcover Book
+ USD 129.99
+ Price excludes VAT (USA)
+ Compact, lightweight edition
+ Free shipping worldwide - view details 
+ Buy Softcover Book 
+ Tax calculation will be finalised at checkout
+ Purchases are for personal use only
+ Institutional subscriptions
+ Similar content being viewed by others
+ Accurate Score Prediction for Dual-Sieve Attacks
+ Article 
+ Open access 
+ 20 November 2025 
+ What Happens When Integrating Modulus Switching and Lossy Source Coding: A New Dual Attack Variant on LWE
+ Chapter 
+ © 2027 
+ DDoS attack detection using deep transfer learning and FFT-based data transformation
+ Article 
+ 10 February 2026 
+ Explore related subjects
+ Discover the latest articles, books and news in related subjects, suggested using machine learning. 
+ Neural decoding 
+ Cryptology 
+ Computer Science 
+ Data Structures and Information Theory 
+ Immune Evasion 
+ Coding and Information Theory 
+ Federated Learning for Privacy-Preserving Data Analysis 
+ Notes
+ 1. The warning on randomized sparsification from Sect. 3.2 still applies here; the basis randomization should be applied to the block \(\textbf{B}_{[n -\beta _\textrm{sieve}+1, n]}\) .
+ 2. The difference with the Gaussian Heuristic being the presence of a uniform random shift \(\textbf{t} \leftarrow U\!\left( \mathbb {R}^n/\varLambda \right) \) .
+ 3. This is the optimistic estimate in [ 13 ]. The other “G6K model” used in [ 18 , 25 ] is debated in Appendix A.2 of the full version [ 14 ].
+ 4. We are not quite sure how this quantity was derived, and it seems incorrect. See Appendix A.5 of the full version [ 14 ].
+ 5. cf. https://github.com/fplll/fplll/wiki/FPLLL-Days-5-Summary .
+ References
+ Abramowitz, M., Stegun, I.A.: Handbook of mathematical functions with formulas, graphs, and mathematical tables. Nat. Bureau Stan. Appl. Math. Ser. 55 (1964). https://archive.org/details/AandS-mono600 
+ Aharonov, D., Regev, O.: Lattice problems in NP cap coNP. In: 45th Annual Symposium on Foundations of Computer Science, pp. 362–371. IEEE Computer Society Press, Rome, Italy, 17–19 October 2004. https://doi.org/10.1109/FOCS.2004.35 
+ Albrecht, M.R.: On dual lattice attacks against small-secret LWE and parameter choices in HElib and SEAL. In: Coron, J.-S., Nielsen, J.B. (eds.) EUROCRYPT 2017. LNCS, vol. 10211, pp. 103–129. Springer, Cham (2017). https://doi.org/10.1007/978-3-319-56614-6_4 
+ Chapter 
+ Google Scholar 
+ Albrecht, M.R., Ducas, L., Herold, G., Kirshanova, E., Postlethwaite, E.W., Stevens, M.: The general sieve kernel and new records in lattice reduction. In: Ishai, Y., Rijmen, V. (eds.) EUROCRYPT 2019. LNCS, vol. 11477, pp. 717–746. Springer, Cham (2019). https://doi.org/10.1007/978-3-030-17656-3_25 
+ Chapter 
+ MATH 
+ Google Scholar 
+ Albrecht, M.R., Shen, Y.: Quantum augmented dual attack. arXiv preprint arXiv:2205.13983 (2022)
+ Alkim, E., Ducas, L., Pöppelmann, T., Schwabe, P.: Post-quantum key exchange - a New Hope. In: USENIX security symposium, vol. 2016 (2016)
+ Google Scholar 
+ Arpin, S., Billingsley, T.R., Hast, D.R., Lau, J.B., Perlner, R., Robinson, A.: A study of error floor behavior in QC-MDPC codes. In: Cheon, J.H., Johansson, T. (eds.) Post-Quantum Cryptography: 13th International Workshop, PQCrypto 2022, Virtual Event, 28–30 September 2022, Proceedings. LNCS, pp. 89–103. Springer, Cham (2022). https://doi.org/10.1007/978-3-031-17234-2_5 
+ Avanzi, R., et al.: CRYSTALS-Kyber algorithm specifications and supporting documentation. NIST PQC Round 2 (4), 1–43 (2019)
+ Google Scholar 
+ Bai, S., Laarhoven, T., Stehlé, D.: Tuple lattice sieving. LMS J. Comput. Math. 19 (A), 146–162 (2016). https://doi.org/10.1112/S1461157016000292 
+ Becker, A., Ducas, L., Gama, N., Laarhoven, T.: New directions in nearest neighbor searching with applications to lattice sieving. In: Krauthgamer, R. (ed.) 27th Annual ACM-SIAM Symposium on Discrete Algorithms, pp. 10–24. ACM-SIAM, Arlington, VA, USA, 10–12 January 2016. https://doi.org/10.1137/1.9781611974331.ch2 
+ Carrier, K., Shen, Y., Tillich, J.P.: Faster dual lattice attacks by using coding theory. Cryptology ePrint Archive, Paper 2022/1750 (2022). https://eprint.iacr.org/2022/1750 
+ Debris-Alazard, T., Ducas, L., Resch, N., Tillich, J.P.: Smoothing codes and lattices: systematic study and new bounds. Cryptology ePrint Archive, Paper 2022/615 (2022). https://eprint.iacr.org/2022/615 
+ Ducas, L.: Shortest vector from lattice sieving: a few dimensions for free. In: Nielsen, J.B., Rijmen, V. (eds.) EUROCRYPT 2018. LNCS, vol. 10820, pp. 125–145. Springer, Cham (2018). https://doi.org/10.1007/978-3-319-78381-9_5 
+ Chapter 
+ Google Scholar 
+ Ducas, L., Pulles, L.: Does the dual-sieve attack on learning with errors even work? Cryptology ePrint Archive, Paper 2023/302 (2023). https://eprint.iacr.org/2023/302 
+ Duhamel, P., Vetterli, M.: Fast Fourier transforms: a tutorial review and a state of the art. Sig. Process. 19 (4), 259–299 (1990). https://infoscience.epfl.ch/record/59946 
+ Espitau, T., Joux, A., Kharchenko, N.: On a Dual/Hybrid approach to small secret LWE. In: Bhargavan, K., Oswald, E., Prabhakaran, M. (eds.) INDOCRYPT 2020. LNCS, vol. 12578, pp. 440–462. Springer, Cham (2020). https://doi.org/10.1007/978-3-030-65277-7_20 
+ Chapter 
+ Google Scholar 
+ Gallager, R.: Low-density parity-check codes. IRE Trans. Inf. Theory 8 (1), 21–28 (1962). https://doi.org/10.1109/TIT.1962.1057683 
+ Article 
+ MathSciNet 
+ MATH 
+ Google Scholar 
+ Guo, Q., Johansson, T.: Faster dual lattice attacks for solving LWE with applications to CRYSTALS. In: Tibouchi, M., Wang, H. (eds.) ASIACRYPT 2021. LNCS, vol. 13093, pp. 33–62. Springer, Cham (2021). https://doi.org/10.1007/978-3-030-92068-5_2 
+ Chapter 
+ Google Scholar 
+ Håstad, J.: Dual vectors and lower bounds for the nearest lattice point problem. Combinatorica 8 (1), 75–81 (1988). https://doi.org/10.1007/BF02122554 
+ Article 
+ MathSciNet 
+ MATH 
+ Google Scholar 
+ Herold, G., Kirshanova, E.: Improved algorithms for the approximate k -list problem in Euclidean Norm. In: Fehr, S. (ed.) PKC 2017. LNCS, vol. 10174, pp. 16–40. Springer, Heidelberg (2017). https://doi.org/10.1007/978-3-662-54365-8_2 
+ Chapter 
+ Google Scholar 
+ Howgrave-Graham, N.: A hybrid lattice-reduction and meet-in-the-middle attack against NTRU. In: Menezes, A. (ed.) CRYPTO 2007. LNCS, vol. 4622, pp. 150–169. Springer, Heidelberg (2007). https://doi.org/10.1007/978-3-540-74143-5_9 
+ Chapter 
+ MATH 
+ Google Scholar 
+ Jabri, A.A.: A statistical decoding algorithm for general linear block codes. In: Honary, B. (ed.) Cryptography and Coding 2001. LNCS, vol. 2260, pp. 1–8. Springer, Heidelberg (2001). https://doi.org/10.1007/3-540-45325-3_1 
+ Chapter 
+ Google Scholar 
+ Laarhoven, T., Walter, M.: Dual lattice attacks for closest vector problems (with preprocessing). In: Paterson, K.G. (ed.) CT-RSA 2021. LNCS, vol. 12704, pp. 478–502. Springer, Cham (2021). https://doi.org/10.1007/978-3-030-75539-3_20 
+ Chapter 
+ Google Scholar 
+ Levieil, É., Fouque, P.-A.: An improved LPN algorithm. In: De Prisco, R., Yung, M. (eds.) SCN 2006. LNCS, vol. 4116, pp. 348–359. Springer, Heidelberg (2006). https://doi.org/10.1007/11832072_24 
+ Chapter 
+ Google Scholar 
+ MATZOV: Report on the security of LWE: Improved dual lattice attack, April 2022. https://doi.org/10.5281/zenodo.6493704 
+ Micciancio, D.: Lattice algorithms and applications, lecture 3: the dual lattice (2014). https://cseweb.ucsd.edu/classes/sp14/cse206A-a/lec3.pdf 
+ Micciancio, D., Regev, O.: Lattice-based cryptography. In: Bernstein, D.J., Buchmann, J., Dahmen, E. (eds.) Post-Quantum Cryptography, pp. 147–191. Springer, Heidelberg (2009). https://doi.org/10.1007/978-3-540-88702-7_5 
+ Micciancio, D., Voulgaris, P.: Faster exponential time algorithms for the shortest vector problem. In: Charika, M. (ed.) 21st Annual ACM-SIAM Symposium on Discrete Algorithms, pp. 1468–1480. ACM-SIAM (2010). https://doi.org/10.1137/1.9781611973075.119 
+ Neyman, J., Pearson, E.S.: On the problem of the most efficient tests of statistical hypotheses. Philos. Trans. Roy. Soc. London Ser. A Containing Papers Math. Phys. Charact. 231 (694–706), 289–337 (1933). https://doi.org/10.1098/rsta.1933.0009 
+ Nguyen, P.Q., Vidick, T.: Sieve algorithms for the shortest vector problem are practical. J. Math. Cryptol. 2 (2), 181–207 (2008). https://doi.org/10.1515/JMC.2008.009 
+ Article 
+ MathSciNet 
+ MATH 
+ Google Scholar 
+ Overbeck, R.: Statistical decoding revisited. In: Batten, L.M., Safavi-Naini, R. (eds.) ACISP 2006. LNCS, vol. 4058, pp. 283–294. Springer, Heidelberg (2006). https://doi.org/10.1007/11780656_24 
+ Chapter 
+ Google Scholar 
+ Rader, C.M.: Discrete Fourier transforms when the number of data samples is prime. Proc. IEEE 56 (6), 1107–1108 (1968)
+ Article 
+ Google Scholar 
+ Richter, G.: Finding small stopping sets in the Tanner graphs of LDPC codes. In: 4th International Symposium on Turbo Codes & Related Topics; 6th International ITG-Conference on Source and Channel Coding, pp. 1–5. VDE, Munich, Germany, 3–7 April 2006
+ Google Scholar 
+ The FPLLL development team: FPyLLL, a Python wrapper for the FPLLL lattice reduction library, Version: 0.5.9 (2023). https://github.com/fplll/fpylll 
+ Vasić, B., Chilappagari, S.K., Nguyen, D.V.: Failures and error floors of iterative decoders. In: Declerq, D., Fossorier, M., Biglieri, E. (eds.) Channel Coding: Theory, Algorithms, and Applications: Academic Press Library in Mobile and Wireless Communications, pp. 299–341. Academic Press, December 2014. https://doi.org/10.1016/B978-0-12-396499-1.00006-6 
+ Download references 
+ Acknowledgments
+ We would like to thank Martin Albrecht, Qian Guo, Thomas Johansson, Eamonn Postlethwaite, Yixin Shen, Michael Walter, Wessel van Woerden for helpful discussion and feedback. Some of them might not endorse our conclusions. Authors Léo Ducas and Ludo Pulles are supported by ERC Starting Grant 947821 (ARTICULATE).
+ Author information
+ Authors and Affiliations
+ CWI, Cryptology Group, Amsterdam, The Netherlands
+ Léo Ducas & Ludo N. Pulles
+ Mathematical Institute, Leiden University, Leiden, The Netherlands
+ Léo Ducas
+ Authors Léo Ducas View author publications 
+ Search author on: PubMed Google Scholar 
+ Ludo N. Pulles View author publications 
+ Search author on: PubMed Google Scholar 
+ Corresponding author
+ Correspondence to
+ Léo Ducas .
+ Editor information
+ Editors and Affiliations
+ Rambus Inc., San Jose, CA, USA
+ Helena Handschuh
+ Brown University, Providence, RI, USA
+ Anna Lysyanskaya
+ Rights and permissions
+ Reprints and permissions 
+ Copyright information
+ © 2023 International Association for Cryptologic Research
+ About this paper
+ Cite this paper
+ Ducas, L., Pulles, L.N. (2023). Does the Dual-Sieve Attack on Learning with Errors Even Work?.
+ In: Handschuh, H., Lysyanskaya, A. (eds) Advances in Cryptology – CRYPTO 2023. CRYPTO 2023. Lecture Notes in Computer Science, vol 14083. Springer, Cham. https://doi.org/10.1007/978-3-031-38548-3_2
+ Download citation
+ .RIS 
+ .ENW 
+ .BIB 
+ DOI : https://doi.org/10.1007/978-3-031-38548-3_2 
+ Published : 09 August 2023 
+ Publisher Name : Springer, Cham 
+ Print ISBN : 978-3-031-38547-6 
+ Online ISBN : 978-3-031-38548-3 
+ eBook Packages : Computer Science Computer Science (R0) Springer Nature Proceedings Computer Science 
+ Share this paper
+ Anyone you share the following link with will be able to read this content:
+ Get shareable link Sorry, a shareable link is not currently available for this article.
+ Copy shareable link to clipboard 
+ Provided by the Springer Nature SharedIt content-sharing initiative
+ Keywords
+ Lattices 
+ Cryptanalysis 
+ Heuristics 
+ Learning with Errors 
+ Dual Attack 
+ Fast Fourier Transform 
+ Publish with us
+ Policies and ethics 
+ Profiles
+ Ludo N. Pulles 
+ View author profile 
+ Societies and partnerships
+ the International Association for Cryptologic Research (opens in a new tab) 
+ Access this chapter
+ Log in via an institution 
+ Subscribe and save
+ Springer+ 
+ from $39.99 /Month
+ Receive 10 units per month
+ Download 1 article/chapter for 1 unit
+ Get selected eBooks for 7 units
+ Cancel anytime
+ View plans 
+ Buy Now
+ Chapter
+ USD 29.95
+ Price excludes VAT (USA)
+ Available as PDF
+ Read on any device
+ Instant download
+ Own it forever
+ Buy Chapter 
+ eBook
+ USD 99.00
+ Price excludes VAT (USA)
+ Available as EPUB and PDF
+ Read on any device
+ Instant download
+ Own it forever
+ Buy eBook 
+ Softcover Book
+ USD 129.99
+ Price excludes VAT (USA)
+ Compact, lightweight edition
+ Free shipping worldwide - view details 
+ Buy Softcover Book 
+ Tax calculation will be finalised at checkout
+ Purchases are for personal use only
+ Institutional subscriptions
+ Search
+ Search by keyword or author 
+ Search 
+ Navigation
+ Find a journal
+ Publish with us
+ Track your research
+ Footer Navigation
+ Discover content
+ Journals A-Z 
+ Books A-Z 
+ Subjects A-Z 
+ Publish with us
+ Journal finder 
+ Publish your research 
+ Language editing 
+ Open access publishing 
+ Products and services
+ Our products 
+ Librarians 
+ Societies 
+ Partners and advertisers 
+ Our brands
+ Springer 
+ Nature Portfolio 
+ BMC 
+ Palgrave Macmillan 
+ Apress 
+ Discover 
+ Corporate Navigation
+ Your privacy choices/Manage cookies 
+ Your US state privacy rights 
+ Accessibility statement 
+ Terms and conditions 
+ Privacy policy 
+ Help and support 
+ Legal notice 
+ Cancel contracts here 
+ 153.33.83.27 
+ Not affiliated
+ © 2026 Springer Nature
+

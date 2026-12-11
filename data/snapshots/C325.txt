@@ -1,0 +1,109 @@
+Anthropic Delayed Its Lattice Papers Twice as Rumors Grew, Ethereum's Justin Drake Says - Unchained
+Sponsored by
+Login
+News
+Podcasts
+Unchained
+The Chopping Block
+₿ITS + BIP$
+Uneasy Money
+Dex in the City
+Newsletters
+Learn
+Guides
+Videos
+Shop
+Careers
+About
+Contact
+Sponsor
+News
+Podcasts
+Unchained
+The Chopping Block
+₿ITS + BIP$
+Uneasy Money
+Dex in the City
+Newsletters
+Learn
+Guides
+Videos
+Shop
+Careers
+About
+Contact
+Sponsor
+Anthropic Delayed Its Lattice Papers Twice as Rumors Grew, Ethereum’s Justin Drake Says
+The Ethereum Foundation researcher said he saw no malice, but that the review group that saw the results early was a bit too large and used Slack.
+Justin Drake says Anthropic delayed its lattice papers twice as rumors spread
+Unchained
+Edited by Jeff Albus
+Posted December 2, 2026 at 1:20 pm ET.
+Quick Take
+Justin Drake said Anthropic pushed its lattice papers back twice, from Wednesday to Friday to Monday.
+Drake said the outside review group that saw the results early was a little too large.
+Drake said he saw no malice and expects a second version of the review arrangement.
+Anthropic first planned to release its papers on lattice cryptography, a family of cryptographic methods built on math problems meant to resist quantum computers, on Wednesday, Nov. 25, then moved the date to Friday because of Thanksgiving and again to Monday, Nov. 30, Ethereum Foundation researcher Justin Drake said. Online rumors about the result “really blew up over the weekend” in between, he added.
+Drake said on Unchained on Tuesday that the outside group of cryptographers that reviewed the work before release was not careful enough with it. “The group was a little bit too large,” he said, and its members were “using Slack, for example,” rather than “a Signal group,” a chat on the encrypted messaging app.
+Several members of that group, the Cryptography Incident Review Group (CIRG), received Anthropic’s results on Nov. 16, according to the group’s statement. Its website surfaced on Nov. 29 amid unproven talk on X of an AI lab cracking RSA, a decades-old encryption method, as Unchained reported. The papers do not deal with RSA.
+Drake said he saw no malice from anyone. The rumors came from “accidental circumstances” on all sides, he said. Had the papers come out on the Wednesday or the Friday, he said, the reaction would have been completely different.
+Get Unchained’s crypto news in your inbox with the free Unchained Daily newsletter.
+How the Review Worked, per Drake
+Drake said CIRG grew out of a months-long effort by cryptographers Giacomo Fenzi and Alessandro Chiesa of EPFL, a Swiss university, to open lines to OpenAI, Anthropic, Google DeepMind, the National Institute of Standards and Technology (NIST) and academics. About 20 lattice experts met at MIT a couple of weeks before the interview, he said, and Anthropic sent them a zip file of about 26 lattice results from an unreleased model, one of them the attack now under discussion.
+Anthropic released four papers on Nov. 30 and said it was publishing “the most impactful full papers and proofs” so others could test the work. Its main paper describes a quantum attack on the math behind ML-KEM and ML-DSA, two NIST standards meant to withstand future quantum computers, one for setting up encrypted connections and one for digital signatures. The paper calls its algorithms “galactic,” which it defines as “asymptotically fast but too slow for inputs of realistic size.”
+Drake called the episode “a little bit of a blessing in disguise” and said he expects a second version of the arrangement, ideally a nonprofit.
+A Moving Cost Estimate
+Drake also said Anthropic has improved its estimate in recent weeks. Its estimated runtime “used to be closer to two to the 10,000,” he said, and is now “only two to the 1,000.”
+Neither Anthropic’s announcement nor its main paper gives either figure. CIRG, which said it had AI models help refine the attack and estimate what it would take, put the cost well beyond 2 to the 1,000th power quantum operations for the smallest versions of ML-KEM and ML-DSA.
+Related Listen: OpenAI Says It Cracked a Millennium Prize Problem. Why Is Anthropic Hitting the Brakes?
+AI-assisted content: This article was produced with the assistance of AI tools and was reviewed, edited, and fact-checked by a member of the Unchained editorial team before publication.
+Posted in: Artificial Intelligence
+Tagged in:
+Anthropic Cryptography Justin Drake yahoo
+Load More
+SIGN UP FOR OUR NEWSLETTER
+Get daily crypto updates with our free newsletter: news, episodes, market updates, recommended reads, and memes.
+Upgrade to Premium for exclusive interviews, a subscriber-only chat group, and show transcripts.
+Unchained
+Your no-hype resource for all things crypto
+Over 17,000 subscribers
+SUBSCRIBE TO GET THE LATEST EPISODE
+Get the hottest takes from Laura, her guests, and The Chopping Block crew on all the news in crypto!
+Apple PodcastsYoutubeSpotify
+Your no-hype resource for all things crypto
+Categories
+Business
+Regulation
+Bitcoin
+Ethereum
+DeFi
+Tech
+NFTs
+Podcasts
+Unchained Podcast
+The Chopping Block
+Bits + Bips
+Uneasy Money
+Dex in the City
+Pages
+What’s Poppin’
+Newsletters
+Learn
+Guides
+Videos
+Shop
+Careers
+About
+Sponsor
+Contact
+© COPYRIGHT 2026 LAURA SHIN MEDIA LLC. ALL RIGHTS RESERVED.
+Terms + Conditions
+Policies
+The Chopping Block Disclosures
+Credits
+Site Design + Development
+Alchemy + Aim
+Stay Ahead in Crypto
+Get daily news and insights — straight to your inbox
+Enter your email to subscribe for free!
+X

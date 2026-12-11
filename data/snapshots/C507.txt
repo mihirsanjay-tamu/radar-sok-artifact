@@ -1,0 +1,127 @@
+
+Eroding Lattice Confidence: The Case for Crypto-Agility – Lab Space
+Skip to content
+ Home
+Search
+ Eroding Lattice Confidence: The Case for Crypto-Agility
+Authors: Cloud Security Alliance AI Safety Initiative
+Published: 2026-12-02
+Categories: Post-Quantum Cryptography, AI Security
+Download PDF
+Download Markdown
+Eroding Lattice Confidence: The Case for Crypto-Agility
+Key Takeaways
+In 2026, frontier AI systems produced at least two cryptanalytic results against lattice-based cryptography that have been independently verified. In July, Anthropic disclosed a key-recovery attack on the HAWK signature scheme, which it attributed mainly to its Claude Mythos Preview model. Cryptographers confirmed the attack on the NIST pqc-forum within hours, and the HAWK team withdrew the scheme from NIST’s additional-signature process the next day [1][2][3]. On November 30, Anthropic published four lattice papers with a Lean 4 formalization. The lead paper describes a quantum algorithm that runs in quasi-polynomial time against certain module-lattice problems, the family that underlies ML-KEM (FIPS 203) and ML-DSA (FIPS 204) [4][5]. The Cryptography Incident Review Group (CIRG) reviewed those results before release, and the machine-checked formalization adds further evidence of correctness, although broader independent review is still under way. Neither result threatens deployed standards today. The direction of travel still matters, because these schemes carry most of the world’s post-quantum migration.
+The first conclusion is that ML-KEM and ML-DSA remain safe to deploy, and migration should not pause. CIRG states that the new attack requires “vastly more computation” than the best previously known attacks against the NIST structured-lattice standards, and it adds that even 2^1000 quantum operations would fall far short of the attack’s cost for ML-KEM-512 and ML-DSA-44 [5]. CIRG also notes that delaying the transition would prolong reliance on RSA and elliptic-curve systems, which can be broken with far fewer quantum resources [5].
+The second conclusion is that long-term confidence in structured lattices has declined, even though concrete security margins at standardized parameters are unchanged. The November attack does not reduce the security of the standardized parameter sets, but CIRG writes that “it is reasonable to expect that the attack will be improved in the near future” [5], and a recent preprint argues that the rate at which attacks improve can no longer be assumed constant [6]. In CSA’s view, crypto-agility should therefore be treated as an operational requirement rather than an aspiration. Organizations should be able to replace a standardized algorithm within a single budget cycle, and CIRG recommends designing systems so that individual schemes “can be replaced quickly,” choosing the highest security level each application supports, and adopting hybrids that combine different mathematical families [5][7].
+Background
+NIST finalized its first three post-quantum standards in August 2024. ML-KEM (FIPS 203) handles key establishment and ML-DSA (FIPS 204) handles general-purpose signatures. Both rest on the hardness of Module Learning With Errors (Module-LWE) and related module-lattice problems. The third standard, SLH-DSA (FIPS 205), is a stateless hash-based signature scheme whose security depends only on properties of hash functions [8][9][10]. NIST IR 8547, finalized in October 2026, deprecates quantum-vulnerable public-key algorithms such as RSA and elliptic-curve cryptography after 2030 and disallows them after 2035 [11]. Most announced vendor roadmaps, hybrid TLS deployments, and hardware security module upgrades center on ML-KEM and ML-DSA. Module lattices are therefore becoming the dominant post-quantum dependency for most organizations.
+NIST anticipated this concentration. In March 2025 it selected HQC, a code-based KEM, as a backup to ML-KEM. The agency said explicitly that it wanted a fallback “based on different math” in case weaknesses were ever found in ML-KEM, and it expects a finalized HQC standard in 2027 [12]. CSA’s Quantum-Safe Security Working Group raised the same concern years earlier. Its 2021 analysis Confidence in Post-Quantum Algorithms measured how much cryptanalytic scrutiny each algorithm family had received, and it showed that structured lattices had a much shorter record of public cryptanalysis than older primitives [13]. Until 2026, that concern was largely theoretical. The new development is that AI systems have become productive cryptanalysts, and their first verified results have landed on lattice constructions.
+Machine-learning attacks on LWE are not new. Since 2022, the SALSA line of research has used transformer models to recover sparse secrets in reduced LWE instances [21]. A March 2026 IACR preprint reports that larger training sets with repeated examples allow recovery of denser secrets than before [14]. These data-driven approaches still apply only to small, sparse, or otherwise weakened parameters. The 2026 results are a different kind of contribution: frontier models acting as mathematical research agents that find new algorithmic ideas, which are then verified by human experts and, in the November case, by machine-checked proofs.
+Security Analysis
+The two 2026 results differ in kind as well as in consequence. The HAWK attack was a concrete break of a candidate scheme, while the November papers are an asymptotic result against the mathematical family behind the deployed standards. The subsections below examine each in turn, then consider what AI-assisted discovery means for security margins and where hybrid constructions do and do not help. Much of the evidence about how these results were produced comes from Anthropic itself, so this note attributes claims about model autonomy and effort to their source.
+The HAWK Withdrawal: A Proof of Concept for AI Cryptanalysis
+HAWK was a compact lattice signature scheme that NIST advanced to the third round of its additional-signature process in May 2026 [3]. On July 28, 2026, Anthropic researchers posted to NIST’s pqc-forum a result titled “HAWK-n Key Recovery Reduces to SVP in Dimension n/2 + 1.” The post stated that the attack “was found by Claude, with minimal technical guidance from people” [2]. Anthropic’s accompanying blog post credits Claude Mythos Preview. It also states that the model improved the best-known attack in about 60 hours of work, even though the scheme had “survived two rounds of expert human review over a period of two years” [1]. The attack exploits an automorphism of the power-of-two cyclotomic ring and halves the lattice dimension an attacker must solve. Under the AGPS’20 gate-count model, the estimated key-recovery cost for HAWK-512 falls from about 2^150 to 2^108, and for HAWK-1024 from 2^288 to 2^182. The authors recovered a HAWK-256 secret key end to end in a few hours on a single server [2]. Independent cryptographers confirmed the result on the forum within hours [2]. The HAWK team withdrew the scheme on July 29, because restoring the security margin would have required parameters large enough to remove HAWK’s compactness advantage [3].
+HAWK was a candidate, not a standard. The forum disclosure states that the result “does not impact Falcon, ML-DSA, or other lattice-based schemes” [2]. Its significance for security leaders lies in the process it revealed. According to Anthropic, a frontier model found a structural weakness that two years of candidate review had not surfaced, in roughly 60 hours of model work with limited human guidance; independent cryptographers verified the attack itself within hours [1][2]. Rapid breaks of NIST candidates are not new in themselves. In 2022, individual human researchers broke SIKE and Rainbow in short timeframes once they targeted them [22][23]. The novelty in 2026 lies in the agent doing the work rather than in speed alone. The same pqc-forum thread also contains a separate GPT-5.6-assisted HAWK attack posted the same day, which indicates that AI-assisted cryptanalysis is not confined to a single lab [2]. Anthropic’s July disclosure also reported an improved attack on seven-round AES-128, which likewise has no effect on production systems [1][6].
+The November Lattice Papers: Asymptotic Erosion of Structured Lattices
+The four papers Anthropic published on November 30 are a more direct test of confidence in the NIST standards. The lead paper is titled “Galactic quasi-polynomial quantum algorithms for integral and module lattices.” It describes a quantum algorithm for search Module-LWE and Module-SIS over power-of-two cyclotomic rings that runs in quasi-polynomial time when the module rank is fixed [4][15]. CIRG received the results on November 16 and published an assessment the same day as the release. CIRG states the asymptotic running time as n^(poly(k)·log n) for rank-k module lattices over rings of degree n [5]. The papers come with a Lean 4 formalization comprising 132 main theorem statements and 190 intermediate statements [4][15]. Machine-checked verification at this scale is rare for new cryptanalysis. It strengthens confidence in the correctness of the formalized mathematics, so the open question is the practical cost rather than whether the results hold.
+That practical cost is very large. The papers themselves describe the algorithms as “galactic” and “not practical for the parameter sets of ML-KEM and ML-DSA” [4][16]. Anthropic reports that it tried to turn the method into a practical attack on deployed schemes and could not [16]. The reason is structural. ML-KEM and ML-DSA keep the ring degree fixed at n = 256 and raise their security level by increasing the module rank k. The new algorithm’s advantage grows with n, so at standardized parameters it is much slower than existing attacks, which are themselves far out of reach [5][16]. Anthropic also reported no improvement in classical attacks on any mainstream lattice cryptosystem and no improvement in quantum attacks on unstructured lattices. Its companion papers strengthen the theoretical basis for unstructured-lattice schemes such as FrodoKEM [5][16].
+Even so, the result changes how the standards should be viewed. CIRG describes the significance as asymptotic. If these standards were scaled up along the degree dimension, their quantum security would grow much more slowly than previously believed, because the attack exploits the algebraic structure that makes ML-KEM and ML-DSA efficient [5]. As quoted by Tenable, Anthropic says the results lower its “long-term confidence in structured lattices,” while it still calls ML-KEM and ML-DSA “two of the strongest public key algorithms available” [16]. CIRG also notes, separately, recent classical attacks on structured lattices that are slightly subexponential [5]. Taken together, these observations suggest a body of evidence accumulating against structured lattices rather than a single isolated result.
+FN-DSA (Falcon), the forthcoming NIST signature standard, deserves explicit attention here. It is an NTRU-based structured-lattice scheme over power-of-two cyclotomic rings, the same ring family targeted by both 2026 results, and trade-press coverage reports that the lead November paper “recovers NTRU rank-one submodules” [15]. CIRG’s assessment does not address FN-DSA directly [5]. Pending further analysis, organizations should treat FN-DSA as subject to the same long-term confidence concerns as ML-KEM and ML-DSA.
+Why AI Changes the Confidence Calculus
+Security parameters for public-key cryptography are set against the best attacks currently known, with a margin to absorb future improvements. That margin assumes cryptanalysis advances at roughly the historical pace of human research. A December 2026 preprint, Post-AI Cryptography, challenges that assumption. Its authors argue that “the rate at which better attacks are found is no longer constant.” They propose a “confidence premium,” meaning the share of protection that exists only because some attacks have not yet been found, and they argue that AI-accelerated discovery steadily wears it down [6]. The framework is new and not yet peer reviewed. Its central observation is nonetheless consistent with 2026, which produced two verified lattice results and an AES result in roughly four months (July to November 2026).
+This has a specific consequence for organizations running long migrations. NIST and CSA guidance both warn of “store now, decrypt later” collection, in which adversaries may already be gathering ciphertext protected by today’s key exchange for decryption once quantum capability arrives [11][18]. That ciphertext must remain confidential for the life of the data. Where data needs ten to twenty years of confidentiality, a key-establishment choice made in 2026 must survive two decades of cryptanalysis that may be AI-accelerated. Security estimates that looked comfortable under a human-paced research model may deserve a wider margin of error. Because organizations cannot predict which algorithm will weaken, the useful response is to make replacement fast and cheap.
+Where Hybrids Do and Do Not Help
+Many organizations are deploying hybrid key exchange that pairs X25519 or ECDH with ML-KEM. That approach protects against an implementation flaw or classical break of ML-KEM during the transition, which was the rationale CSA described in Mitigating the Quantum Threat with Hybrid Cryptography [17]. It does not hedge against a quantum attack on module lattices, however, because a cryptographically relevant quantum computer would break the elliptic-curve component as well. CIRG accordingly recommends hybrids that “combine schemes based on different mathematical foundations” [5]. Table 1 summarizes how the current algorithm families relate to the 2026 findings.
+Table 1: Post-quantum algorithm families and exposure to 2026 findings
+Algorithm
+Standard / Status
+Mathematical basis
+Affected by 2026 AI results?
+Agility role
+ML-KEM
+FIPS 203 (final)
+Module lattices (structured)
+Asymptotically (quantum); not practically at n = 256 [5]
+Primary KEM; prefer ML-KEM-768/1024
+ML-DSA
+FIPS 204 (final)
+Module lattices (structured)
+Asymptotically (quantum); not practically [5]
+Primary signature; prefer ML-DSA-65/87
+FN-DSA (Falcon)
+Forthcoming NIST standard
+NTRU lattices (structured)
+Not assessed by CIRG; same ring family, and the lead paper recovers NTRU rank-one submodules [5][15]
+Treat as subject to structured-lattice concerns
+HAWK
+Withdrawn July 2026
+Module lattice isomorphism
+Yes, key-recovery cost substantially reduced [2][3]
+None
+FrodoKEM
+Not NIST-standardized
+Unstructured lattices
+No; theoretical foundations strengthened [5][16]
+Conservative lattice alternative
+HQC
+NIST selection March 2025; standard expected 2027
+Error-correcting codes
+No (attacks are specific to structured lattices) [15]
+Cross-family backup KEM
+SLH-DSA
+FIPS 205 (final)
+Hash functions
+No (attacks are specific to structured lattices) [15]
+Conservative signature for long-lived roots
+Recommendations
+The recommendations below follow directly from the analysis: continue migrating, raise parameter levels, diversify mathematical families, and build the capability to replace algorithms quickly. They are grouped by time horizon, from actions organizations can take now to the engineering investments that make future replacement routine.
+Immediate Actions
+Organizations should continue post-quantum migration without pause, and they should brief executive leadership and boards that the November 2026 lattice results do not justify delay. The assessments published to date, including CIRG’s and Anthropic’s own, conclude that ML-KEM and ML-DSA remain far stronger than the RSA and elliptic-curve systems they replace [5][16]. Security teams should update their cryptographic inventory so that every dependency on ML-KEM, ML-DSA, and the forthcoming FN-DSA (Falcon) is tagged by system, data classification, required confidentiality lifetime, and owning vendor. That inventory is the prerequisite for every later agility decision. Teams should also assign a named owner to monitor the NIST pqc-forum, CIRG statements, and AI-lab cryptanalysis disclosures. The HAWK case showed that a candidate can go from disclosure to withdrawal in about a day [2][3]. Retiring a finalized, widely deployed standard would take far longer, which is precisely why replacement capability must be built in advance.
+Short-Term Mitigations
+Over the next two to three quarters, organizations should select the highest security level each application can support, as CIRG recommends [5]. That means ML-KEM-768 or ML-KEM-1024 and ML-DSA-65 or ML-DSA-87 rather than the smallest parameter sets, wherever bandwidth and latency allow. For low-volume, long-lived signatures such as firmware signing roots, code-signing hierarchies, and certificate authority roots, SLH-DSA offers security grounded only in hash functions and is a sensible way to reduce lattice dependence [10]. Its large signatures and slower signing make it a poor fit for high-volume use, which is why it suits these roots specifically. Procurement should require vendors to state support timelines for HQC and SLH-DSA, documented algorithm-negotiation mechanisms, and the ability to rotate algorithms through configuration rather than firmware replacement. Where long-confidentiality data is involved, architects should evaluate cross-family hybrid key establishment (for example, ML-KEM combined with a code-based KEM once HQC is standardized) instead of relying only on classical-plus-lattice hybrids.
+Strategic Considerations
+Over the longer term, crypto-agility should be treated as an engineering property that is designed, measured, and tested. NIST’s CSWP 39, Considerations for Achieving Cryptographic Agility: Strategies and Practices, frames agility as the ability to replace algorithms in protocols, applications, and infrastructure without disrupting running systems [7]. Organizations should translate this framing into concrete controls. Cryptographic abstraction layers ensure that application code never names an algorithm directly, while centrally managed cryptographic policy allows a single change to propagate across systems. Key management systems need to support several algorithm families at once, and periodic “algorithm-swap drills” measure how long replacement actually takes. CSA recommends an internal target of retiring a compromised standardized algorithm across critical systems within one budget cycle.
+Organizations should also support CIRG’s call for NIST and other standards bodies to prioritize standardizing additional public-key cryptosystems based on diverse designs, “even at some cost in efficiency” [5]. Finally, organizations that themselves use AI models for security research should adopt responsible-disclosure practices consistent with those CIRG asks of frontier labs. That includes sharing what was tried, which systems resisted attack, and how much effort was spent [5]. The disclosures of 2026 were valuable largely because they were coordinated, verified, and published with supporting evidence.
+CSA Resource Alignment
+The most directly relevant CSA work is Post-Quantum Cryptography Key Management, published in 2026 by the Cloud Key Management Working Group [18]. That guide’s phased roadmap for modernizing cloud key management, including inventory, hybrid transition, and multi-algorithm key lifecycle support, is the operational basis for the agility recommendations in this note. The 2026 lattice findings raise the importance of its guidance on key management systems that can hold and rotate keys across algorithm families, since in practice an organization’s agility is often constrained by its least flexible key management dependency.
+CSA’s earlier Confidence in Post-Quantum Algorithms (2021) anticipated the central issue of this note [13]. By measuring the depth of cryptanalytic scrutiny each algorithm family had received, it argued that confidence comes from accumulated research effort, not from the date of standardization. AI-accelerated cryptanalysis compresses that effort. As a result, confidence assessments may need to be revisited more often than once per standards cycle. Organizations can use that paper’s methodology as a starting point for periodic internal reassessment.
+Mitigating the Quantum Threat with Hybrid Cryptography (2019) remains the CSA reference on hybrid constructions [17]. This note refines its guidance. Classical-plus-lattice hybrids still guard against implementation and classical failures, but protection against a future quantum attack on structured lattices requires hybrids that span different post-quantum mathematical families. The CSA AI Safety Initiative’s December 1 research note, Structured-Lattice Monoculture: AI-Found Quantum Attacks and PQC Migration, analyzes the concentration risk in more depth, and this note builds on it with an agility-focused program [19].
+Finally, the AI Controls Matrix (AICM) v1.1 provides the control framework for putting these recommendations into practice [20]. Its Cryptography, Encryption and Key Management (CEK) domain covers cryptographic inventory, algorithm lifecycle, and key rotation, and its Threat and Vulnerability Management domain supports the monitoring function recommended above. Mapping crypto-agility drills and algorithm-diversity requirements to AICM CEK controls gives organizations an auditable way to show readiness to replace an algorithm.
+References
+[1] Anthropic. “Discovering Cryptographic Weaknesses with Claude.” Anthropic Frontier Red Team, July 28, 2026.
+[2] Weis, S. et al. “HAWK-n Key Recovery Reduces to SVP in Dimension n/2 + 1.” NIST pqc-forum, July 28, 2026.
+[3] PostQuantumSecurity.org. “HAWK Withdrawn After an AI-Discovered Attack: What It Means for Post-Quantum Signatures.” PostQuantumSecurity.org, September 2026.
+[4] Anthropic. “Lattice Cryptography Papers and Lean 4 Formalization (formal-math repository).” GitHub, November 30, 2026.
+[5] Cryptography Incident Review Group. “Initial Assessment of Anthropic’s Findings on Lattice Cryptography.” CIRG, November 30, 2026.
+[6] Mohammadi Ruzbahani, A., Yazdinejad, A., and Karimipour, H. “Post-AI Cryptography: Is Cryptographic Security Ready for AI-Driven Cryptanalysis?” arXiv:2612.00760, December 1, 2026.
+[7] NIST. “Considerations for Achieving Cryptographic Agility: Strategies and Practices (CSWP 39).” NIST Computer Security Resource Center, December 19, 2025.
+[8] NIST. “FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard.” NIST, August 2024.
+[9] NIST. “FIPS 204: Module-Lattice-Based Digital Signature Standard.” NIST, August 2024.
+[10] NIST. “FIPS 205: Stateless Hash-Based Digital Signature Standard.” NIST, August 2024.
+[11] NIST. “NIST IR 8547: Transition to Post-Quantum Cryptography Standards.” NIST, October 2026.
+[12] NIST. “NIST Selects HQC as Fifth Algorithm for Post-Quantum Encryption.” NIST, March 11, 2025.
+[13] Cloud Security Alliance. “Confidence in Post-Quantum Algorithms.” CSA Quantum-Safe Security Working Group, February 2021.
+[14] Alfarano, A., Saxena, E., Wenger, E., Charton, F., and Lauter, K. “Improving ML Attacks on LWE with Data Repetition and Stepwise Regression.” IACR Cryptology ePrint Archive 2026/612, March 2026.
+[15] Quantum Computing Report. “Anthropic Publishes AI-Discovered Quasi-Polynomial Quantum Algorithm for Structured Lattices.” Quantum Computing Report, November 30, 2026.
+[16] Smith, B. “Anthropic’s Lattice Cryptography Papers: What They Mean for Post-Quantum Security.” Tenable, December 1, 2026.
+[17] Cloud Security Alliance. “Mitigating the Quantum Threat with Hybrid Cryptography.” CSA Quantum-Safe Security Working Group, June 2019.
+[18] Cloud Security Alliance. “Post-Quantum Cryptography Key Management.” CSA Cloud Key Management Working Group, August 2026.
+[19] Cloud Security Alliance AI Safety Initiative. “Structured-Lattice Monoculture: AI-Found Quantum Attacks and PQC Migration.” CSA Labs, December 1, 2026.
+[20] Cloud Security Alliance. “AI Controls Matrix (AICM) v1.1.” Cloud Security Alliance, June 22, 2026.
+[21] Wenger, E., Chen, M., Charton, F., and Lauter, K. “SALSA: Attacking Lattice Cryptography with Transformers.” arXiv:2207.04785 (NeurIPS 2022), July 2022.
+[22] Castryck, W. and Decru, T. “An Efficient Key Recovery Attack on SIDH.” IACR Cryptology ePrint Archive 2022/975, July 2022.
+[23] Beullens, W. “Breaking Rainbow Takes a Weekend on a Laptop.” IACR Cryptology ePrint Archive 2022/214, February 2022.
+← Back to Research Index
+LinkedIn
+X
+Facebook
+YouTube
+© 2009–2026 Cloud Security Alliance.
+All rights reserved.
+ABOUT CSA
+CSA Website
+Contact Us
+LEGAL
+Privacy Notice
+Terms & Conditions

@@ -1,0 +1,92 @@
+URL: https://letsencrypt.org/2026/12/03/crypto-algorithms
+
+Cryptographic Algorithm Plans and Recommendations - Let's Encrypt
+ Languages
+ English
+ Català
+ Čeština
+ Dansk
+ Deutsch
+ Greek
+ Español
+ Suomi
+ Français
+ עברית
+ Magyar
+ Bahasa Indonesia
+ Italiano
+ 日本語
+ 한국어
+ Polish
+ Português do Brasil
+ Русский
+ සිංහල
+ Srpski
+ Svenska
+ தமிழ்
+ Thai
+ Türkçe
+ Українська
+ Tiếng Việt
+ 简体中文
+ 繁體中文
+ Skip navigation links
+ Documentation
+ Get Help
+ Blog
+ Donate
+ Become a Sponsor
+ Current Sponsors & Funders
+ Get Involved
+ Donate
+ About Us
+ Let's Encrypt
+ Frequently Asked Questions (FAQ)
+ Policy and Legal Repository
+ Service Status
+ Statistics
+ Contact
+ Careers
+ Annual reports
+ Internet Security Research Group (ISRG)
+ Donate Now
+ Donate Now
+ Blog
+ Cryptographic Algorithm Plans and Recommendations
+ By Josh Aas · 
+ December 3, 2026
+ In light of recent warnings regarding the security of various cryptographic algorithms, including this week’s NSA advisory, we would like to provide some information about our plans going forward.
+Post-Quantum Plans
+Our engineers have been busy implementing support for post-quantum algorithms in TLS certificates. These will use the ML-DSA algorithm. Specifically, we have been building the software and infrastructure we need to issue Merkle Tree Certificates (MTCs).
+Given recent information, we will be accelerating this work. We do not have a specific timeline to announce, but we are aiming to make MTCs generally available in early February 2027. Timing depends on both our own progress and coordination with other PKI ecosystem stakeholders including root programs and browsers.
+We recommend that all ACME client developers implement support for MTCs. This includes adding support for profiles, ensuring ML-DSA is a supported algorithm, and adding support for acquiring landmark relative certificates. ACME client users should make sure to upgrade to the latest version.
+ECDSA Key Sizes
+Let’s Encrypt’s ECDSA roots and intermediates use 384 bit keys.
+For end-entity certificates, Let’s Encrypt currently supports two different ECDSA key sizes: 256 bits and 384 bits. Which one we issue depends on which key type the ACME client requests. We recommend that all ACME clients requesting ECDSA certificates default to requesting 384 bit certificates.
+RSA Key Sizes
+Let’s Encrypt’s RSA roots use 4096 bit keys and our RSA intermediates use 2048 bit keys. We may change our RSA intermediate certificates to larger key sizes, either 3072 or 4096 bits. We will announce any changes when plans are finalized.
+For end-entity certificates, Let’s Encrypt currently supports three different RSA key sizes: 2048 bits, 3072 bits, and 4096 bits. Which one we issue depends on which key type the ACME client requests. We recommend that all ACME clients requesting RSA certificates default to requesting 3072 bit certificates.
+Stay Tuned
+Things are moving quickly in this space, we will do our best to ensure our community stays updated.
+ Support Our Work
+ ISRG is a 501(c)(3) nonprofit organization that is 100% supported through the generosity of those who share our vision for ubiquitous, open Internet security. If you'd like to support our work, please consider getting involved, donating, or encouraging your company to become a sponsor.
+ Let's Encrypt is a free, automated, and open Certificate Authority brought to you by the nonprofit Internet Security Research Group (ISRG). Read all about our work in our Annual Report.
+ Legal Address
+ 548 Market St, PMB 77519
+ San Francisco,
+ CA
+ 94104-5401
+ USA
+ Send all mail or inquiries to:
+ PO Box 18666
+ Minneapolis,
+ MN
+ 55418-0666
+ USA
+ Subscribe for email updates about Let's Encrypt and other ISRG projects
+ © 2026 Internet Security Research Group
+ GitHub
+ LinkedIn
+ Terms
+ Privacy Policy
+ Trademark Policy

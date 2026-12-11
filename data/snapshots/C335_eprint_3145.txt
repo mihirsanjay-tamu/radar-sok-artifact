@@ -1,0 +1,72 @@
+
+The Deterministic Discrete-Logarithm Algorithm of Liu, Zhang and Ren Is Slower than Exhaustive Search below $2^{2^{2^{524279}}}$: A Parameter Fix, and an Extension to Every Elliptic Curve
+What a lovely hat
+Is it made out of 
+tin foil
+?
+Cryptology ePrint Archive
+                  Papers
+Updates from the last:
+7 days
+31 days
+6 months
+365 days
+Listing by year
+All papers
+Compact view
+Subscribe
+How to cite
+Harvesting metadata
+                  Submissions
+Submit a paper
+Revise or withdraw a paper
+Acceptance and publishing conditions
+                  About
+Goals and history
+News
+Statistics
+Contact
+                    Search
+Advanced search
+Paper 2026/3145
+The Deterministic Discrete-Logarithm Algorithm of Liu, Zhang and Ren Is Slower than Exhaustive Search below $2^{2^{2^{524279}}}$: A Parameter Fix, and an Extension to Every Elliptic Curve
+Ajitesh Saroha
+Abstract
+Liu, Zhang and Ren (IACR ePrint 2026/3020) give a deterministic algorithm for discrete logarithms in $\mathbb{F}_p^*$ and on prime-order elliptic curves over $\mathbb{F}_p$ in time $2^{O(b/\sqrt{\log\log b})}$, where $b=\lceil\log_2 p\rceil$, assuming a tensor contraction construction of OpenAI. We show that, as specified, the algorithm is slower than exhaustive search for every prime $2^{20}\le p<2^{2^{2^{524279}}}$: on this whole range each of its certification queries sums at least $2^{16}|G|^4$ terms. This statement is unconditional; it does not depend on whether the OpenAI construction is correct. The cause is a single parameter. The recursion in the authors' main contraction lemma has per-level budget $\lfloor\varepsilon\rho/2^d\rfloor$ with $\varepsilon=2^{-17}$, and $\rho$ grows like $\log\log b$, so the recursion cannot start until $\rho\ge 2^{17}$. Their proof of that lemma also needs $\rho\ge 2^{85}$. We give a sharper precision argument and prove that the lemma, with the same proof, holds for every $\varepsilon\in[2^{-17},1/128]$ and all $\rho\ge\max\{1/\varepsilon,\rho_A(\varepsilon)\}$, where $\rho_A(\varepsilon)$ is explicit. With $\varepsilon=1/128$ the recursion can start once $\log_2\log_2 b>504$, and the analysis is valid from $\log_2\log_2 b\approx 2.5\cdot 10^4$, instead of $\gtrsim 2^{87}$ for the written proof. We also show that up to 65,534 bits the algorithm stores more than $7.75\sqrt{|G|}$ group elements. Finally, we extend the algorithm to every elliptic curve over $\mathbb{F}_p$: under the same assumption and within the same bounds we compute the group structure, a basis, and discrete logarithms with a membership test, using the Weil and Tate pairings and a two-shift form of the authors' soundness argument. None of this affects any curve used in practice.
+Metadata
+        Available format(s)
+PDF
+Category
+Attacks and cryptanalysis
+Publication info
+Preprint. 
+Keywords
+discrete logarithm
+elliptic curves
+index calculus
+deterministic algorithms
+concrete thresholds
+Tate pairing
+Contact author(s)
+        ajiteshsaroha9
+ @ 
+gmail com
+History
+2026-12-04: approved
+2026-12-01: received
+See all versions
+Short URL
+https://ia.cr/2026/3145
+License
+CC BY
+BibTeX
+Copy to clipboard
+@misc{cryptoeprint:2026/3145,
+      author = {Ajitesh Saroha},
+      title = {The Deterministic Discrete-Logarithm Algorithm of Liu, Zhang and Ren Is Slower than Exhaustive Search below $2^{2^{2^{524279}}}$: A Parameter Fix, and an Extension to Every Elliptic Curve},
+      howpublished = {Cryptology {ePrint} Archive, Paper 2026/3145},
+      year = {2026},
+      url = {https://eprint.iacr.org/2026/3145}
+}
+    Note: In order to protect the privacy of readers, eprint.iacr.org
+    does not use cookies or embedded third party content.

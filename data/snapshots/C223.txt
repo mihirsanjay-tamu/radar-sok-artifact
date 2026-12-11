@@ -1,0 +1,230 @@
+URL: https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you
+
+ What This Week's Cryptography News Means for You | Electronic Frontier Foundation
+ Skip to main content
+ AboutContact
+Press
+People
+Opportunities
+IssuesFree Speech
+Privacy
+Creativity and Innovation
+Transparency
+International
+Security
+Artificial Intelligence
+Our WorkDeeplinks Blog
+Press Releases
+Events
+Legal Cases
+Whitepapers
+Podcasts
+Annual Reports
+Take ActionAction Center
+Volunteer
+Follow EFF
+ToolsPrivacy Badger
+Surveillance Self-Defense
+Certbot
+Atlas of Surveillance
+Cover Your Tracks
+Street Level Surveillance
+apkeep
+Shop
+DonateDonate to EFF
+Shop
+Giving Societies
+Sponsorships
+Other Ways to Give
+Membership FAQ
+ Email updates on news, actions,
+ and events in your area.
+ Join EFF Lists
+ Copyright (CC BY)
+Trademark
+Privacy Policy
+Thanks
+ Electronic Frontier Foundation 
+ Donate
+ If you use technology, this fight is yours.Donate today
+ Electronic Frontier Foundation 
+ AboutContact
+Press
+People
+Opportunities
+IssuesFree Speech
+Privacy
+Creativity and Innovation
+Transparency
+International
+Security
+Artificial Intelligence
+Our WorkDeeplinks Blog
+Press Releases
+Events
+Legal Cases
+Whitepapers
+Podcasts
+Annual Reports
+Take ActionAction Center
+Volunteer
+Follow EFF
+ToolsPrivacy Badger
+Surveillance Self-Defense
+Certbot
+Atlas of Surveillance
+Cover Your Tracks
+Street Level Surveillance
+apkeep
+Shop
+DonateDonate to EFF
+Shop
+Giving Societies
+Sponsorships
+Other Ways to Give
+Membership FAQ
+ What This Week's Cryptography News Means for You
+ DEEPLINKS BLOG 
+ By Jacob Hoffman-Andrews and Erica Portnoy
+December 3, 2026
+ What This Week's Cryptography News Means for You
+ Image by EFF (CC-by)
+ Português
+Español
+This week, news broke about encryption algorithms that will affect people’s privacy. It’s a big deal, but not the end of the world. There are already better algorithms available, and while it requires a big, urgent push from industry, the message for users is simple: keep your software up to date so you’ll get the upgraded algorithms as quickly as possible. Practice digital hygiene basics, like unique passwords and two-factor authentication. That way, even if one website or service becomes less secure, you will still be safe elsewhere.
+There were in fact two separate cryptography announcements this week, one of which has much larger immediate implications.
+The first piece of news shows that, against a big enough quantum computer, the post-quantum standard algorithms behave differently than expected. At impractically large key sizes, they don’t get stronger by as much as cryptographers thought. But this is a theoretical finding, not a practical one: no amount of computation can exist that would make it make a difference. It points at useful research directions for cryptographers, but for everyday people, “nothingburger” would be an overstatement, and it’s not the focus of this post.
+The second piece of news is more serious but harder to speak clearly about because the details are not public. NSA announced that AI companies disclosed “recent discoveries that impact the security of some cryptographic systems currently in use” and that this “presents a significant threat to cryptographic systems protecting sensitive information.” We can infer that this describes regular computers cracking regular (“classical”) algorithms because quantum computers aren’t big enough yet to make a difference, and because NSA’s main recommendation is to migrate to post-quantum algorithms even faster, which they wouldn’t do if those algorithms were horribly broken. So, this is probably about some other algorithm, like certain elliptic curves (which are used in ECDSA) or possibly RSA. Given the NSA recommendations, systems that aren’t ready for post-quantum should use high-strength versions of the algorithms already in use today.
+Some systems are already using safe algorithms, since the post-quantum migration has been in progress for some time. For instance, if your software is up to date, when you chat on iMessage* or Signal, your chats are already using post-quantum cryptography. Other end-to-end messaging protocols, like WhatsApp and RCS, haven’t yet upgraded. In an emailed response to our questions, Meta confirmed they're in the process of rolling out post-quantum protections for WhatsApp. Look out for news of updates for the services you use, and in the meantime consider exclusively using those apps that have confirmed post-quantum support.
+Many systems may be using algorithms that are not post-quantum, but are also not affected by this week’s news because they are using high-strength versions of today’s algorithms. Major websites, especially those that are providing infrastructure for businesses like Microsoft and Slack, should publish the status of their in-transit encryption so that their users can make decisions about their communications.
+As for web browsing, browser and certificate authority engineers are working on post-quantum support. Banks and major commercial and social platforms are likely to be as well. Even smaller sites will often use automatically updating tools that should update their security on their behalf. That leaves the long tail of smaller sites, but we won’t know for sure where the line is until more concrete details are available.
+“Deploy Post-Quantum Algorithms?”
+We’ve known for a long time that once a big enough quantum computer is developed, it will be able to break the kinds of public key cryptography that have been popular and successful for decades now: RSA and ECDSA (among others). Cryptographers have been inventing and testing new kinds of public key cryptography (“post-quantum”) designed to not be broken by quantum computers. Various algorithms have been tested and discarded, but one algorithm family has stood up to the tests and become standardized. This family includes ML-DSA and ML-KEM, and those algorithms are being integrated into various software, and that software is being deployed and updated.
+Meanwhile, quantum computers have been getting better, and earlier this year several advances in the field caused organizations to move up their timeline to migrate to post-quantum algorithms. However, the latest advances aren’t about faster quantum computers, they’re about new techniques to crack certain types of cryptography.
+What’s at Risk?
+National security agencies can and do capture internet data en masse to decrypt it when quantum computers later become available. This is called “harvest now, decrypt later.” What this week’s vulnerability is likely to change is that some of that harvested data is likely to become decryptable in the short term, without waiting for a big enough quantum computer. Specifically, data that was encrypted using the vulnerable algorithms will be decryptable.
+Separately, there’s the issue of faking certificates to perform live machine-in-the-middle (MITM) attacks. This type of attack is somewhat more targeted than a harvest now, decrypt later attack, but it is widely scalable. For instance, a country that controls internal internet traffic could use these weaknesses to forge a single certification authority (CA) certificate, and use that to forge additional certificates for any website for which they need to intercept traffic. Because MITM attackers need to intercept data live, we previously thought that MITMs breaking cryptography would not be a risk until a big enough quantum computer arrived, but this week’s news suggests that this is actually a risk today. 
+In both cases, private communications, passwords, and authentication tokens are potentially at risk, though the scale of what actually gets decrypted will depend on the yet-to-be-released details of the cryptographic weakness.
+What’s the Post-Quantum Migration Status?
+Software developers and internet companies are likely to respond quickly by updating their systems to new algorithms. That will involve changing server configurations, and often delivering software updates to end users. As always it’s a good idea to install those updates to make sure you have up-to-date security. In some cases, like Signal and iMessage, there are already changes in place to use post-quantum cryptography.
+In other cases, like the HTTPS protocol used on the web, post-quantum algorithms are only partly available. Handshaking—the initial step that a browser uses to set up secure communication with a webserver—is already PQ on many webservers, and it needs only an up-to-date browser to take advantage of it. That’s good because the handshake is by far the highest priority part of HTTPS to upgrade. However, PQ certificates for HTTPS are not yet widely available, though development is well under way. That doesn’t mean there’s nothing to do; high-strength versions of the algorithms already in use today are a temporary option available that many sites will quickly switch to as a stopgap. Though not every website will update in a timely manner, if a severe break does get revealed, browsers will hopefully take steps to mark weaker websites as less secure, so that people can make informed decisions.
+News like this can feel like the sword of Damocles—will the internet we love even exist tomorrow? Will we be able to communicate privately? The short answer is: yes, and yes, thanks to the hard work of mathematicians, cryptographers, software engineers, site reliability engineers, and the many others who help us exercise our right to privacy through cryptography. And as always, don’t let anyone tell you we need to weaken or backdoor encryption—securing what we have is hard enough!
+*Apple is an EFF donor. EFF donors do not influence our agenda or our positions.
+ Related Issues
+ End-to-End Encryption
+Encrypting the Web
+ Share It
+ Share on Mastodon
+ Share on Bluesky
+ Share on Facebook
+ Copy link
+ Related Updates
+Deeplinks Blog
+ by Joe Mullin
+ | December 4, 2026
+ Congress Could Put Encrypted Messaging at Risk in Next Week’s Defense Vote
+Congress is likely to vote next week on “must-pass” legislation that could include the STOP CSAM Act, a bill that threatens the privacy and security of anyone who uses encrypted messaging. In July, Senator Josh Hawley (R-MO) announced he had this legislation added to the Senate version of...
+Deeplinks Blog
+ by Thorin Klosowski
+ | November 24, 2026
+ Signal Moves to Block AI Agents
+Signal announced an update to its mobile apps on iOS and Android that seeks to curb issues with AI agents accessing private chats. This is a useful new barrier against a problem we’ve been highlighting this year in our Encrypt It Already campaign. And good news, it’s enabled...
+Deeplinks Blog
+ by Thorin Klosowski
+ | October 28, 2026
+ Victory! You Can Now Exclude Apps from Siri AI
+In the most recent update to Apple’s devices, iOS 27.2, the company has introduced a new setting to “Exclude Apps” from Siri AI, fulfilling one of our asks from our Encrypt It Already campaign earlier this year.One of our main concerns with new AI features on devices is how...
+Deeplinks Blog
+ by Joe Mullin
+ | October 22, 2026
+ Canadians Are Running Out Of Time To Oppose The Dangerous C-22 Surveillance Bill
+Bill C-22, Canada’s Lawful Access Act, passed the House and is before the Senate. It threatens encryption and expands surveillance. Learn more + sign the petition.
+Deeplinks Blog
+ by Josh Richman
+ | October 13, 2026
+ Privacy's Defenders Podcast: No Privacy Without Encryption 
+Three decades ago, the U.S government treated encryption like a weapon, and it took some unlikely heroes to set it free: a grad student, a junior lawyer, and a fledgling digital rights group who sued the federal government.
+Deeplinks Blog
+ by Thorin Klosowski
+ | September 18, 2026
+ How to Limit What Apple’s New Siri AI Can Access in iOS 27
+Apple’s new operating system is here, and along with it comes a new version of Siri, dubbed with two very familiar letters: AI. As the name suggests, this Siri power-up resembles an AI chatbot more than the often derided voice assistant you might be used to. It has...
+Deeplinks Blog
+ by Erica Portnoy, Thorin Klosowski
+ | September 18, 2026
+ Secure Messaging and AI Remain In Conflict Despite the Promise of TEEs
+Secure messaging platforms, like Signal, WhatsApp, and recently, encrypted RCS, operate on a straightforward assumption: the content at each end of a conversation is private to the participants in the conversation. End-to-end encryption helps provide the mathematical guarantees that the companies who operate these messaging platforms cannot access the...
+Deeplinks Blog
+ by Jillian C. York, Eva Galperin
+ | September 9, 2026
+ Digital Sovereignty: What It Is, What It Could Be
+The term “digital sovereignty” has become ubiquitous. European officials invoke it in debates about cloud infrastructure, AI, semiconductors, and platform regulation. Governments throughout the global majority use it to argue for greater control over data and communications infrastructure and boost their economies. Companies market “sovereign cloud”...
+Deeplinks Blog
+ by Thorin Klosowski
+ | June 18, 2026
+ Canada Is Forging Ahead with Its Dangerous Surveillance Bill 
+With no serious debate, including on proposed amendments, Canada is blazing full speed ahead with Bill C-22, which would threaten encryption and increase surveillance.
+Deeplinks Blog
+ by Thorin Klosowski
+ | May 12, 2026
+ Broken Promises: RIP Instagram’s End-to-End Encrypted DMs
+Last week, Instagram ended its opt-in, and therefore rarely used, end-to-end encryption feature. Years after publicly promising to provide the privacy protections of end-to-end encryption across its platforms by default, it instead gave up on that technical challenge. Now, we've all lost an option for safer...
+ Share on MastodonShare on BlueskyShare on Facebook
+ Related Issues
+End-to-End Encryption
+Encrypting the Web
+ Back to top
+ Follow EFF:
+ mastodon
+facebook
+instagram
+Blue Sky
+youtube
+flicker
+linkedin
+tiktok
+threads
+ Check out our 4-star rating on Charity Navigator.
+ Contact
+ General
+Legal
+Security
+Membership
+Press
+ About
+ Calendar
+Volunteer
+Victories
+History
+Internships
+Jobs
+Staff
+Diversity & Inclusion
+ Issues
+ Free Speech
+Privacy
+Creativity & Innovation
+Transparency
+International
+Security
+ Updates
+ Blog
+Press Releases
+Events
+Legal Cases
+Whitepapers
+EFFector Newsletter
+ Press
+ Press Contact
+ Donate
+ Join or Renew Membership Online
+One-Time Donation Online
+Giving Societies
+Corporate Giving and Sponsorship
+Shop
+Other Ways to Give
+ Copyright (CC BY)
+Trademark
+Privacy Policy
+Thanks
+ JavaScript license information

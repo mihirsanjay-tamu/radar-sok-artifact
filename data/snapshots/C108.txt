@@ -1,0 +1,105 @@
+SOURCE: https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-transitioning-to-post-quantum-cryptography
+RETRIEVED: 2026-12-09 by hunter-gov
+---
+
+ Industry Letter - December 3, 2026: Cybersecurity Advisory - Transitioning to Post-Quantum Cryptography | Department of Financial Services
+ Skip to main content
+DFS Global Navigation Header
+ Department of Financial Services
+ Consumer Information
+ Consumer Information
+ Auto Insurance
+ Banking and Sending Money
+ Disaster and Flood Resources
+ Drug Prices and PBMs
+ Fraud and Cyber Protection
+ Healthcare
+ Homeowners & Tenants
+ Small Business Resources
+ Student Loan Resources and Relief
+ More...
+ Applications & Filings
+ Applications & Filings
+ Application Fees & Assessments
+ Pharmacy Benefit Managers
+ Banks and Trusts
+ Insurance Agents & Brokers
+ Insurance Companies
+ Mortgage Companies
+ Virtual Currency Businesses
+ More...
+ Industry Guidance
+ Industry Guidance
+ AI Safety & the RAISE Act
+ Cybersecurity Resource Center
+ Climate Change
+ Diversity, Equity and Inclusion
+ Health Equity
+ Innovation
+ Enforcement & Discipline
+ Circular Letters
+ Industry Letters
+ Regulatory & Legislative Activities
+ Reports & Publications
+ Reports & Publications
+ Newsroom
+ Examinations & Exam Reports
+ DFS Annual Reports
+ Other Reports
+ Hearings
+ Weekly Bulletins
+ About Us
+ About Us
+ Contact Us
+ File a Complaint or Appeal
+ Careers With DFS
+ Newsroom
+ Procurement
+ Search
+ Submit search
+ DFS Portal
+ Industry Letter - December 3, 2026: Cybersecurity Advisory - Transitioning to Post-Quantum Cryptography
+SHARE
+ Home
+ Industry Guidance
+ Industry Letters
+ Industry Letter - December 3, 2026: Cybersecurity Advisory - Transitioning to Post-Quantum Cryptography
+Industry Letter
+Date: December 3, 2026
+To: Organizations and Individuals Regulated by the Department of Financial Services 
+Re: Cybersecurity Advisory: Transitioning to Post-Quantum Cryptography 
+The New York State Department of Financial Services (“DFS” or “Department”) is issuing this advisory to DFS-regulated entities regarding rapid advancements in quantum computing technologies and artificial intelligence that may compromise the security of current, widely-used encryption and digital signature algorithms. In sum, these advances may threaten the means with which many information systems currently protect the confidentiality and integrity of data, including but not limited to Nonpublic Information such as passwords and access measures. 
+The Department encourages regulated entities to work with their internal and external cybersecurity personnel to review the National Security Agency’s (“NSA”) December 2, 2026 Cybersecurity Advisory regarding immediate actions that entities should take to reduce their risk exposure to this threat. Among other things, the NSA’s advisory recommends inventorying where cryptography is already used and taking actions to update certain services. Regulated entities should utilize their asset inventories, required by Section 500.13 of the Cybersecurity Regulation, to expedite this process. 
+Additional resources from the Cybersecurity and Infrastructure Security Agency (“CISA”) can provide regulated entities with additional, longer-term measures to meaningfully reduce the threat. The Department also strongly recommends that regulated entities consider how these technological advances affect their Risk Assessments required by Section 500.9 of the Cybersecurity Regulation. Regulated entities should consider third-party risk and steps Third-Party Service Providers are taking to mitigate this threat. 
+For additional steps to consider, review the Department’s May 21, 2026 guidance on Measures Regulated Entities Should Consider in a Heightened Cybersecurity Threat Environment. 
+Additional Resources  
+The NSA’s Cybersecurity Advisory on Immediate Actions to Push Toward Post-Quantum 
+CISA’s Resources on Post-Quantum Cryptography 
+CISA, the NSA, and the Australian Cyber Security Centre’s Post Quantum Questions to Ask Your Vendors 
+The Department’s Measures Regulated Entities Should Consider in a Heightened Cybersecurity Threat Environment 
+For more information about compliance with the DFS Cybersecurity Regulation, visit the DFS Cybersecurity Resource Center. 
+Have a question or need help? Check our FAQs. If you still need help, contact DFS.
+ Who We Supervise
+Institutions That We Supervise
+The Department of Financial Services supervises many different types of institutions. Supervision by DFS may entail chartering, licensing, registration requirements, examination, and more.
+ Learn More
+Department of Financial Services
+About Us
+ Mission and Leadership
+ Advisory Boards
+ Institutions That We Supervise
+ Contact Us
+State Laws & Regulations
+ State Codes, Rules & Regulations (NYCRR)
+ State Laws (LBDC)
+ State Bills & Laws (Senate)
+Website
+ Accessibility & Reasonable Accommodations
+ Disclaimer
+ Privacy Policy
+ Site Map
+Language Assistance
+ Language Access Policies and Plans
+ Department of Financial Services
+CONNECT WITH US
+

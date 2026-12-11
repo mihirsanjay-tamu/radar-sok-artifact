@@ -1,0 +1,84 @@
+URL: https://openai.com/index/joint-statement-post-quantum-cryptography/
+Joint statement on transition to post-quantum cryptography | OpenAI
+Skip to main contentResearch
+Products
+Business
+Developers
+Company
+Foundation(opens in a new window)
+Log inTry ChatGPT(opens in a new window)
+Research
+Products
+Business
+Developers
+Company
+Foundation(opens in a new window)
+Try ChatGPT(opens in a new window)Login
+OpenAIDecember 2, 2026
+Security
+Joint statement on transition to post-quantum cryptography
+A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle.
+Share
+We strongly support the guidance issued⁠(opens in a new window) by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.
+Cybersecurity
+2026
+Author
+OpenAI
+Keep reading
+View all
+Democratic governance of frontier AI, part II: Empowering cyber defenders
+Global AffairsOct 21, 2026
+Expanding AI access across every level of US government
+Global AffairsSep 10, 2026
+Strengthening NATO and allied cyber defenses with AI
+Global AffairsNov 17, 2026
+ResearchResearch Index
+Research Overview
+Economic Research
+Latest AdvancementsGPT-6.2
+GPT-6.1 Sol
+GPT-6 Astra
+GPT-5.6
+SafetyDeployment Safety(opens in a new window)
+Security & Privacy
+Trust & Transparency
+ProductsChatGPT(opens in a new window)
+ChatGPT Business(opens in a new window)
+ChatGPT Enterprise(opens in a new window)
+ChatGPT for Education(opens in a new window)
+Codex
+Dots(opens in a new window)
+Release Notes
+API PlatformOverview
+API Log In(opens in a new window)
+Docs(opens in a new window)
+BusinessOverview
+Solutions
+Resources
+Plugins
+Customer Stories
+Partner Network
+Contact Sales
+DevelopersPlugins(opens in a new window)
+Models(opens in a new window)
+Docs(opens in a new window)
+Resources(opens in a new window)
+Developer Forum(opens in a new window)
+CompanyAbout Us
+Our Charter
+Careers
+News
+SupportHelp Center(opens in a new window)
+OpenAI Status(opens in a new window)
+MoreStories
+Academy
+Supply Co.
+Livestreams
+Podcast
+RSS
+Terms & PoliciesTerms of Use
+Privacy Policy
+Other Policies 
+(opens in a new window)(opens in a new window)(opens in a new window)(opens in a new window)(opens in a new window)(opens in a new window)(opens in a new window)
+OpenAI © 2015–2026Your privacy choices
+EnglishUnited States

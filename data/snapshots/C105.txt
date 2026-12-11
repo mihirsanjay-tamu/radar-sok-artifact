@@ -1,0 +1,110 @@
+SOURCE: https://www.cyber.gc.ca/en/guidance/advances-artificial-intelligence-reinforce-need-prepare-future-cryptographic-threats
+RETRIEVED: 2026-12-09 by hunter-gov
+NOTE: Date is the printed "Date modified".
+---
+
+ Advances in artificial intelligence reinforce the need to prepare for future cryptographic threats - Canadian Centre for Cyber Security
+Skip to main content
+Skip to "About government"
+Language selection
+Françaisfr
+ Government of Canada / Gouvernement du Canada
+Search
+Search
+Search
+Menu
+Main Menu 
+Jobs and the workplace
+Immigration and citizenship
+Travel and tourism
+Business and industry
+Benefits
+Health
+Taxes
+Environment and natural resources
+National security and defence
+Culture, history and sport
+Policing, justice and emergencies
+Transport and infrastructure
+Canada and the world
+Money and finances
+Science and innovation
+Manage life events
+Canada.ca
+Canadian Centre for Cyber Security
+Cyber security guidance
+ Advances in artificial intelligence reinforce the need to prepare for future cryptographic threats
+Recent advances in frontier artificial intelligence (AI) have accelerated research into complex mathematical and cryptographic problems. This research could affect the security of some types of cryptography. The Canadian Centre for Cyber Security (Cyber Centre) is monitoring these developments closely.
+This raises questions about how quickly weaknesses in cryptographic systems could be discovered. While there is currently no evidence that these advances have broadly compromised modern encryption, they highlight how rapidly the technologies affecting digital security are evolving.
+At the same time, organizations are already preparing to move to post-quantum cryptography. It is designed to withstand attacks from a future cryptographically relevant quantum computer (CRQC). A CRQC is a quantum computer powerful enough to break the public-key cryptography widely used today.
+AI and quantum computing present different threats, but both highlight the importance of preparing for changes in cryptographic security. Organizations need to begin transitioning to stronger, more adaptable protections before existing technologies become vulnerable.
+What this means for Canadians
+Recent AI developments do not mean that online banking, government services, private communications or other digital services have suddenly become unsafe. Canadians can keep trusting the encryption they rely on today.
+Canadians should continue to follow recommended cyber security practices, including keeping devices and software updated, enabling multifactor authentication, and following the advice and guidance published by the Cyber Centre.
+Preparing for future cryptographic threats is primarily the responsibility of organizations and technology providers that develop and operate digital systems.
+By taking action now, these organizations can help ensure that Canadians' personal information and essential services remain protected as technology evolves.
+Why organizations must act now
+Waiting is not an option. Encryption is built into almost everything we use, including apps, networks, cloud services, software, hardware and connected devices. Updating all of it is a big job that takes years, not months.
+Some older equipment cannot be updated at all once it is in use. This includes security features built into hardware and firmware. Organizations may be left with lasting weaknesses or costly replacements.
+The risk is also real today. Attackers can collect encrypted information now and unlock it later, once the technology to do so exists. Information that needs to stay private for many years may already be at risk.
+Start now: find out where encryption is used, work with suppliers, test new solutions and replace technology that cannot support new standards.
+What organizations should do
+The Cyber Centre calls for the Government of Canada and organizations to complete the migration of high-priority systems by 2031 and remaining systems by 2035.
+Organizations should treat these preparations as a priority today, accelerating their transition where risks warrant it, particularly for systems protecting sensitive information or requiring significant time to upgrade.
+The Cyber Centre recommends that organizations focus on the following key actions outlined in the roadmap:
+Assign responsibility: Designate an executive lead, establish governance and include post-quantum cryptography in budgets, plans and procurement.
+Identify dependencies: Inventory vulnerable public-key cryptography across systems, services, hardware, firmware and third-party products.
+Prioritize migration: Address critical services, externally exposed systems, information that must remain confidential for years, and technologies that are difficult to update.
+Engage suppliers: Ask what standards their products will support, when updates will be available and whether deployed equipment can be upgraded.
+Build cryptographic agility: Ensure algorithms, keys and protocols can be changed securely as standards and threats evolve.
+Legacy cryptography needs to be replaced as soon as possible. If post-quantum cryptography is not yet available, use cryptography recommended by the Cyber Centre in its Cryptographic algorithms for UNCLASSIFIED, PROTECTED A, and PROTECTED B information guidance, and configure it at high security levels.
+Equipment manufacturers and service providers are critical to the transition
+Organizations cannot migrate to post-quantum cryptography without the support of their equipment manufacturers and service providers. Key actions include:
+Build in cryptographic agility: Engineer products so that algorithms can be swapped through updates, rather than by replacing hardware.
+Implement approved standards: Build the post-quantum algorithms recommended by the Cyber Centre into products and services.
+Protect products already deployed: Make post-quantum capability available as an update for the products customers already own, not only in new releases.
+Share plans with customers: Publish clear post-quantum roadmaps and end-of-life guidance so customers can plan their own migrations.
+Looking ahead
+AI is advancing rapidly, and its implications for cryptographic security will continue to evolve. Anticipating technological change is more effective than reacting after vulnerabilities emerge.
+The Cyber Centre will continue to monitor and assess advances in AI, quantum computing and cryptographic security, and update its guidance as new evidence becomes available.
+Canadians should remain confident in today's digital protections. Organizations, however, must use the time available to strengthen those protections for tomorrow.
+Cyber Centre guidance
+Roadmap for the migration to post-quantum cryptography for the Government of Canada (ITSM.40.001)
+Preparing your organization for the quantum threat to cryptography (ITSAP.00.017)
+Cryptographic algorithms for UNCLASSIFIED, PROTECTED A, and PROTECTED B information (ITSP.40.111)
+Contact
+For questions or issues, contact the Canadian Centre for Cyber Security at contact@cyber.gc.ca.
+Date modified: 
+2026-12-05
+About this site
+Government of Canada
+All contacts
+Departments and agencies
+About government
+Themes and topics
+Jobs
+Immigration and citizenship
+Travel and tourism
+Business
+Benefits
+Health
+Taxes
+Environment and natural resources
+National security and defence
+Culture, history and sport
+Policing, justice and emergencies
+Transport and infrastructure
+Canada and the world
+Money and finance
+Science and innovation
+Indigenous Peoples
+Veterans and military
+Youth
+Manage life events
+Government of Canada Corporate
+Social media
+Mobile applications
+About Canada.ca
+ Terms and conditions
+ Privacy
+

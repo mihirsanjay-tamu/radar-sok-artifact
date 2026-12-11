@@ -1,0 +1,308 @@
+[2612.02416] Thermodynamic limits of a quasi-polynomial quantum algorithm for module lattices
+Skip to main content
+Search
+Submit
+Donate
+Log in
+Search arXiv
+Press Enter to search · Advanced search
+Quantum Physics
+arXiv:2612.02416 (quant-ph)
+[Submitted on 1 Dec 2026]
+Title:Thermodynamic limits of a quasi-polynomial quantum algorithm for module lattices
+Authors:Ralf Riedinger
+View a PDF of the paper titled Thermodynamic limits of a quasi-polynomial quantum algorithm for module lattices, by Ralf Riedinger
+View PDF
+HTML (experimental)
+Abstract:Recently, Anthropic released a quantum algorithm with quasi-polynomial running time for integral and module lattices, which underlie several post-quantum cryptography schemes, including ML-KEM. However, asymptotic complexity does not settle whether an algorithm can be executed physically. The authors, and independent experts, acknowledge that the algorithm is not practical, does not impact the security of ML-KEM or ML-DSA, and would require galactic resources. Here, we quantify its cost using computational speed limits, and find that the algorithm is thermodynamically impossible to evaluate within $10^{14}$ years for relevant problem sizes. Each class state, the central resource of the algorithm, is prepared on an initialized register that evolves into an orthogonal state, subject to the Landauer limit and the Margolus--Levitin bound. Due to the large number of class states required, the algorithm requires more action than all matter inside the cosmic event horizon can supply until star formation ceases, for lattices of rank $m\gtrsim250$. The entropy of the consumed states exceeds the corresponding erasure and memory budgets even earlier. Therefore, the algorithm cannot be executed in our universe within this time at any scale where it provides an advantage. Its cost is not just galactic, but beyond cosmological.
+Subjects:
+Quantum Physics (quant-ph)
+Cite as:
+arXiv:2612.02416 [quant-ph]
+(or
+arXiv:2612.02416v1 [quant-ph] for this version)
+https://doi.org/10.48550/arXiv.2612.02416
+Focus to learn more
+arXiv-issued DOI via DataCite (pending registration)
+Submission history
+From: Ralf Riedinger [view email]
+[v1]
+Tue, 1 Dec 2026 18:51:41 UTC (34 KB)
+Full-text links:
+Access Paper:
+View a PDF of the paper titled Thermodynamic limits of a quasi-polynomial quantum algorithm for module lattices, by Ralf Riedinger
+View PDF
+HTML (experimental)
+TeX Source
+view license
+Current browse context:
+quant-ph
+< prev
+|
+next >
+new
+|
+recent
+| 2026-12
+References & Citations
+INSPIRE HEP
+SciX
+Google Scholar
+Semantic Scholar
+export BibTeX citation
+Loading...
+BibTeX formatted citation
+×
+loading...
+Data provided by:
+Bookmark
+Bibliographic Tools
+Bibliographic and Citation Tools
+Bibliographic Explorer Toggle
+Bibliographic Explorer (What is the Explorer?)
+Connected Papers Toggle
+Connected Papers (What is Connected Papers?)
+Litmaps Toggle
+Litmaps (What is Litmaps?)
+scite.ai Toggle
+scite Smart Citations (What are Smart Citations?)
+Code, Data, Media
+Code, Data and Media Associated with this Article
+alphaXiv Toggle
+alphaXiv (What is alphaXiv?)
+Links to Code Toggle
+CatalyzeX Code Finder for Papers (What is CatalyzeX?)
+DagsHub Toggle
+DagsHub (What is DagsHub?)
+GotitPub Toggle
+Gotit.pub (What is GotitPub?)
+Huggingface Toggle
+Hugging Face (What is Huggingface?)
+ScienceCast Toggle
+ScienceCast (What is ScienceCast?)
+Demos
+Demos
+Replicate Toggle
+Replicate (What is Replicate?)
+Spaces Toggle
+Hugging Face Spaces (What is Spaces?)
+Spaces Toggle
+TXYZ.AI (What is TXYZ.AI?)
+Related Papers
+Recommenders and Search Tools
+Link to Influence Flower
+Influence Flower (What are Influence Flowers?)
+Core recommender toggle
+CORE Recommender (What is CORE?)
+Author
+Venue
+Institution
+Topic
+About arXivLabs
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.
+Which authors of this paper are endorsers? |
+Disable MathJax (What is MathJax?)
+We gratefully acknowledge support from our major funders,
+member institutions, ,
+and all contributors.
+About ·
+Help ·
+Contact ·
+Subscribe ·
+Copyright ·
+Privacy ·
+Accessibility ·
+Operational Status (opens in new tab)
+
+
+Thermodynamic limits of a quasi-polynomial quantum algorithm for module lattices
+R. Riedinger1, 2, ∗ 1Institut fu¨r Quantenphysik und Zentrum fu¨r Optische Quantentechnologien, Universita¨t Hamburg, 22761 Hamburg, Germany
+2The Hamburg Centre for Ultrafast Imaging, 22761 Hamburg, Germany (Dated: December 2, 2026)
+Recently, Anthropic released a quantum algorithm with quasi-polynomial running time for integral and module lattices, which underlie several post-quantum cryptography schemes, including ML-KEM. However, asymptotic complexity does not settle whether an algorithm can be executed physically. The authors, and independent experts, acknowledge that the algorithm is not practical, does not impact the security of ML-KEM or ML-DSA, and would require galactic resources. Here, we quantify its cost using computational speed limits, and find that the algorithm is thermodynamically impossible to evaluate within 1014 years for relevant problem sizes. Each class state, the central resource of the algorithm, is prepared on an initialized register that evolves into an orthogonal state, subject to the Landauer limit and the Margolus–Levitin bound. Due to the large number of class states required, the algorithm requires more action than all matter inside the cosmic event horizon can supply until star formation ceases, for lattices of rank m ≳ 250. The entropy of the consumed states exceeds the corresponding erasure and memory budgets even earlier. Therefore, the algorithm cannot be executed in our universe within this time at any scale where it provides an advantage. Its cost is not just galactic, but beyond cosmological.
+
+arXiv:2612.02416v1 [quant-ph] 1 Dec 2026
+
+Quantum and classical computers are systems governed by the laws of physics, which fundamentally limit their capacity to execute algorithms: irreversible operations dissipate at least kBT ln 2 per erased bit [1], and a system with average energy E above its ground state needs at least a time πℏ/2E to evolve into an orthogonal state [2], which bounds the number of operations per unit of energy and time [2, 3]. Applied to the universe as a whole, these bounds limit the computation performed since the big bang to about 10120 operations [4], and in an accelerating universe the total future information processing of any observer is finite [5]. Reversible quantum computation evades the first bound, and the second applies only to orthogonal evolution. In contrast to such speed limits [2], a bound on the work W that operates an autonomous quantum computer for a time t was recently derived for quantum search [6], following earlier thermodynamic comparisons of classical and quantum search [7]: finding o√ne of 2n elements with probability Ps requires W t ≥ ℏ 2nPs − 1, and a ballistic implementation saturates this bound. Applied to all matter-energy within the cosmic event horizon, it implies that keys longer than 830 bits cannot be recovered deterministically by quantum search before star formation ceases.
+Asymptotic complexity, in contrast, states how the cost of an algorithm scales, but not whether it can be executed at all. Quantum algorithms with quasi-polynomial running time for integral lattices and for module lattices over power-of-two cyclotomic rings are a recent example [8]. They imply an asymptotic quantum attack on module learning with errors (Module-LWE), the hardness assumption of ML-KEM [9], for parameter families that extend the ML-KEM parameter sets to growing ring degree [8, 9]. The authors, as well as independent
+∗ ralf.riedinger@uni-hamburg.de
+
+experts [10], describe the algorithms as “galactic” and point out that they are not practical for the parameter sets of ML-KEM [8]. This leaves open whether they are executable in principle at any problem size where they outperform known methods.
+Here, we show that they are not, within the 1014 years until star formation is expected to cease. We evaluate the number of quantum states that the algorithm prepares, directly from the parameter tables of Ref. [8], and compare it with the resources available in the observable universe. As each of these states is prepared in an initialized register that evolves into an orthogonal state, the Margolus–Levitin bound applies to every copy used in the algorithm, and the required action exceeds the cosmic budget by a factor of at least 2465 in the regime where the algorithm provides an advantage over known algorithms. In addition, we show that the entropy of the consumed states can neither be erased nor held within cosmic limits.
+Cost structure.—The core of the algorithm is a decoder for an integral lattice Λ of rank m, which finds the lattice point within distance 1/2 of a target [8]. Via an embedding into an integral lattice J of rank r = m + 1, this reduces to finding vectors of norm one, which correspond to reflections that form a subgroup H of a finite 2-group Γ acting on J♯/2κJ, where J♯ is the dual lattice. The subgroup is hidden by a “class state”, a Gaussian-weighted superposition over the bases of J♯. Generators of H are obtained by subgroup-state conversion [11], which combines states by linear algebra over F2, in close analogy to Kuperberg’s sieve [11, 12]: in each of the κ − 1 levels of a central series of Γ, about w ≈ r2 states that hide H modulo one level are combined into a single state that hides H modulo the next. A single run thus consumes of the order of wκ−1 class-state copies. The modulus must satisfy 2κ ≥ 8R, where R = 144m2 is the squared norm of a known set of short dual vectors, such
+
+2
+
+that κ = ⌈log2(1152 m2)⌉ ≈ 2 log2 m + 10 and the copy number scales quasi-polynomially, as 2O(log2 m). Through Regev’s quantum step [13], the decoder yields a discrete Gaussian sampler, the subroutine of all module-lattice results of Ref. [8].
+The construction of Part 5 of Ref. [8] (Theorem 32.16 therein) prepares, per computation of the hidden subgroup,
+
+Nc(m) ≈ 2µ¯ (r2 + 1)κ−2, κ = ⌈log2 8R⌉, (1)
+copies, with µ¯ ≈ r2, fewer than the construction of Part 1 (Theorem 5.2 therein); the factor 2 stems from the lifting algorithm (Appendix A). A variant that treats two bits per conversion (Theorem 37.13 therein) is cheaper only for Gram matrices of low rank modulo 2, as for the forms used by the Gaussian sampler, but not for rotations of Zm, the problem we compare with below (Sec. 31.5 therein). We therefore use Eq. (1) for this comparison, which reproduces the values stated in Ref. [8] to better than 1%. Nc is, in fact, a lower bound for the total cost, as it neglects at least about 239 executions of the decoding circuit per halving of the norm of the dual vectors at m = 1024 (Sec. 8 of Ref. [8]), and the number of halvings. Thus, strictly speaking, the limits provided here are for a single hidden-subgroup computation, not the entire algorithm.
+Speed limit.—We consider an autonomous, closed quantum computer powered by work W and running for a time t [6]. A system with mean energy E above its ground state needs at least a time πℏ/2E to evolve into an orthogonal state [2]. In Ref. [8], each class-state copy is prepared by its own circuit on a fresh register, from |0⟩ into the class state. The two are orthogonal, as every basis state of the class state encodes a positive-definite Gram matrix and a matrix in Hermite normal form with positive pivots, i.e., a nonzero string, up to the preparation error bounded in Ref. [8]. Each preparation therefore requires an action of at least πℏ/2, where the energy is that of the subsystem carrying it out, i.e., the register and the control that drives it. The same holds exactly for the nonzero dependency register of each conversion, and up to corrections exponentially small in r2 for the other fresh registers [14] (Appendix B). Parallel preparation does not reduce the total action, as the energies of simultaneously active subsystems add [3, 6]. Hence, running the algorithm within a time t requires the work
+
+W ≥ πℏNc .
+
+(2)
+
+2t
+
+For the largest conceivable resources for a cryptographic
+task, we take, as in Ref. [6], all baryonic and dark
+matter inside the cosmic event horizon, converted into Wc = 4.62 × 1069 J using the cosmological parameters of Ref. [15]. This assumes the complete conver-
+sion of rest mass into energy above the ground state
+and is thus an upper bound. We fix the runtime to t = 1014 years, until star formation is expected to cease
+
+log2 (orthogonal steps, operations)
+
+1400 1200 1000 800 600 400 200
+0
+
+Part 1 (Thm. 5.2) Part 5 (Thm. 32.16) 20:146m (classical, heur.) 20:1235m (quantum, QRACM)
+
+cosmic budget 2415:1
+
+102
+
+103
+
+lattice rank m
+
+excluded
+104
+
+FIG. 1. Cost of the quasi-polynomial lattice algorithm and the cosmic budget. Class-state copies per computation of the hidden subgroup in Ref. [8] versus lattice rank m, for the constructions of Part 1 (red, Theorem 5.2 therein) and Part 5 (blue, Eq. (1)). Each copy requires one orthogonal evolution; for the known algorithms we count one orthogonal step per operation. Steps arise from the integer number of levels κ. Horizontal line: cosmic budget of 2415.1 orthogonal steps; the shaded region above it is excluded by the Margolus–Levitin bound. Dashed and dotted lines: known algorithms for the same problem, 20.146m (classical, heuristic) and 20.1235m (quantum, with quantum random access to classical memory) [8]. Open circles: algorithm exceeds the budget (m ≈ 250), classical algorithm reaches it (m ≈ 2840), and algorithm overtakes the classical heuristic (m ≈ 6000).
+
+TABLE I. Bounds on the algorithm of Ref. [8] (Part 5), with
+the lattice rank m from which each is exceeded. Nc: Eq. (1); S ≈ Ncr2(κ − 1): entropy of the consumed class-state registers; budgets for Wc = 4.62 × 1069 J and t = 1014 years.
+
+Bound (registers) Margolus–Levitin (all) Landauer, 2.7 K (erased) Landauer, TdS (erased) Held energy, 2.7 K (kept) Held energy, TdS (kept) Memory (kept)
+
+required Nc steps
+S bits S bits S bits S bits S bits
+
+budget
+2415.1 2306.4 2406.4 2306.4 2406.4 2407.5
+
+m≳ 249 86 208 86 208 212
+
+(see Ref. [6] for this choice), which yields a cosmic budget of 2Wct/πℏ = 2415.1 orthogonal steps, i.e. elementary operations in the sense of Ref. [3]. Realistic implementations also require error correction, which is irreversible and thus subject to Landauer’s bound [1, 6], but has no fundamental lower bound on its amount, and is thus neglected here.
+Results.—Figure 1 compares Nc(m) with the cosmic budget and with known algorithms for the problem that the decoder solves directly, finding an orthonormal basis of a rotated Zm [8]. The copy number exceeds the budget for m ≳ 250, where the best known classical al-
+
+3
+
+gorithm needs about 237 operations to leading order. Its running time 20.146m follows from lattice sieving in time 20.292β [16] with block size β ≈ m/2, which suffices for rotations of Zm [17], and stays within the budget up to m ≈ 2840. The quasi-polynomial algorithm becomes faster than this classical heuristic only at m ≈ 6000, with Nc ≈ 2880, and faster than the quantum algorithm, 20.1235m, at m ≈ 7300, with Nc ≈ 2899. By Eq. (2), executing it at m ≈ 6000 within 1014 years requires 10210 J of work, 10140 times Wc. Hence, the algorithm can only be run for parameters where known algorithms need fewer than 237 operations. Conversely, no lattice rank is both executable within 1014 years and advantageous. Speeding up does not help, as a shorter runtime increases the required work beyond Wc, and slowing down would exceed the runtime we grant.
+Uncomputation or erasure.—Even stronger limits arise from the registers that the algorithm consumes. After the embedding of a copy into the regular representation of Γ (Lemma 32.11 of Ref. [8]), its register purifies the state that the algorithm continues to use. Its reduced state is an equal mixture over the cosets of the hidden subgroup, with an entropy of about log2[Γ : H] ≈ r2(κ − 1) bits. In total, the consumed registers carry an entropy S ≈ Ncr2(κ − 1), about 2626 bits at m = 1024 (Appendix B). Intermediate measurements can be deferred, as in Ref. [8] for Regev’s quantum step, but a consumed register can only be returned to |0⟩ by uncomputation or by erasure.
+Erasure, with the help of quantum side information, can be cheaper and can even yield work [18], but it requires an operation that depends on the joint state of the register and the retained memory, i.e., on the unknown hidden subgroup. The only such operation available without knowing the subgroup undoes the embedding, i.e. it uncomputes the copy and destroys its information. Uncomputation, in turn, cannot be interleaved with the computation like in reversible pebbling [19], as the conversion happens in place. Due to the no-cloning theorem, intermediate states cannot be copied for later uncomputation, in line with the space or time blow-up generally required to remove intermediate measurements [20].
+Erased registers.—The polynomial bound on the quantum space of the decoder (Theorem 32.16 of Ref. [8]) relies on erasure: it counts only qubits in use, and translates into a polynomial number of physical qubits only if qubits no longer in use are measured, reset to |0⟩ and reused (Definition 32.1 therein), which sums up to about 2627 resets at m = 1024. Erasing the entropy S dissipates at least SkBT ln 2 into a bath at temperature T [1]. For the cosmic microwave background at its present temperature of 2.725 K, likely the coldest bath accessible in practice, Wc pays for 2306 erased bits, which is exceeded from m ≈ 86 (Table I). A more fundamental limit is set by the temperature of the cosmic event horizon of the late, dark-energy-dominated universe, TdS = ℏHΛ/2πkB ≈ 2.2×10−30 K, with its Hubble rate HΛ [21]. It is unclear how this horizon could serve as a cold bath for a computation, but it bounds the erasure
+
+budget to 2406 bits, exceeded from m ≈ 208. Kept registers.—Without erasure, all registers must be
+kept until the computation is reversed as a whole, the natural mode of the Part 1 construction. This requires a memory of more than S bits, which exceeds the horizon entropy of about 2407 bits [21] from m ≈ 212, consistent with the finite information-processing capacity of an accelerating universe [5]. Moreover, reliable initialization of every qubit requires either an energy gap ℏω ≫ kBT or erasure. As all registers are occupied at the same time, they hold a mean energy of at least about SkBT ln 2 (Appendix C). This energy is not dissipated, but it must be supplied, which yields the same thresholds as erasure (Table I). Either way, these limits are reached before the speed limit.
+The gap is wider for Module-LWE. For ML-KEM-512, the algorithms of Ref. [8] call the Gaussian sampler on lattices of rank m∗ > n52k2 = 210400, where n = 256 is the ring degree and k = 5 the module rank of the embedding lattice. A single sampler call on such a lattice requires Nc ≈ 22.2×108 copies (Appendix A), and thus 106.5×107 J of work within 1014 years.
+Limitations.—Three caveats apply. First, our bounds concern the algorithm as published. A collective, entangling preparation of many class states could circumvent the speed limit, but would constitute a different algorithm. The erasure, memory and energy limits rest on the argument above that consumed registers can neither be uncomputed early nor erased more cheaply with quantum side information.
+Second, our result is not a security bound for MLKEM. Practical attacks rely on lattice reduction with sieving, with heuristic running times 20.292β classically [16] and 20.257β quantumly [22] for block size β, or 20.2469β with quantum random access to classical memory, as quoted in Ref. [8]. For ML-KEM-512 this corresponds to about 2118 in the core-SVP model [23], well within the cosmic budget. The quasi-polynomial algorithm does not add to these threats in practice.
+Third, the copy number is dominated by κ ≈ 2 log2 m+ 10 levels that each multiply the cost by about m2. Reducing κ or the number of states combined per level would lower the cost, just as improved sieving [16, 22] has lowered the cost of lattice reduction. The asymptotic results of Ref. [8], in particular that module structure over power-of-two cyclotomic rings can be exploited in quasipolynomial time, are unaffected.
+In summary, the quasi-polynomial lattice algorithm of Ref. [8] cannot be executed in our universe within 1014 years at any lattice rank where it outperforms known algorithms. By the Margolus–Levitin bound, its action exceeds the cosmic budget from m ≈ 250 onward, and by a factor of 2465 at m ≈ 6000, where it first becomes advantageous. The entropy of its consumed registers can neither be erased within the energy budget, from m ≈ 86 at the temperature of the cosmic microwave background and from m ≈ 208 at the de Sitter temperature, nor held within the horizon entropy, from m ≈ 212. Its cost
+
+4
+
+is therefore not only galactic, but beyond cosmological. The limits stated here are based on the algorithm as presented in [8], and an implementation-agnostic work–time bound, analogous to that for quantum search [6], remains open.
+
+ACKNOWLEDGMENTS
+R. R. acknowledges support from the Cluster of Excellence “Advanced Imaging of Matter” of the Deutsche Forschungsgemeinschaft (DFG), EXC 2056, project ID 390715994, and from the Bundesministerium fu¨r Forschung, Technologie und Raumfahrt (BMFTR), project IonLinQ, 13N17230, Quantum Futur III. The project is co-financed by the ERDF of the European Union and by the “Fonds of the Hamburg Ministry of Science, Research, Equalities and Districts (BWFGB)”.
+AI use statement: LLMs were used during research and drafting of the manuscript. Claude Opus was used to support understanding the algorithm, perform literature research, draft and review the manuscript, and write and debug code. Ref. [24] was used to improve initial drafts.
+
+Appendix A: Copy counts
+All counts refer to one computation of the hidden subgroup for an integral lattice J of rank r = m + 1, given dual vectors of squared norm at most R; item numbers refer to Ref. [8], and log = log2. The lifting algorithm executes the preparation circuit Ui of level i, which contains wκ−1−i copies, ni times, such that Nc = i ni wκ−1−i (Table II).
+
+TABLE II. Parameters of the copy counts (Tables 5.1 and 36.1, Algorithms 4.10 and 32.14, Proposition 32.15 of Ref. [8]).
+
+R κ w µ, µ¯ n1 ni≥2 Nc Nc at m = 1024
+
+Part 1, Thm. 5.2 145m2
+⌈log 32λ2R⌉ r2 + 1
+r2 + ⌈log 16κ(r+1)⌉
+µ
+rµ ≈ µwκ−2
+2840.1
+
+Part 5, Thm. 32.16 144m2
+max(7, ⌈log 8R⌉) r2 + 1
+r2 + ⌈log 16ℓ(1+ℓr2)⌉
+µ¯ µ¯ (1 + (i − 1)r2)
+≈ 2µ¯wκ−2 2601.1
+
+Here λ = ⌈log 4rR⌉ and ℓ = κ − 1. In the variant of Theorem 37.13, an execution of U1 contains 2(r2 + 1)8wW ⌊(κ−5)/2⌋ copies instead of wκ−2, with wW = 6µc + 2µb2 + (2d + 4)µb + 6d, d = 29λ2, µb = k0(2r − k0), µc = r2−µb, and k0 = dim(J +2J ♯)/2J ♯ (Definition 37.1,
+Lemma 37.2). For the forms 2b of the sampler, k0 ≤ 2, which gives 2554 at m = 1024 and log Nc ≈ 2.2 × 108 for the ML-KEM-512 sampler (m∗ = 210400, leading terms). For rotations of Zm, k0 ≈ r, and the variant costs more
+than Eq. (1).
+
+Appendix B: Registers, measurements and orthogonal evolutions
+Table III lists the qubits that are initialized, reset and measured, and the fresh registers that evolve into (nearly) orthogonal states. About Nc/r2 conversion nodes each combine w states. Each node input receives a label register of r2 qubits and each node a dependency register y of w qubits (Construction 4.3 and Proposition 32.9 of Ref. [8]). In Part 5, each copy and each node output is embedded with a fresh group register of nΓ = (κ − 1)r2 qubits (Lemma 32.11 therein). For Fourier sampling of the root states, a fresh register of r2 or r2 + 1 qubits is subjected to Hadamard gates and measured. The classstate register has at least r2κ qubits, the size of its entry B mod 2κJ. The register of Gaussian samples and the arithmetic ancillas of the preparation are returned to |0⟩ coherently (Proposition 3.8 therein), and are not counted.
+Orthogonality. The class-state register and the dependency register (y ̸= 0) are orthogonal to |0⟩. Labels are uniformly distributed over a subspace of F2r2 of codimension at most r, which leaves an amplitude of at most 2−(r2−r)/2 at |0⟩. After the Hadamard gates, the group and Fourier registers are uniform superpositions with amplitudes 2−nΓ/2 and 2−r2/2 at |0⟩. For such nearly orthogonal targets, the minimal evolution time approaches the Margolus–Levitin value [14]. The speed limit is dominated by the Nc class-state preparations.
+Resets. In Part 1, all registers are held until the end. In Part 5, every qubit no longer in use is reset; Table III gives totals over all uses, i.e., physical qubits times their resets. The erased entropy S is close to the number of resets, as the class-state registers are nearly maximally mixed. The reset of the negligible number of measured classical bits is not counted.
+Appendix C: Energy held by kept registers
+Consider a qubit with energy gap ℏω, initialized by thermalization with a bath at temperature T . Its excitedstate population is ε = 1/(1 + eℏω/kBT ). If the gap is small, ℏω ≲ kBT , the thermal state is mixed, and preparing |0⟩ is an erasure that dissipates at least about kBT ln 2 [1]. If the gap is large, initialization is nearly free, but its errors are not corrected, as we neglect error correction. All Nq initialized qubits must then be correct with a probability of order one, which requires Nqε ≲ 1, i.e., ℏω ≳ kBT ln Nq.
+Before the computation is reversed, the consumed registers are entangled with the retained ones. A register of n qubits with reduced-state entropy s holds at least the mean energy of the Gibbs state of equal entropy, in which each qubit is excited with a probability p, where n h(p) = s with the binary entropy h. As h(p) ≤ p log2(e/p), its energy is npℏω ≥ sℏω/ log2(e/p). For the class-state reg-
+
+5
+
+TABLE III. Counts per computation of the hidden subgroup in Ref. [8], with expressions as functions of r = m + 1 and κ (Appendix A) and values for m = 1024. Qubit counts that depend on the encoding are lower bounds.
+
+Levels κ Copies Nc Conversion nodes Fourier samplings Qubits initialized Qubits held at once Qubit resets Entropy of consumed registers Qubits measured Orthogonal: class state, y Nearly orthogonal: labels Nearly orthogonal: group registers
+
+Part 1 (Theorem 5.2)
+⌈log(2dR)⌉ ≈ µwκ−2 ≈ Nc/r2 µ(1 + r(κ − 2)) ≈ Ncr2(κ + 1)
+all
+0
+– µ[r2 + r(κ − 2)(r2 + 1)]
+Nc, nodes ≈ Nc –
+
+m = 1024
+43 2840.1 2820.1 235.4 2865.6 2865.6
+0
+– 255.4 2840.1, 2820.1 2840.1
+–
+
+Part 5 (Theorem 32.16)
+⌈log 8R⌉ ≈ 2µ¯wκ−2 ≈ Nc/r2 µ¯ i(1 + (i − 1)r2) ≈ 2Ncr2κ
+poly(β)
+all initialized ≈ Ncr2(κ − 1) (r2 + 1)× samplings
+Nc, nodes
+≈ Nc
+≈ Nc
+
+m = 1024
+31 2601.1 2581.1 248.8 2627.0
+– 2627.0 2626.0 268.8 2601.1, 2581.1 2601.1 2601.1
+
+isters, s/n is bounded below by the inverse of a polyno-
+mial in the input length, such that log2(e/p) is at most logarithmic in the input length and thus small compared
+with log2 Nq ≈ 600. With ℏω ≳ kBT ln Nq, each register then holds at least s kBT ln 2 · log2 Nq/ log2(e/p) ≥ s kBT ln 2. All registers are occupied at the same time,
+
+so their energies add to at least about SkBT ln 2, which must be supplied from Wc. This yields the erasure budgets, with the temperature of the initialization bath in place of that of the erasure bath.
+The code that evaluates these counts and generates Fig. 1 is available on request.
+
+[1] R. Landauer, Irreversibility and heat generation in the computing process, IBM J. Res. Dev. 5, 183 (1961).
+[2] N. Margolus and L. B. Levitin, The maximum speed of dynamical evolution, Physica D 120, 188 (1998).
+[3] S. Lloyd, Ultimate physical limits to computation, Nature 406, 1047 (2000).
+[4] S. Lloyd, Computational capacity of the universe, Phys. Rev. Lett. 88, 237901 (2002).
+[5] L. M. Krauss and G. D. Starkman, Universal limits on computation, arXiv:astro-ph/0404510 (2004).
+[6] R. Riedinger, Thermodynamic limits of quantum search, arXiv:2603.13654 (2026).
+[7] R. Perlner and Y.-K. Liu, Thermodynamic analysis of classical and quantum search algorithms, arXiv:1709.10510 (2017).
+[8] Anthropic, Galactic quasi-polynomial quantum algorithms for integral and module lattices, Manuscript, November 2026 (2026), https: //github.com/anthropics/formal-math/tree/main/ lattices/papers, file 01-quasi-polynomial-quantumalgorithms.pdf.
+[9] National Institute of Standards and Technology, ModuleLattice-Based Key-Encapsulation Mechanism Standard , FIPS 203 (NIST, 2024).
+[10] Cryptography Incident Review Group, Initial assessment of Anthropic’s findings on lattice cryptography, Statement, 30 November 2026 (2026), https://cirg.org/ statements/1/.
+[11] M. Imran and G. Ivanyos, Zero sum subsequences and hidden subgroups, Quantum Inf. Process. 23, 14 (2024).
+[12] G. Kuperberg, A subexponential-time quantum algorithm for the dihedral hidden subgroup problem, SIAM J. Comput. 35, 170 (2005).
+[13] O. Regev, On lattices, learning with errors, random linear
+
+codes, and cryptography, J. ACM 56, 34 (2009). [14] V. Giovannetti, S. Lloyd, and L. Maccone, Quantum lim-
+its to dynamical evolution, Phys. Rev. A 67, 052109 (2003). [15] Planck Collaboration, Planck 2018 results. VI. Cosmological parameters, Astron. Astrophys. 641, A6 (2020). [16] A. Becker, L. Ducas, N. Gama, and T. Laarhoven, New directions in nearest neighbor searching with applications to lattice sieving, in Proceedings of the 27th Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2016) (SIAM, 2016) pp. 10–24. [17] L. Ducas, Provable lattice reduction of Zn with blocksize n/2, Des. Codes Cryptogr. 10.1007/s10623-023-01320-7 (2023). [18] L. del Rio, J. A˚berg, R. Renner, O. Dahlsten, and V. Vedral, The thermodynamic meaning of negative entropy, Nature 474, 61 (2011). [19] C. H. Bennett, Time/space trade-offs for reversible computation, SIAM J. Comput. 18, 766 (1989). [20] M. Zhandry, The space-time cost of purifying quantum computations, in 15th Innovations in Theoretical Computer Science Conference (ITCS 2024), LIPIcs, Vol. 287 (2024) pp. 102:1–102:22. [21] G. W. Gibbons and S. W. Hawking, Cosmological event horizons, thermodynamics, and particle creation, Phys. Rev. D 15, 2738 (1977). [22] A. Chailloux and J. Loyer, Lattice sieving via quantum random walks, in Advances in Cryptology – ASIACRYPT 2021 , Lecture Notes in Computer Science, Vol. 13093 (Springer, 2021) pp. 63–91. [23] R. Avanzi, J. Bos, L. Ducas, E. Kiltz, T. Lepoint, V. Lyubashevsky, J. M. Schanck, P. Schwabe, G. Seiler, and D. Stehl´e, CRYSTALS-Kyber algorithm specifications and supporting documentation (version 3.01)
+
+(2021), NIST PQC Round 3 submission. [24] Y. Oh, Y.-J. Lee, J. Ahn, G. Kim, and D. Kang, Science
+
+6
+or slop?: Benchmarking and mitigating scientific slop in ai-generated papers (2026), arXiv:2610.00531 [cs.AI].
+
+

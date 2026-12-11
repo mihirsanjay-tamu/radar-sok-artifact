@@ -1,0 +1,152 @@
+URL: https://blog.google/security/cultivating-a-robust-and-efficient-quantum-safe-https/
+
+ Cultivating a robust and efficient quantum-safe HTTPS
+ Skip to main content
+ Security
+ Cultivating a robust and efficient quantum-safe HTTPS
+ []
+ Preferences
+ Global (English)
+ Africa (English)
+ Australia (English)
+ Brasil (Português)
+ Canada (English)
+ Canada (Français)
+ Česko (Čeština)
+ Deutschland (Deutsch)
+ España (Español)
+ France (Français)
+ Greece (Ελληνικά)
+ India (English)
+ Indonesia (Bahasa Indonesia)
+ Ireland (English)
+ Italia (Italiano)
+ 日本 (日本語)
+ 대한민국 (한국어)
+ Latinoamérica (Español)
+ Malaysia (English)
+ الشرق الأوسط وشمال أفريقيا (اللغة العربية)
+ MENA (English)
+ Nederlands (Nederland)
+ New Zealand (English)
+ Polska (Polski)
+ Portugal (Português)
+ România (Română)
+ Sverige (Svenska)
+ ประเทศไทย (ไทย)
+ Türkiye (Türkçe)
+ 台灣 (中文)
+ Dark mode
+ Links
+Images
+RSS feed
+ x.com
+ Facebook
+ LinkedIn
+ Mail
+ Copy link
+ Chrome Security
+ Cultivating a robust and efficient quantum-safe HTTPS
+ Feb 27, 2026
+ |
+ x.com
+ Facebook
+ LinkedIn
+ Mail
+ Copy link
+ Chrome Secure Web Networking Team
+ Share
+ x.com
+ Facebook
+ LinkedIn
+ Mail
+ Copy link
+ Today we're announcing a new program in Chrome to make HTTPS certificates secure against quantum computers. The Internet Engineering Task Force (IETF) recently created a working group, PKI, Logs, And Tree Signatures (“PLANTS”), aiming to address the performance and bandwidth challenges that the increased size of quantum-resistant cryptography introduces into TLS connections requiring Certificate Transparency (CT). We recently shared our call to action to secure quantum computing and have written about challenges introduced by quantum-resistant cryptography and some of the steps we’ve taken to address them in earlier blog posts.
+To ensure the scalability and efficiency of the ecosystem, Chrome has no immediate plan to add traditional X.509 certificates containing post-quantum cryptography to the Chrome Root Store. Instead, Chrome, in collaboration with other partners, is developing an evolution of HTTPS certificates based on Merkle Tree Certificates (MTCs), currently in development in the PLANTS working group. MTCs replace the heavy, serialized chain of signatures found in traditional PKI with compact Merkle Tree proofs. In this model, a Certification Authority (CA) signs a single "Tree Head" representing potentially millions of certificates, and the "certificate" sent to the browser is merely a lightweight proof of inclusion in that tree.
+ Why MTCs?
+MTCs enable the adoption of robust post-quantum algorithms without incurring the massive bandwidth penalty of classical X.509 certificate chains. They also decouple the security strength of the corresponding cryptographic algorithm from the size of the data transmitted to the user. By shrinking the authentication data in a TLS handshake to the absolute minimum, MTCs aim to keep the post-quantum web as fast and seamless as today’s internet, maintaining high performance even as we adopt stronger security. Finally, with MTCs, transparency is a fundamental property of issuance: it is impossible to issue a certificate without including it in a public tree. This means the security properties of today’s CT ecosystem are included by default, and without adding extra overhead to the TLS handshake as CT does today.
+ Chrome’s MTC Propagation Plan
+Chrome is already experimenting with MTCs with real internet traffic, and we intend to gradually build out our deployment such that MTCs provide a robust quantum-resistant HTTPS available for use throughout the internet.
+Broadly speaking, our rollout spans three distinct phases.
+Phase 1 (UNDERWAY): In collaboration with Cloudflare, we are conducting a feasibility study to evaluate the performance and security of TLS connections relying on MTCs. To ensure a seamless and secure experience for Chrome users who might encounter an MTC, every MTC-based connection is backed by a traditional, trusted X.509 certificate during this experiment. This "fail safe" allows us to measure real-world performance gains and verify the reliability of MTC issuance without risking the security or stability of the user's connection.
+Phase 2 (Q1 2027): Once the core technology is validated, we intend to invite CT Log operators with at least one “usable” log in Chrome before February 1, 2026 to participate in the initial bootstrapping of public MTCs. These organizations have already demonstrated the operational excellence and high-availability infrastructure required to run global security services that underpin TLS connections in Chrome. Since MTC technology shares significant architectural similarities with CT, these operators are uniquely qualified to ensure MTCs are able to get off the ground quickly and successfully.
+Phase 3 (Q3 2027): Early in Phase 2, we will finalize the requirements for onboarding additional CAs into the new Chrome Quantum-resistant Root Store (CQRS) and corresponding Root Program that only supports MTCs. This will establish a modern, purpose-built trust store specifically designed for the requirements of a post-quantum web. The Chrome Quantum-resistant Root Program will operate alongside our existing Chrome Root Program to ensure a risk-managed transition that maintains the highest levels of security for all users. This phase will also introduce the ability for sites to opt in to downgrade protections, ensuring that sites that only wish to use quantum-resistant certificates can do so.
+This area is evolving rapidly. As these phases progress, we will continue our active participation in standards bodies such as the IETF and C2SP, ensuring that insights gathered from our efforts flow back towards standards, and that changes in standards are supported by Chrome and the CQRS.
+ Cultivating new practices and policy for a more secure and reliable web
+We view the adoption of MTCs and a quantum-resistant root store as a critical opportunity to ensure the robustness of the foundation of today’s ecosystem. By designing for the specific demands of a modern, agile, internet, we can accelerate the adoption of post-quantum resilience for all web users.
+We expect this modern foundation for TLS to evolve beyond current ecosystem norms and emphasize themes of security, simplicity, predictability, transparency and resilience. These properties might be expressed by:
+Grounding our approach in first principles, prioritizing only elements essential for establishing a secure connection between a server and a client.
+Utilizing ACME-only workflows to reduce complexity and ensure the cryptographic agility required to respond to future threats across the entire ecosystem.
+Upgrading to a modern framework for communicating revocation status. This allows for the replacement of legacy CRLs and streamlined requirements to focus only on key compromise events.
+Exploring “reproducible” Domain Control Validation to create a model where proofs of domain control are publicly and persistently available, empowering any party to independently verify the legitimacy of a validation (i.e., serve as a “DCV Monitor”).
+Enhancing the CA inclusion model to prioritize proven operational excellence. By establishing a pathway where prospective MTC CA Owners can first demonstrate their reliability as Mirroring Cosigners and DCV Monitors, we ensure that acceptance is based on verified performance and a reliable track record.
+Evolving the third-party oversight model to prioritize complete, continuous, and externally verifiable monitoring. This shift would focus on ensuring a high standard of transparency and consistency, providing immediate and reliable insights into performance that can replace the function of annual third-party audits.
+To secure the future of the web, we are dedicating our operational resources to two vital parallel tracks. First, we remain fully committed to supporting our current CA partners in the Chrome Root Store, facilitating root rotations to ensure existing non-quantum-resistant hierarchies remain robust and conformant with the Chrome Root Program Policy. Simultaneously, we are focused on building a secure future by developing and launching the infrastructure required to support MTCs and their default use in Chrome. We also expect to support “traditional” X.509 certificates with quantum-resistant algorithms for use only in private PKIs (i.e., those not included in the Chrome Root Store) later this year.
+As we execute and refine our work on MTCs, we look forward to sharing a concrete policy framework for a quantum-resistant root store with the community, and are excited to learn and define clear pathways for organizations to operate as Chrome-trusted MTC CAs.
+ Posted in:
+ Chrome Security
+ Related stories
+ Chrome
+ Keeping HTTPS Connections Safe in Chrome
+ Chrome has been making substantial progress towards advancing PQC across the web for over a decade, and is working to shift the ecosystem at a further accelerated pace t…
+ By
+ Chrome Security Team
+ Chrome Security
+ Mirror Dimension for Agents: Evaluating Browser-Use Agents Without the Web
+ By
+ Aaron Selya
+ & 
+ Charles Qian
+ Chrome Security
+ Chrome Now Warns Before Insecure HTTP Connections
+ By
+ Joe DeBlasio, Eric Trouton, Chris Thompson, Serena Chen, Mustafa Emre Acer, and Carlos Joan Rafael Ibarra Lopez, from Chrome's Secure Web and Networking Team
+ Chrome Security
+ Protecting Chrome and Android Users from Compromised eMudhra Intermediate CA Certificates
+ The Chrome Root Program received a report from a security researcher regarding the compromise of private keys associated with eight eMudhra subordinate Certification Aut…
+ By
+ Chrome and Android Security Teams
+ Chrome Security
+ Our latest defenses against evolving web scams
+ By
+ Jasika Bawa
+ Chrome
+ Chrome's Response to Recent ccTLD Registry Hijacks
+ Following recent third-party domain hijacks affecting the .gh, .sl, and .as country-code top-level domains (ccTLDs), Chrome immediately blocked unauthorized HTTPS certif…
+ By
+ Chrome Secure Web and Networking Team
+ Privacy
+ Terms
+ Help
+ More of Google
+ Google Products
+ Global (English)
+ Africa (English)
+ Australia (English)
+ Brasil (Português)
+ Canada (English)
+ Canada (Français)
+ Česko (Čeština)
+ Deutschland (Deutsch)
+ España (Español)
+ France (Français)
+ Greece (Ελληνικά)
+ India (English)
+ Indonesia (Bahasa Indonesia)
+ Ireland (English)
+ Italia (Italiano)
+ 日本 (日本語)
+ 대한민국 (한국어)
+ Latinoamérica (Español)
+ Malaysia (English)
+ الشرق الأوسط وشمال أفريقيا (اللغة العربية)
+ MENA (English)
+ Nederlands (Nederland)
+ New Zealand (English)
+ Polska (Polski)
+ Portugal (Português)
+ România (Română)
+ Sverige (Svenska)
+ ประเทศไทย (ไทย)
+ Türkiye (Türkçe)
+ 台灣 (中文)

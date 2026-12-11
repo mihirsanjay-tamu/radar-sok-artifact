@@ -1,0 +1,377 @@
+SOURCE: https://www.cyber.gov.au/publication/planning-for-post-quantum-cryptography
+RETRIEVED: 2026-12-09 by hunter-gov
+NOTE: Retrieved from the Wayback Machine copy of this URL because the live host refuses automated requests. Page shows Published 06 Jul 2022, Last reviewed 22 Sep 2025.
+---
+
+ Planning for post-quantum cryptography | cyber.gov.au
+ Skip to main content
+ west
+ Back
+ search
+ Search
+What are you looking for?
+You can search for keywords to find pages that can help you e.g. scam
+ Smart search
+Popular searches:
+Artificial intelligence
+Information security manual
+ IRAP
+ report
+ Report
+ east
+ Partner Portal Login
+ east
+ Language: English
+Main navigation
+ Stay secure
+ Stay secure
+ keyboard_arrow_down
+ Access publications and alerts
+ Access publications and alerts
+ keyboard_arrow_down
+ Recover from a cyber incident
+ Recover from a cyber incident
+ keyboard_arrow_down
+ Submit a report
+ Submit a report
+ keyboard_arrow_down
+ What we do
+ What we do
+ keyboard_arrow_down
+ Stay secure
+Practical advice to help protect yourself, your family or your business online.
+ Sign up for alerts
+ east
+ Guidance
+ Protect yourself and your family online
+ east
+ Small business hub
+ east
+ Watch out for threats
+ east
+ Resources
+ Cyber Health Check Tool
+ east
+ Translated Information
+ east
+What's New
+ Cyber Action Year 2026
+Take action to protect your networks and digital infrastructure.
+ Access publications and alerts
+Find our latest cyber security guidance, threat reports, alerts and advisories.
+ Sign up for alerts
+ east
+ Publications
+ Guidance for business leaders
+ east
+ Guidance for larger business and government
+ east
+ Cyber security frameworks
+ east
+ Alerts, advisories and reports
+ Alerts and advisories
+ east
+ Reports and statistics
+ east
+What's New
+ Blogs
+Learn about latest cyber security trends and threats from Australia’s leading cyber security experts.
+ Recover from a cyber incident
+Know what to do after a cyber incident to reduce harm, protect your accounts and recover.
+ How to recover
+ Recover from malware
+ east
+ Recover from account compromise
+ east
+ Recover from hacking
+ east
+ Recover from scams
+ east
+ Recover from identity theft
+ east
+ Recover from a data breach
+ east
+ Where to get help
+ Help during a cybercrime
+ east
+ Help during a cyber security incident
+ east
+ Submit a report
+Report a cybercrime, incident, vulnerability or ransomware payment.
+ Report an issue
+ Report a cybercrime to police
+ east
+ Report a cyber security incident
+ east
+ Report a cyber security vulnerability
+ east
+ Regulatory reporting
+ Single Reporting Portal
+ east
+ Ransomware payment and cyber extortion payment reporting
+ east
+ How ASD protects your privacy: limited use obligation
+ east
+ What we do
+Find out what we do, learn how to get involved, and access our latest news and resources.
+ Sign up for alerts
+ east
+ Engagement request
+ east
+ About us
+ Who we are
+ east
+ Work with us
+ east
+ Contact us
+ east
+ News and programs
+ News and updates
+ east
+ Programs
+ east
+ Media library
+ east
+Opportunities
+Become a cyber security partner
+Join the Australian Signals Directorate’s Partnership Program and help build a more secure online Australia.
+ Learn more
+ east
+ Listen
+ house
+ /
+ Back to previous
+ house
+ Home
+ /
+ Access publications and alerts
+ /
+ Guidance for larger business and government
+ /
+ Quantum
+ /
+ Planning for post-quantum cryptography
+ menu_book
+ Publication
+Planning for post-quantum cryptography
+Prepare for the impact of quantum computing on cyber security by planning for post-quantum cryptography.
+Published
+06 Jul 2022
+Last reviewed
+22 Sep 2025
+|
+ print
+ Print page
+ Print page
+ email
+ Email or share link
+ chevron_right
+ Print or share
+ chevron_right
+ Print page
+ Find a definition
+Look up a term or phrase in our glossary
+ Audience and topics
+ expand_more
+Audience
+ Small and medium business
+ Large organisations and critical infrastructure
+ Government
+Topics
+ Cryptography
+ Quantum
+ Risk management
+ eye_tracking
+At a glance
+ Calculating...
+Quantum computing could undermine many of the public-key cryptographic algorithms currently used to protect data, communications and digital services. Organisations need to start preparing now, as transitioning to post-quantum cryptography (PQC) may take years and future quantum computing capabilities remain difficult to predict. This guidance explains the risks that future quantum computers pose to current cryptography, and outlines our recommended approach to transitioning to PQC. It introduces the LATICE framework, key transition milestones, and considerations for prioritising and upgrading systems that rely on traditional asymmetric cryptography. The publication is intended for organisations that rely on cryptography to protect systems, services and sensitive data.
+ check_box
+Key actions
+Plan your transition to PQC based on organisational risks, dependencies and data sensitivity.
+Identify systems and services that rely on traditional asymmetric cryptography.
+Prioritise critical systems and sensitive data for transition to PQC.
+Engage vendors and stakeholders to support and sustain PQC implementations.
+Downloads
+ keyboard_arrow_down
+Planning for post-quantum cryptography (September 2025)
+ pdf
+ 841.22 KB
+Introduction
+A cryptographically relevant quantum computer (CRQC), when it becomes available, will threaten the security of systems that rely on traditional asymmetric cryptographic algorithms. Notably, the security of both authentication flows and data in transit will be vulnerable. For example, web applications that use Transport Layer Security (TLS) to authenticate users and encrypt communications may be vulnerable to cyber attacks that seek to compromise the integrity or confidentiality of data.
+Post-quantum cryptography
+Post-quantum cryptography (PQC) involves the creation and analysis of quantum-resistant cryptographic algorithms, known as post-quantum cryptographic algorithms. These algorithms derive their security from mathematical problems that are considered difficult for both classical and quantum computers. In principle, these algorithms offer a low-cost and practical path to maintaining the security of data in the presence of a CRQC.
+The Australian Signals Directorate (ASD) produces the Information security manual (ISM) which contains detailed advice on ASD-approved cryptographic algorithms, key sizes and parameters. ASD will continue to update the ISM as post-quantum cryptographic algorithms undergo scrutiny and as use cases arise that existing cryptographic algorithms may not address.
+ASD encourages research, testing and practical trials of post-quantum cryptographic algorithms. Further research and development of these algorithms offers a practical and cost-effective step towards securing real-world communications in the presence of a CRQC. More broadly, ASD encourages industry to continue research and development of quantum technologies. This includes practical vulnerability research to understand the risks associated with employing quantum technologies.
+Quantum key distribution
+ASD will also continue to monitor methods of securing communications in the presence of a CRQC, such as quantum key distribution (QKD). However, practical limitations of QKD (including specialised hardware, and concerns around availability and native authentication) mean that ASD does not support its use for secure communications.
+Reasons to address the threat of a CRQC now
+Organisations should prioritise the protection of their information technology (IT) environment against the threat of a CRQC now, even though a CRQC may not exist for some time. Early action is crucial because:
+deploying protections against a CRQC may take longer than expected
+estimating the timeline to achieve a CRQC is uncertain as quantum computing is an active area of research
+protecting highly sensitive or classified data using classical encryption methods may be vulnerable to ‘harvest now, decrypt later’ attacks.
+Some service providers and vendors have begun their transition to PQC, with some offering PQC-only solutions and products. The shift to PQC will happen at different speeds and will depend on factors such as cost, dependent technology updates and legacy interoperability. This further highlights the need for organisations to start planning for their PQC transition right away.
+Transition timeline
+In the ISM, ASD recommends ceasing the use of traditional asymmetric cryptography by the end of 2030. This includes cryptographic algorithms such as the Rivest-Shamir-Adleman (RSA), Diffie-Hellman (DH), Elliptic Curve Diffie-Hellman (ECDH) and Elliptic Curve Digital Signature Algorithm (ECDSA) primitives. Instead, ASD recommends using post-quantum ASD-approved cryptographic algorithms as described in the ISM.
+Adoption of PQC by the end of 2030 includes contingencies for disruptive technology breakthroughs and other external factors. Organisations should also include additional contingencies to allow for internal factors that may delay their PQC transition.
+The diagram below shows ASD’s recommended PQC transition timeline against the increasing risk of a CRQC becoming available each year.
+Image
+Transition milestones
+Organisations should consider the scale and nature of their IT environments when planning their PQC transition. To guide organisations in transitioning to PQC by the end of 2030, ASD recommends the following high-level milestones.
+By end of 2026: Organisations should have a refined plan for their transition to PQC. The transition plan should account for organisations’ security goals, risk tolerances, dependencies and the value of their data.
+By end of 2028: Organisations should have commenced their transition to PQC, starting with their critical systems and data. This includes prioritising systems that:
+are critical to the function of the organisation
+handle data that is highly sensitive, classified or has long-lived confidentiality requirements
+are likely to prove difficult or time consuming to update.
+By end of 2030: Organisations should have completed their PQC transition.
+Post-2030: It is essential that organisations continually monitor and validate their implementation of PQC to ensure they maintain their cyber security posture. This involves ensuring PQC implementations function as intended and are resilient to new and evolving cyber threats. It is crucial that organisations also continuously monitor for vulnerabilities, optimise performance and adapt to potential changes in the quantum threat landscape.
+Transition stages
+The details of a successful transition to PQC may vary across organisations. Factors that play a role could include the:
+size of their IT environments, and whether system components are mostly commodity or bespoke
+nature of the cyber threats faced
+resources available for transition activities
+presence of business partners or customers who require legacy interoperability.
+Organisations are encouraged to consider the LATICE framework when undertaking their PQC transition. LATICE outlines the 5 high-level phases of the PQC transition:
+Locate and inventory the use of traditional asymmetric cryptography.
+Assess the value and sensitivity of systems and data protected by traditional asymmetric cryptography.
+Triage systems using traditional asymmetric cryptography and prioritise individual systems for transition.
+Implement post-quantum cryptographic algorithms throughout systems.
+Communicate with vendors and stakeholders, and educate and train relevant stakeholders on the PQC transition.
+Image
+While the importance and complexity of these 5 phases will vary across organisations, some common considerations are discussed below.
+Locate
+The goal of the ‘locate’ phase is to discover and document where organisations use traditional asymmetric cryptography. Consider all components of IT environments such as:
+applications
+cloud services
+hardware
+operational technology.
+Any of these components could potentially rely on traditional asymmetric cryptography for digital signatures, authentication flows or encryption of data in transit.
+Cryptographic bill of materials
+A cryptographic bill of materials (CBOM) is an effective method for creating an inventory of cryptographic dependencies at environment and system levels. A CBOM serves a similar purpose to a software bill of materials. It captures relevant cryptographic implementations that a product, system or environment relies upon.
+A mature CBOM details the cryptographic implementations in the context they are used, and captures information on cryptographic products, software, libraries, algorithms, protocols, parameters, versions and configurations. Initially, organisations' high-level CBOMs may be a simple list of critical security functions that they rely on for cryptography to perform.
+Assess
+The goal of the ‘assess’ phase is to identify the value and sensitivity of systems within organisations that use traditional asymmetric cryptography. In doing so, organisations should consider the impact that the compromise of system integrity or confidentiality (if realised) would have on their business operations, including any regulatory or legal implications.
+Triage
+The goal of the ‘triage’ phase is to consider the risk to organisations from a CRQC, and to identify the relative importance and subsequent priority of PQC transition for different systems. Factors that may play a role in prioritising individual systems for transition could include whether a system:
+handles sensitive or classified data
+interacts with external organisations
+is expected to easily transition
+implements standards for legacy interoperability
+is bespoke or commodity
+has relevant non-cryptographic protections that apply
+follows a specific lifecycle and refresh cadence.
+Implement
+The goal of the ‘implement’ phase is to apply post-quantum cryptographic algorithms to systems. Organisations may achieve this through new or existing service providers, or do this in-house. In many cases, this phase may consist of:
+patching existing applications, hardware and operational technology
+changing software libraries according to vendor guidance
+undertaking new procurement actions to replace old system components.
+Organisations should use standardised and reputable software libraries when carrying out in-house upgrades to bespoke systems. This also applies when adopting software libraries from service providers and vendors. It is crucial that organisations do not rush ahead of standardised and verified implementations.
+Post-quantum/ traditional hybrid schemes
+ASD does not recommend, but does not prohibit, the use of post-quantum/ traditional (PQ/T) hybrid schemes. For interoperability and resiliency reasons, organisations may consider a PQ/T hybrid scheme in their PQC transition. However, the presence of a CRQC will render traditional elements of PQ/T hybrid schemes obsolete. This means that all organisations should expect to transition to purely post-quantum cryptographic algorithms in the future.
+Communicate and educate
+The goal of the ‘communicate and educate’ phase is to position organisations to handle the deployment of post-quantum cryptographic algorithms and to manage their sustainment into the future. Ideally, the transition to PQC will occur in a way that is transparent to most stakeholders. The monitoring of the transition will also guide communications to stakeholders.
+The transition to PQC will affect some areas of organisations more directly than others. This may include areas that manage the deployment or security for systems that include traditional asymmetric cryptography. More subtly affected areas may be impacted by mild increases in data sizes and the computation needed for post-quantum cryptographic algorithms.
+Additional guidance
+Many other standards, industry and government bodies have published PQC guidance for their target audiences, fitting the regulatory and policy regimes within which they operate.
+Please note, the resources below may suggest recommendations and proposed timeframes that are different from the advice that ASD presents in this publication. However, they share similar considerations behind the challenges and timelines for transitioning to post-quantum cryptographic algorithms. This publication therefore aims to support organisations that apply the ISM, while the resources below offer additional information.
+Standards bodies
+The Internet Engineering Task Force (IETF), which has members from across the technology sector and government bodies, produces standards to ensure the interoperability of internet-based communications. For example, the IETF maintains the standard for TLS, which is one of the most important protocols for internet security, and is currently undergoing its own PQC adoption and standardisation process.
+The European Telecommunications Standards Institute published CYBER; Quantum-Safe Cryptography (QSC); A Repeatable Framework for Quantum Safe Migrations, which details the steps in PQC transition.
+Industry bodies
+The Post-Quantum Cryptography Coalition comprises not-for-profit and commercial entities in the technology sector, and publishes a variety of informational products and tools to assist with activities such as planning for PQC transition.
+Government bodies
+The United States’ National Institute for Standards and Technology (NIST), Cybersecurity and Infrastructure Security Agency (CISA), and National Security Agency provide a range of resources on PQC, including their joint Quantum-Readiness: Migration to Post-Quantum Cryptography.
+NIST provides further information on post-quantum cryptography standardisation, including their Transition to Post-Quantum Cryptography Standards publication.
+CISA provide their post-quantum cryptography initiative, along with tailored advice in their Preparing Critical Infrastructure for Post-Quantum Cryptography and Post-Quantum Considerations for Operational Technology publications for a United States audience.
+The United Kingdom’s National Cyber Security Centre provide their Next steps in preparing for post-quantum cryptography and Timelines for migration to post-quantum cryptography guidance publications for a United Kingdom audience.
+Canada’s Canadian Centre for Cyber Security provide their Roadmap for the migration to post-quantum cryptography for the Government of Canada and Preparing your organization for the quantum threat to cryptography publications for a Canadian audience.
+New Zealand’s National Cyber Security Centre provides information on preparing for PQC transition in the Cryptography chapter of their New Zealand Information Security Manual.
+The Department of Industry, Science and Resources provide Australia’s strategy for the quantum industry and quantum technologies in their National Quantum Strategy.
+Contact details
+If you have any questions regarding this guidance you can write to us or call us on 1300 CYBER1 (1300 292 371).
+Related content
+ menu_book
+Publication
+Guidelines for cryptography
+This chapter of the Information security manual (ISM) provides guidance on cryptography.
+ arrow_forward
+ menu_book
+Publication
+Post-quantum questions to ask your vendors
+Assess vendor readiness for post-quantum cryptography (PQC) to identify and manage risks, support transition planning and strengthen long-term cyber security.
+ arrow_forward
+ 1300 CYBER1
+ (1300 292 371)
+ Australian Cyber Security Hotline
+ language
+ Translated resources
+ rss_feed
+ Popular links
+ ASD Essentials
+ east
+ Information security manual
+ east
+ IRAP
+ east
+ Privacy and terms
+ Privacy
+ east
+ Disclaimer
+ east
+ Copyright
+ east
+ Tools and accessibility
+ Glossary
+ east
+ Accessibility
+ east
+ View all content
+ east
+ Contact and social
+ Contact us
+ east
+ Careers
+ east
+ Social media terms of use
+ east
+The Australian Government acknowledges the Traditional Owners of Country throughout Australia and acknowledges their continuing connection to land, waters and community. We pay our respects to the people, the cultures and the Elders past and present.
+ Authorised by the Australian Government, Canberra
+ Was this helpful?
+ Yes
+Yes this was helpful
+ No
+No this was not helpful
+ Feedback
+Thanks for your feedback!
+We welcome additional feedback below.
+ How easy was it to find information?
+ Very easy
+ Easy
+ Neither easy nor difficult
+ Difficult
+ Very difficult
+ I wasn't looking for specific information
+ How easy was it to understand this information?
+ Very easy
+ Easy
+ Neither easy nor difficult
+ Difficult
+ Very difficult
+ I did not read enough to say
+ After reading this, how confident are you that you know what to do next?
+ Very confident
+ Confident
+ Neither confident nor unconfident
+ Not very confident
+ Not at all confident
+ No action or next step is relevant to me
+ Overall, how satisfied were you with your experience on this website today?
+ Very satisfied
+ Satisfied
+ Neither satisfied nor dissatisfied
+ Dissatisfied
+ Very dissatisfied
+ Any recommended improvements or other comments?
+ Leave this field blank
+ vertical_align_top
+ Back to top
+

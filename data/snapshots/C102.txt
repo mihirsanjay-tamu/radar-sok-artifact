@@ -1,0 +1,183 @@
+SOURCE: https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research
+RETRIEVED: 2026-12-09 by hunter-gov
+---
+NCSC statement on recent post-quantum cryptography research | National Cyber Security Centre 
+ Skip to main content 
+ Home 
+Utility navigation
+ About NCSC 
+ Report an incident 
+ Contact us 
+ Open Search 
+ Menu 
+Main navigation
+ Advice & guidance 
+ Back
+Advice & guidance
+Our advice & guidance covers a broad range of topics
+ Find information for... 
+ You & your family 
+ Small to medium sized organisations 
+ Large organisations 
+ Self employed & sole traders 
+ Public sector 
+ Cyber security professionals 
+ All advice and guidance articles 
+ Popular topics 
+ Artificial intelligence 
+ Cyber attack 
+ Frontier AI 
+ Passkeys 
+ Phishing 
+ All topics 
+ Other resources 
+ Glossary of terms 
+ Infographics 
+ Verify an NCSC contact 
+ Heightened cyber threat information 
+ Cyber Governance for Boards 
+ Respond to a cyber attack 
+ Back
+Respond to a cyber attack
+Resources for individuals and organisations in the UK who have experienced an online scam or cyber attack.
+ Find advice for... 
+ Advice for medium to large organisations 
+ Advice for sole traders and small businesses 
+ Advice for individuals 
+ Respond to... 
+ Hacked account 
+ Infected device 
+ Ransomware attack 
+ Suspicious messages 
+ Find a product or service 
+ Back
+Find a product or service
+Find a range of products & services from NCSC and certified 3rd party suppliers
+ In this section 
+ Products & services overview 
+ Browse cyber security services 
+ NCSC assured services 
+ Assuring technology 
+ Search assured providers 
+ Cyber Essentials 
+ Useful links 
+ Active Cyber Defence services 
+ MyNCSC 
+ Education & skills 
+ Back
+Education & skills
+Working with industry, government and academia to support the next generation of researchers, students and cyber security professionals
+ Find information for... 
+ Schools 
+ Higher education 
+ Professional skills training 
+ Working with the NCSC 
+ Research & academia 
+ Education & academia resources 
+ Cyber Security Body of Knowledge (CyBOK) 
+ Cyber Skills 
+ Training resources for school staff 
+ Resources for higher education institutions 
+ Industry & skill resources 
+ CYBERUK 2027 
+ NCSC for StartUps 
+ Industry 100 
+ Cyber League 
+ News 
+ Back
+News
+All the latest information to help you keep track of what's happening
+ In this section 
+ News 
+ Blogs 
+ Speeches 
+ Reports & advisories 
+ Malware analysis reports 
+ CYBERUK 2027 
+ Stay up to date 
+ The NCSC's Cyber Series podcast 
+ Subscribe 
+ About NCSC 
+ Report an incident 
+ Contact us 
+ Close Search 
+Search
+Popular Searches
+ Passkeys
+ Training
+ Cyber Essentials
+ AI
+ Phishing
+ Cyber Assessment Framework
+ News
+ Download & print article PDF 
+ Download & print article PDF 
+NCSC statement on recent post-quantum cryptography research
+A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography, explaining why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.
+Ollie Whitehouse, NCSC Chief Technology Officer, said:
+Late on Monday, Anthropic published four papers referring to discoveries made by frontier AI, related to cryptography, including a theoretical advance in the analysis of one of the mathematical problems underpinning standardised post-quantum cryptography.
+While this is significant theoretical work, it does not represent a threat to the standardised and deployed lattice-based post-quantum cryptography algorithms ML-KEM and ML-DSA. The research presents a theoretical quantum attack, but the resources needed to turn this into a practical cryptographic attack are enormous and far beyond the capabilities of any realistic future computer.
+Our advice to organisations remains unchanged.
+They should continue preparing to migrate to post-quantum cryptography in line with our recommended timelines, including a focus on 2031 for migrating high-priority systems and services. It remains vital to mitigate the future threat quantum computers pose to existing public key cryptography.
+Organisations should ensure their business plans reflect the investment needed for this transition. This includes developing clear visibility of their data, assets and suppliers, work that will deliver wider cyber security benefits as well as helping to manage the quantum threat.
+Cryptographic agility should also be an important part of this transition. Organisations designing and managing their own systems should ensure they can readily implement cryptographic changes and other security updates as technologies and threats develop.
+ Further resources
+ Guidance 
+20 Mar 2025
+Timelines for migration to post-quantum cryptography
+Activities which organisations must carry out to migrate safely to post-quantum cryptography in the coming years.
+Frontier AI: what you need to know
+Organisations need to be ready to counter the enhanced capabilities of AI-powered attacks.
+Topics
+ Cryptography 
+Share and print this article
+ Download & print article PDF 
+ Download & print article PDF 
+ Share 
+ Share 
+ Close share options 
+ Share onFacebook 
+ Share onLinkedIn 
+ Share onX 
+ Copy Link 
+Published 
+1 December 2026
+News type Statement
+ Was this article helpful?
+ Yes the article was helpful 
+ No the article was not helpful 
+ Close Feedback Form 
+ Back to top 
+ Share 
+ Close share options 
+ Share onFacebook 
+ Share onLinkedIn 
+ Share onX 
+ Copy Link 
+ Home 
+Follow us
+ X 
+ LinkedIn 
+ Instagram 
+ Threads 
+ RSS 
+About this website
+ Privacy notice 
+ Cookies 
+ Accessibility 
+ Terms & conditions 
+ Social media policy 
+Contact the NCSC
+ Report an incident 
+ Report suspicious messages or websites 
+ Verify an NCSC contact 
+ Report a vulnerability 
+ Contact the press office 
+ Can't find what you're looking for? 
+Useful links
+ GCHQ 
+ MI5 
+ SIS 
+ NPSA 
+ GOV.UK 
+ 

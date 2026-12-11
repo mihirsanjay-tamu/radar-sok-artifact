@@ -1,0 +1,133 @@
+SOURCE: https://csrc.nist.gov/pubs/cswp/39/upd1/considerations-for-achieving-crypto-agility/final
+RETRIEVED: 2026-12-09 by hunter-gov
+NOTE: Page reads: Date Published December 19, 2025 (includes updates as of 06-29-2026).
+---
+
+ CSWP 39upd1, Considerations for Achieving Crypto Agility: Strategies and Practices | CSRC
+ You are viewing this page in an unauthorized frame window.
+This is a potential security issue, you are being redirected to https://csrc.nist.gov.
+ An official website of the United States government
+Here’s how you know
+ Here’s how you know
+ Official websites use .gov
+A
+ .gov website belongs to an official government
+ organization in the United States.
+ Secure .gov websites use HTTPS
+A
+ lock (
+ ) or https:// means you’ve safely connected to
+ the .gov website. Share sensitive information only on official,
+ secure websites.
+ Search
+ Search
+ CSRC MENU
+ Search
+ Search
+Projects
+ Publications
+ Expand or Collapse
+Drafts for Public Comment
+All Public Drafts
+Final Pubs
+FIPS (standards)
+Special Publications (SPs)
+IR (interagency/internal reports)
+CSWP (cybersecurity white papers)
+ITL Bulletins
+Project Descriptions
+Journal Articles
+Conference Papers
+Books
+ Topics
+ Expand or Collapse
+Security & Privacy
+Applications
+Technologies
+Sectors
+Laws & Regulations
+Activities & Products
+News & Updates
+Events
+Glossary
+FAQ
+ About CSRC
+ Expand or Collapse
+ Computer Security Division
+Cryptographic Technology
+Software Security Group
+Hardware Security Group
+Security Engineering and Risk Management
+ Applied Cybersecurity Division
+Cybersecurity and Privacy Applications
+National Cybersecurity Center of Excellence (NCCoE)
+National Initiative for Cybersecurity Education (NICE)
+ Contact Us
+ Information Technology Laboratory
+ Computer Security Resource Center
+ Publications
+ NIST CSWP 39upd1
+Considerations for Achieving Crypto Agility: Strategies and Practices
+ Share to Facebook
+ Share to X
+ Share to LinkedIn
+ Share ia Email
+ Documentation
+ Topics
+ Date Published: December 19, 2025 (includes updates as of 06-29-2026)
+ Supersedes:
+ CSWP 39 (12/19/2025) 
+Author(s)
+ Elaine Barker (NIST), Lily Chen (NIST), David Cooper (NIST), Dustin Moody (NIST), Andrew Regenscheid (NIST), Murugiah Souppaya (NIST), William Newhouse (NIST), Russ Housley (Vigil Security), Sean Turner (sn3rd), William Barker (Strativia), Karen Kent (Trusted Cyber Annex) 
+Abstract
+Cryptographic (crypto) agility refers to the capabilities needed to replace and adapt cryptographic algorithms in protocols, applications, software, hardware, firmware, and infrastructures while preserving security and ongoing operations. This white paper provides an in-depth survey of current approaches to achieving crypto agility. It discusses challenges and trade-offs and identifies approaches for providing operational mechanisms to achieve crypto agility. It also highlights critical working areas that require additional consideration.
+ Cryptographic (crypto) agility refers to the capabilities needed to replace and adapt cryptographic algorithms in protocols, applications, software, hardware, firmware, and infrastructures while preserving security and ongoing operations. This white paper provides an in-depth survey of current...
+ See full abstract
+Cryptographic (crypto) agility refers to the capabilities needed to replace and adapt cryptographic algorithms in protocols, applications, software, hardware, firmware, and infrastructures while preserving security and ongoing operations. This white paper provides an in-depth survey of current approaches to achieving crypto agility. It discusses challenges and trade-offs and identifies approaches for providing operational mechanisms to achieve crypto agility. It also highlights critical working areas that require additional consideration.
+ Hide full abstract
+Keywords
+ cryptographic agility; cryptographic algorithm; cryptographic application programming interface (API); cryptographic risk management; cryptographic transition 
+ Control Families
+ None selected
+Documentation
+ Publication:
+ https://doi.org/10.6028/NIST.CSWP.39-upd1
+ Download URL
+ Supplemental Material:
+ None available
+ Document History:
+ 06/29/26: CSWP 39upd1 (Final)
+Topics
+ Security and Privacy
+ cryptography, risk management, security programs & operations 
+ HEADQUARTERS
+ 100 Bureau Drive
+ Gaithersburg, MD 20899
+ X (link is external)
+ facebook (link is external)
+ linkedin (link is external)
+ instagram
+ (link is external)
+ youtube (link is external)
+ rss
+ govdelivery (link is external)
+ Want updates about CSRC and our publications?
+ Subscribe
+ Contact Us |
+ Our Other Offices
+ Send inquiries to [email protected]
+Site Privacy
+Accessibility
+Privacy Program
+Copyrights
+Vulnerability Disclosure
+No Fear Act Policy
+FOIA
+Environmental Policy
+Scientific Integrity
+Information Quality Standards
+Commerce.gov
+Science.gov
+USA.gov
+Vote.gov
+

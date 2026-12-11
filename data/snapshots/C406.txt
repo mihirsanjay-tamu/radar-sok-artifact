@@ -1,0 +1,134 @@
+[[C406]]
+META
+citation_title = CRYSTALS-Dilithium: A lattice-based digital signature scheme
+citation_author = Ducas, Léo
+citation_author = Kiltz, Eike
+citation_author = Lepoint, Tancrède
+citation_author = Lyubashevsky, Vadim
+citation_author = Schwabe, Peter
+citation_author = Seiler, Gregor
+citation_author = Stehlé, Damien
+citation_date = 2018/02/14
+citation_publication_date = 2018/02/14
+citation_online_date = 2018/02/14
+citation_journal_title = IACR Transactions on Cryptographic Hardware and Embedded Systems
+citation_volume = 2018
+citation_issue = 1
+citation_firstpage = 238
+citation_lastpage = 268
+citation_abstract = In this paper, we present the lattice-based signature scheme Dilithium, which is a component of the CRYSTALS (Cryptographic Suite for Algebraic Lattices) suite that was submitted to NIST’s call for post-quantum cryptographic standards. The design of the scheme avoids all uses of discrete Gaussian sa
+citation_doi = 10.13154/tches.v2018.i1.238-268
+citation_pdf_url = https://ir.cwi.nl/pub/28284/28284.pdf
+TEXT
+ 
+ Centrum Wiskunde & Informatica:
+ CRYSTALS-Dilithium: A lattice-based digital signature scheme
+ Publications by Year 
+ Cryptology 
+ / 
+ Cryptanalysis of Lattice-based Cryptography 
+ / 
+ IACR Transactions on Cryptographic Hardware and Embedded Systems 
+ / 
+ Article
+ Search: 
+ Search
+ L. Ducas (Léo) ,
+ E. Kiltz (Eike) ,
+ T. Lepoint (Tancrède) ,
+ V. Lyubashevsky (Vadim) ,
+ P. Schwabe (Peter) ,
+ G. Seiler (Gregor) 
+ and 
+ D. Stehlé (Damien) 
+ 2018-02-14 
+ CRYSTALS-Dilithium: A lattice-based digital signature scheme
+ Publication
+ Publication
+ IACR Transactions on Cryptographic Hardware and Embedded Systems 
+ ,
+ Volume 2018
+ -
+ Issue 1
+ p. 238-
+ 268
+ In this paper, we present the lattice-based signature scheme Dilithium, which is a component of the CRYSTALS (Cryptographic Suite for Algebraic Lattices) suite that was submitted to NIST’s call for post-quantum cryptographic standards. The design of the scheme avoids all uses of discrete Gaussian sampling and is easily implementable in constant-time. For the same security levels, our scheme has a public key that is 2.5X smaller than the previously most efficient lattice-based schemes that did not use Gaussians, while having essentially the same signature size. In addition to the new design, we significantly improve the running time of the main component of many lattice-based constructions – the number theoretic transform. Our AVX2-based implementation results in a speed-up of roughly a factor of 2 over the previously best algorithms that appear in the literature. The techniques for obtaining this speed-up also have applications to other lattice-based schemes.
+ Additional Metadata 
+ Keywords 
+ Lattice cryptography , 
+ Digital signatures , 
+ Constant-time implementation , 
+ AVX2 
+ Stakeholder 
+ IBM Research, Zurich, Switzerland 
+ Persistent URL 
+ doi.org/10.13154/tches.v2018.i1.238-268 
+ Journal 
+ IACR Transactions on Cryptographic Hardware and Embedded Systems 
+ Project 
+ Cryptanalysis of Lattice-based Cryptography 
+ Grant 
+ This work was funded by the The Netherlands Organisation for Scientific Research (NWO); grant id nwo/639.021.645 - Cryptanalysis of Lattice-based Cryptography 
+ Organisation
+ Cryptology 
+ Citation 
+ APA 
+ APA Style
+ APA-ALL Style
+ AAA Style
+ Cell Style
+ Chicago Style
+ Harvard Style
+ IEEE Style
+ MLA Style
+ Nature Style
+ Vancouver Style
+ American-Institute-of-Physics Style
+ Council-of-Science-Editors Style
+ BibTex Format
+ Endnote Format
+ RIS Format
+ CSL Format
+ DOIs only Format
+ Ducas, L., Kiltz, E., Lepoint, T., Lyubashevsky, V., Schwabe, P., Seiler, G.& Stehlé, D. (2018). CRYSTALS-Dilithium: A lattice-based digital signature scheme. IACR Transactions on Cryptographic Hardware and Embedded Systems , 2018 (1), 238–268.https://doi.org/10.13154/tches.v2018.i1.238-268
+ View at Publisher 
+ Free
+ Full Text
+ (
+ Final Version
+ , 863kb
+ )
+ See Also
+ standard 
+ Module-Lattice-Based Digital Signature Standard 
+ R. Avanzi (Roberto) ,
+ J. Bos (Joppe) ,
+ L. Ducas (Léo) ,
+ E. Kiltz (Eike) ,
+ T. Lepoint (Tancrède) ,
+ V. Lyubashevsky (Vadim) ,
+ J.M. Schanck (John) ,
+ P. Schwabe (Peter) ,
+ G. Seiler (Gregor) 
+ and 
+ D. Stehlé (Damien) 
+ Address
+ Centrum Wiskunde & Informatica
+ Science Park 123 | 1098 XG Amsterdam | the Netherlands
+ CWI researchers
+ Register Your Work
+ Questions or comments?
+ repository@cwi.nl
+ × 
+ Workflow
+ × 
+ Workflow
+ × 
+ Add Content
+ User 
+ Publication 
+ Person 
+ Organisation 
+ Collection 
+ Close 
+

@@ -1,0 +1,191 @@
+\section{Who Responded}
+\label{sec:responses}
+This section records who responded in public between 30 November and 9 December 2026, and what each actor said
+(Figure~\ref{fig:timeline}). Tables~\ref{tab:responses} and~\ref{tab:responses-companies} in Appendix~\ref{app:responses} list every response by actor and date.
+Sources are official pages, company posts and archived captures. Each date is the one the source gives for
+itself, with three exceptions. For the ASD it is the page's last-reviewed date, for Sectigo the date in the page metadata, and for the addition of Meta to the joint statement a date inferred from archived captures. We report what each text says and the reasons it gives. We do not state that a response was caused by an
+AI result unless the text itself says so.
+
+\begin{figure*}[t]
+  \includegraphics[width=\textwidth, alt={A horizontal date axis runs from 30 November to 9 December 2026. Government and legislative events sit above the axis and company events below it. Activity is densest on 2, 3 and 4 December, with four government and five company entries on 3 December. Nothing is placed on 6 December. A diamond at the left edge marks the lattice papers above the axis and the earlier HAWK withdrawal below it.}]{figures/timeline.pdf}
+  \caption{Public responses by date, 30 November to 9 December 2026. Circles are government bodies, triangles are
+  the US Congress, squares are companies, and diamonds are research events (the lattice papers, dated by repository date, and, earlier, the HAWK
+  team's withdrawal on 29 July 2026~\cite{national2026c133}). GTS is Google Trust Services. The NSA advisory carries only the month, so it
+  is not placed. Sources are listed in Tables~\ref{tab:responses} and~\ref{tab:responses-companies} in Appendix~\ref{app:responses}.}
+  \label{fig:timeline}
+\end{figure*}
+
+\subsection{Government}
+\label{sec:resp-gov}
+
+\paragraph{Earlier positions.}
+Several governments had set timelines before the lattice papers appeared. We call these earlier positions baselines.
+Post-quantum cryptography means encryption and signature methods built to resist future quantum computers.
+Moving to it is called migration.
+Executive Order 14412 of 22 June 2026 directed the Office of Management and Budget (OMB) to issue guidance on moving
+federal high value assets and high impact systems to post-quantum cryptography. It excludes National Security Systems (NSS, which handle national
+security information) \cite{trump2026c120}. Key establishment (how two parties agree on a shared secret
+key) is due by 31 December 2030. Digital signatures (proof that a message came from its sender) are due by 31 December 2031
+\cite{trump2026c120}. OMB's memorandum M-26-15 followed on 24 June \cite{vought2026c121}.
+Other federal baselines include National Security Memorandum 10 \cite{biden2022c123}. They also include the NSA's Commercial National
+Security Algorithm Suite (CNSA) 2.0, which sets algorithms and migration dates for national security systems
+\cite{national2022c125,national2026c124} (FAQ of October 2026). The final IR 8547 (27 October 2026) comes from NIST, the US standards agency
+that writes the post-quantum standards \cite{moody2026c127}. Baselines also exist for the UK \cite{uk2025c135}, the EU \cite{eu2025c136}, Germany
+\cite{bundesamt2026c137}, Canada \cite{canadian2025c138}, Australia \cite{directorate2025c139} and Singapore
+\cite{cyber2026c140}. Section~\ref{sec:framework} uses them for comparison.
+
+\paragraph{National Security Agency and the White House.}
+The United States issued three separate documents. They differ in what they say.
+On 2 December the NSA press release told National Security System owners, operators and vendors to accelerate
+immediately. It cites ``recent discoveries that impact the security of some cryptographic systems
+currently in use'' alongside existing quantum concerns. It sets no new date \cite{national2026c005}.
+The NSA advisory, \emph{Immediate Actions to Push Toward Post-Quantum}, is dated only ``December 2026''. It lists six
+ordered interim actions and rests on Executive Order 14412. It sets no deadline. It mentions no AI discovery, disclosure, lattice result or
+harvest-now-decrypt-later threat (the risk that attackers store encrypted data now to decrypt it once quantum
+computers exist) \cite{national2026c006}.
+The third document is a joint statement, also of 2 December, from the Office of the National Cyber Director (ONCD), the NSA and the
+Cybersecurity and Infrastructure Security Agency (CISA). These government texts use the term SI,
+which the joint statement expands as ``super intelligence''. We quote them as written.
+The statement says American SI companies ``have disclosed discoveries that impact the security of some cryptography
+currently in use''. It assesses that recent SI advances do not present an immediate and widespread threat to that
+cryptography. It calls for expeditious upgrading and says the Administration has further accelerated the Executive
+Order 14412 effort as SI capabilities advanced. It also announces substantially increased industry engagement. It names no
+algorithm and sets no new deadline \cite{office2026c004}.
+
+\paragraph{NIST, regulators and Congress.}
+NIST, a New York financial regulator and members of Congress each responded on their own terms.
+On 3 December NIST stated that it keeps confidence in its post-quantum standards after assessing the Anthropic
+results. It also said it ``will soon release a revised and more aggressive deprecation timeline'' for quantum-vulnerable algorithms.
+A deprecation timeline is a schedule for retiring algorithms, and quantum-vulnerable algorithms are those a large quantum computer could break. NIST gives no dates
+\cite{national2026c101}.
+The same day, New York's Department of Financial Services (NYDFS), the state financial regulator, sent an industry letter. It encourages regulated firms
+to review what it calls the NSA's 2 December advisory. It strongly recommends that they consider how AI and quantum
+advances affect the risk assessments required by Section 500.9 of its Cybersecurity Regulation. It sets no deadline \cite{new2026c108}.
+Also on 3 December a House Homeland Security subcommittee announced a hearing for 10 December on AI threats and
+encryption risk, linking the notice to reports about Anthropic \cite{us2026c109}. We cite the notice only for the scheduling of the hearing, not for any technical statement. On 9 December three Democratic members of the
+committee, after a classified briefing by Anthropic and OpenAI officials, said that ``it is fair to say we still have
+more questions than answers'' \cite{thompson2026c110}. They asked CISA, NIST, the Office of the Director of National Intelligence and ONCD to
+brief Congress on their plan \cite{thompson2026c110}. This is a statement by minority-party members, not by the
+committee.
+
+\paragraph{Other countries.}
+Most government bodies outside the United States pointed to timelines or advice they had already set.
+The earliest government statement we found is from the UK National Cyber Security Centre (NCSC), on 1 December.
+It responds directly to the Anthropic lattice papers and says that ML-KEM and ML-DSA are not threatened. Its advice to organisations is
+unchanged, and it points to its existing 2031 focus \cite{whitehouse2026c102}.
+The Australian Signals Directorate (ASD) also responded to the lattice papers, in a blog last reviewed on 2 December. It cited the CIRG assessment (Section~\ref{sec:findings}) and called its own view consistent with the
+NCSC's. It said organisations should ``continue and, where possible, accelerate their transition to post-quantum
+cryptography'' (the body text adds ``for high risk use cases''). It gave no new date \cite{directorate2026c104}.
+Germany's Federal Office for Information Security (BSI) wrote on 3 December that publications by AI companies and US
+agencies led it to repeat its existing advice. It warned that timelines may have to be shortened if AI makes further
+progress against classical cryptography \cite{bundesamt2026c103}.
+On 4 December France's ANSSI said that the published results are not, on present knowledge, an immediate operational threat. It said they do not call its migration recommendations into question. It recommends migrating all sensitive systems by the end of 2030. It also recommends the highest-level parameters and diverse
+hardness assumptions (more than one underlying mathematical problem). It adds hybrid schemes (a classical method combined with a post-quantum one) and crypto-agility (the ability to swap algorithms without rebuilding a system) \cite{agence2026c107}.
+Singapore's Cyber Security Agency (CSA), also on 4 December, treated the Anthropic papers and the US-announced
+disclosures as two separate findings. It left its 2031 and 2035 dates unchanged and recommended finishing earlier where
+feasible \cite{cyber2026c106}.
+On 5 December Canada's Cyber Centre tied AI advances to cryptographic risk. It called on the Government of Canada and
+on organizations to migrate high-priority systems by 2031 and the remaining systems by 2035. It urged accelerating
+``where risks warrant it'' and gave interim advice for cases where post-quantum cryptography is not yet available
+\cite{canadian2026c105}.
+
+\subsection{Industry}
+\label{sec:resp-industry}
+
+\paragraph{Joint company statement.}
+We start with a statement that several companies signed together.
+It is a joint statement on the transition to post-quantum cryptography, dated 2 December. It endorses the US guidance and
+the NIST post-quantum standards. It says ``We are working to support organizations and governments in implementing this
+change'', and it gives no date or company-specific commitment \cite{anthropic2026c201}.
+The earliest archived capture (saved copy) we found of Anthropic's page was taken at 03:20 UTC on 3 December. It lists eight signers:
+Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle \cite{anthropic2026c204}. Two later captures agree, so Meta was
+added after 21:53 UTC on 3 December \cite{anthropic2026c204}. Google's post names the same eight \cite{adkins2026c203}. Anthropic's current page and OpenAI's copy list nine, with Meta
+\cite{anthropic2026c201,openai2026c202}. A secondary report (an enthusiast site relaying posts on X, not checked by us) says SpaceX appeared in an early version but not the published one. It adds that this does not establish
+that SpaceX had agreed to sign \cite{leejones2026c205}.
+
+\paragraph{Anthropic and OpenAI.}
+On 5 December the two companies issued their own joint statement. They say they are ``aggressively bringing forward the
+migration of our own systems from several years out to the first half of 2027'', with critical systems finishing
+earlier. They say they have restricted access to the findings and are not publishing methods or discovery timelines.
+They also say they are increasing model safeguards \cite{anthropic2026c206}.
+The same statement reports that researchers at both companies, while testing unreleased models, separately found
+unnamed weaknesses in some of the cryptography that protects the internet. The companies say these do not affect the
+NIST post-quantum standards. They say the weaknesses are not an immediate threat to the public and are unrelated to the lattice papers. They also say
+that the government referred to these discoveries in its 2 December announcement \cite{anthropic2026c327}. The
+attribution to the government is the companies' own.
+On 8 December Anthropic announced that its Usage Policy would prohibit using Claude to develop novel or improved
+methods to break widely used cryptography. It also said it had expanded its cyber safeguards, which apply to all
+customers \cite{anthropic2026c220}. The safeguards cover post-quantum standards \cite{anthropic2026c328}.
+
+\paragraph{Cloud, certificate and browser vendors.}
+These companies run cloud services, website certificates and browsers. A website certificate is a digital document
+that lets a browser confirm it has reached the real site. A certification authority (CA) is an organisation that
+issues them. Many changes below concern P-256, an elliptic-curve method that many certificates use for signing.
+We order the companies alphabetically.
+Amazon Web Services (AWS) said on 2 December that it has migrated a significant majority of its API endpoints. It is
+``accelerating our plans to complete this migration'', without a date \cite{aws2026c209}. A note dated the same day on
+its migration-plan page says that Anthropic's lattice paper does not change its migration strategy
+\cite{campagna2024c210}. The first answers the US guidance, the second the paper.
+Cloudflare's technical analysis of 1 December says that the lattice attacks do not affect deployed ML-KEM or
+ML-DSA. It also says ``nothing indicates a practical threat'' \cite{aumasson2026c208}. On 3 December it announced Project
+Quantum Leap, a plan to be fully post-quantum in 2027. It names AI-accelerated research and the US joint statement as
+reasons. The plan has milestones through the second quarter of 2027 and a new post-quantum requirement for critical vendors
+\cite{aumasson2026c207}.
+DigiCert, a CA, said on 7 December that its default chains are unaffected by the P-256
+change. It said it had already implemented the six NSA actions (self-reported). It gave no new target date
+\cite{digicert2026c222}.
+Google's responses span several teams. On 3 December Google signed the joint statement \cite{adkins2026c203}.
+Chrome said it intends to stop trusting CA keys that use the ECDSA P-256 curve from 15 March 2027. It is also working
+with CAs to make Merkle Tree Certificates (MTCs, a proposed newer kind of certificate) available very early in 2027. It gives ``increased urgency'' as the
+reason and names neither AI nor the NSA \cite{chrome2026c211}.
+Chrome's notice to CAs says it plans to block chains with a P-256 CA key from that date. This covers about 25\% of
+unexpired certificates, over 99\% of which were due to expire before then in any case. The notice calls the change
+interim and warns that the date may move earlier. It expects to accelerate the MTC plan ``due to these recent events'',
+which it does not name \cite{chrome2026c212}.
+Google Trust Services (GTS), responding to ``evolving cryptographic guidance'', plans to revoke all P-256
+intermediates (certificates a CA uses to sign others) on or before 15 March 2027. It also plans an MTC test endpoint in January 2027, with production endpoints
+soon after \cite{google2026c213}. On 4 December Google Cloud kept its 2029 target. It said it would speed up unspecified parts
+of its plan and cited ``recent progress in human and agentic cryptanalysis'' \cite{betz2026c214}.
+Let's Encrypt, citing recent warnings including the NSA advisory, said on 3 December that it will accelerate its MTC
+work. It said it has no specific timeline to announce and is aiming for general availability in early February 2027
+\cite{aas2026c216}.
+On 4 December Microsoft said that Edge and WebView2 will drop P-256 CA keys by 15 March 2027 and aim for MTC support
+in early 2027. It cited the NSA advisory and did not mention AI \cite{pflug2026c217}. Its Trusted Root Program set
+23 February 2027 for removing trust in P-256 roots on Windows and 15 March 2027 in Edge, with other products under
+evaluation \cite{microsoft2026c218}. Separately, on 8 December Microsoft's president argued that private parties
+should face clear limits on deploying AI applications designed to break encryption. This is a policy position, not a
+commitment by the company \cite{smith2026c219}.
+Mozilla said on 3 December that it is accelerating its post-quantum deployment timeline. It will prefer P-384 over
+X25519 and P-256 when hybrid post-quantum key exchange is unavailable. It is also evaluating a move off P-256 in the Web
+PKI (the certificate system browsers rely on), without a date. It says it understands that there has been a substantial classical advance against at least one widely deployed system and that the nature was not disclosed to it \cite{jackson2026c215}.
+
+\paragraph{Security and infrastructure vendors.}
+These are the companies' own statements, mostly plans or product announcements. Several give no date, and we do not place them in Figure~\ref{fig:timeline}. In alphabetical order:
+Broadcom (VMware) said on 4 December that it planned the VMware Cloud Foundation roadmap against the Executive Order 14412 dates (key establishment by the end of 2030, signatures by the end of 2031). It gave no product dates \cite{plankers2026c644}.
+Check Point said on 3 December that its products use ML-KEM, including ML-KEM-1024. It said post-quantum key exchange can be used for site-to-site and remote access VPN (encrypted network connections) and management communication. It gave a six-step plan and said it is working toward the full NSA-approved algorithm set \cite{check2026c625}. On 8 December it described a new readiness scan \cite{check2026c627}.
+Cisco said on 3 December that Anthropic's findings do not threaten the NIST standards. It said it will continue to evolve its portfolio toward NIST and CNSA 2.0 algorithms, and that it is implementing quantum-safe communications across the majority of its core portfolio by mid-2027 \cite{cisco2026c605}. On 4 December it told network teams to inventory their cryptography (list where it is used) \cite{edwards2026c606}.
+On 3 December CrowdStrike presented a readiness dashboard and automated cryptographic bill of materials (a list of the cryptography a system uses). This is a product description without a measure \cite{devins2026c612}.
+Descope said on 6 December that its APIs use hybrid X25519MLKEM768 key exchange and that opt-in ML-DSA-44 session tokens are rolling out \cite{cohen2026c614}.
+Fastly said on 3 December that ML-KEM key exchange is live for client-to-edge and edge-to-origin connections \cite{thayer2026c637}.
+Fortinet named piloting post-quantum key establishment on a site-to-site IPsec VPN as one option on 3 December, noting that FortiOS has supported it since November 2024 \cite{windsor2026c635}. On 8 December it published a 90-day readiness plan \cite{neo2026c636}.
+GlobalSign said on 9 December that it is developing ML-DSA certificates for private PKI (certificates used inside an organisation) and preparing Merkle Tree Certificate support, with no dates \cite{tomko2026c622}.
+Palo Alto Networks said on 1 December that the attacks are not practical against ML-KEM and ML-DSA. It advised continued hybrid ML-KEM adoption and announced a future CryptoAnalyze service \cite{oswal2026c601}.
+Sectigo said on 4 December that general availability of its Quantum Ready product is planned for the first quarter of 2027. It said eligible private CA customers can evaluate experimental private ML-DSA certificates \cite{hassard2026c618}.
+Sysdig recommended on 4 December tracking hybrid key-exchange coverage as the baseline metric. It described posture and runtime detections that are partly still planned, with no target \cite{morin2026c615}.
+Thales mapped the NSA advisory on 4 December to its Luna hardware security modules (tamper-resistant devices that hold keys), a discovery service and high speed encryptors \cite{moore2026c638}.
+Visa said on 4 December that it is migrating its remaining asymmetric cryptography to quantum-resistant alternatives, with no date. It said its core payment processing relies on symmetric cryptography (encryption with one shared key) \cite{taneja2026c632}.
+Zoom said on 3 December, citing the NSA advisory, that it offers post-quantum end-to-end encryption using ML-KEM combined with ECDH or X25519 \cite{mcleod2026c646}.
+Zscaler said on 30 November that the findings do not compromise the post-quantum standards and advised continued migration with hybrid key exchange \cite{rosomakho2026c608}.
+Two statements that are not by a single company are also recorded. On 4 December the Cloud Security Alliance and signatories urged an accelerated transition and advised starting with one critical service within 30 days \cite{cloud2026c650}. On 3 December nine Bitcoin developers, signing as individuals, said post-quantum signatures are their top priority and that they intend to draft proposals by the end of January 2027 \cite{murch2026c651}.
+We could not reach or verify the December pages of Entrust and HashiCorp, so we do not describe them.
+
+\subsection{No December Response Found}
+\label{sec:resp-absent}
+Some well-known actors show no separate December action in our searches. These absences come from our searches of each actor's newsroom and blog up to 9 December 2026, not from the sources cited here. Apple and Oracle signed the joint statement, and we found no separate action by either. Apple had already deployed quantum-secure cryptography in iMessage, TLS, VPN and SSH \cite{apple2026c255}. The only company-specific
+position we found for Meta is reported second-hand. The Electronic Frontier Foundation says Meta told it by email that post-quantum
+protection for WhatsApp is rolling out, with no date \cite{hoffmanandrews2026c223}. Signal's latest post on post-quantum cryptography announced its sparse post-quantum ratchet (a part of its message encryption) in October 2025 \cite{connell2025c256}. Its blog index, checked on 9 December 2026, showed no
+post after 20 November 2026. Two items are left out of the record. IBM published a migration roadmap
+with a 2029 target on 1 December. It mentions neither AI nor the government action, so we do not treat it as a
+response \cite{lodewijkx2026c221}. South Korea reportedly moved its critical-systems target from 2035 to 2031 in
+mid-November, before the results \cite{mushtaq2026c141}. A missing public statement does not show that an actor took no
+action.

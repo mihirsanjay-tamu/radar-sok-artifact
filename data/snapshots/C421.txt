@@ -1,0 +1,116 @@
+[[C421n]]
+META
+citation_title = SALSA: Attacking Lattice Cryptography with Transformers
+citation_author = Wenger, Emily
+citation_author = Chen, Mingjie
+citation_author = Charton, Francois
+citation_author = Lauter, Kristin E.
+citation_journal_title = Advances in Neural Information Processing Systems
+citation_volume = 35
+citation_doi = 10.52202/068431-2535
+citation_firstpage = 34981
+citation_lastpage = 34994
+citation_pdf_url = https://proceedings.neurips.cc/paper_files/paper/2022/file/e28b3369186459f57c94a9ec9137fac9-Paper-Conference.pdf
+citation_publication_date = 2022-12-06
+TEXT
+
+ SALSA: Attacking Lattice Cryptography with Transformers 
+ NeurIPS Proceedings 
+ Search 
+ SALSA: Attacking Lattice Cryptography with Transformers
+ Emily Wenger, Mingjie Chen, Francois Charton, Kristin E. Lauter
+ Advances in Neural Information Processing Systems 35 (NeurIPS 2022) 
+ Main Conference Track 
+ DOI: 10.52202/068431-2535 
+ Bibtex Paper Supplemental 
+ Abstract
+ Currently deployed public-key cryptosystems will be vulnerable to attacks by full-scale quantum computers. Consequently, "quantum resistant" cryptosystems are in high demand, and lattice-based cryptosystems, based on a hard problem known as Learning With Errors (LWE), have emerged as strong contenders for standardization. In this work, we train transformers to perform modular arithmetic and mix half-trained models and statistical cryptanalysis techniques to propose SALSA: a machine learning attack on LWE-based cryptographic schemes. SALSA can fully recover secrets for small-to-mid size LWE instances with sparse binary secrets, and may scale to attack real world LWE-based cryptosystems.
+ Name Change Policy
+ × 
+ Requests for name changes in the electronic proceedings will be accepted with no questions asked. However name changes may cause bibliographic tracking issues. Authors are asked to consider this carefully and discuss it with their co-authors prior to requesting a name change in the electronic proceedings.
+ Use the "Report an Issue" link to request a name change.
+ Report an Issue | Name Change Policy 
+ Do not remove: This comment is monitored to verify that the site is working properly
+ 
+
+
+[[C421]]
+META
+citation_title = SALSA: Attacking Lattice Cryptography with Transformers
+citation_author = Emily Wenger
+citation_author = Mingjie Chen
+citation_author = Francois Charton
+citation_author = Kristin Lauter
+citation_journal_title = Cryptology ePrint Archive
+citation_publication_date = 2022
+citation_pdf_url = https://eprint.iacr.org/2022/935.pdf
+TEXT
+
+ SALSA: Attacking Lattice Cryptography with Transformers 
+ Cryptology ePrint Archive 
+ Papers
+ Updates from the last: 
+ 7 days 
+ 31 days 
+ 6 months 
+ 365 days 
+ Listing by year 
+ All papers 
+ Compact view 
+ Subscribe 
+ How to cite 
+ Harvesting metadata 
+ Submissions
+ Submit a paper 
+ Revise or withdraw a paper 
+ Acceptance and publishing conditions 
+ About
+ Goals and history 
+ News 
+ Statistics 
+ Contact 
+ Search
+ Advanced search 
+ Paper 2022/935
+ SALSA: Attacking Lattice Cryptography with Transformers 
+ Emily Wenger , University of Chicago 
+ Mingjie Chen , University of Birmingham 
+ Francois Charton , Meta AI 
+ Kristin Lauter , Meta AI , University of Washington 
+ Abstract
+ Currently deployed public-key cryptosystems will be vulnerable to attacks by full- scale quantum computers. Consequently, quantum resistant cryptosystems are in high demand, and lattice-based cryptosystems, based on a hard problem known as Learning With Errors (LWE), have emerged as strong contenders for standardization. In this work, we train transformers to perform modular arithmetic and combine half-trained models with statistical cryptanalysis techniques to propose SALSA: a machine learning attack on LWE-based cryptographic schemes. SALSA can fully recover secrets for small-to-mid size LWE instances with sparse binary secrets, and may scale to attack real-world LWE-based cryptosystems.
+ Note: Extended version of work presented at NeurIPS 2022
+ Metadata
+ Available format(s)
+ PDF 
+ Category
+ Attacks and cryptanalysis 
+ Publication info
+ Published elsewhere. Neural Information Processing Systems (NeurIPS) 2022
+ Keywords
+ Lattice-based cryptography cryptanalysis LWE Machine Learning (ML) 
+ Contact author(s)
+ ewillson @ uchicago edu
+m chen 1 @ bham ac uk
+fcharton @ meta com
+klauter @ meta com
+ History
+ 2023-04-21: revised
+ 2022-07-18: received
+ See all versions 
+ Short URL
+ https://ia.cr/2022/935 
+ License
+ CC BY-SA 
+ BibTeX 
+ Copy to clipboard 
+@misc{cryptoeprint:2022/935,
+ author = {Emily Wenger and Mingjie Chen and Francois Charton and Kristin Lauter},
+ title = {{SALSA}: Attacking Lattice Cryptography with Transformers},
+ howpublished = {Cryptology {ePrint} Archive, Paper 2022/935},
+ year = {2022},
+ url = {https://eprint.iacr.org/2022/935}
+}
+ Note: In order to protect the privacy of readers, eprint.iacr.org
+ does not use cookies or embedded third party content.
+ 

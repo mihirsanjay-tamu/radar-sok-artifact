@@ -1,0 +1,64 @@
+
+ SoK: Systematizing Hybrid Strategies for the Transition to Post-Quantum Cryptography
+ What a lovely hat
+ Is it made out of tin foil?
+ Cryptology ePrint Archive
+ Papers
+ Updates from the last:
+ 7 days
+ 31 days
+ 6 months
+ 365 days
+ Listing by year
+ All papers
+ Compact view
+ Subscribe
+ How to cite
+ Harvesting metadata
+ Submissions
+ Submit a paper
+ Revise or withdraw a paper
+ Acceptance and publishing conditions
+ About
+ Goals and history
+ News
+ Statistics
+ Contact
+ Search
+ Advanced search
+ Paper 2025/2052
+ SoK: Systematizing Hybrid Strategies for the Transition to Post-Quantum Cryptography
+ Abdoul Ahad Fall
+ Abstract
+ The rapid advancements in quantum computing pose a significant threat to widely used cryptographic standards such as RSA and Elliptic-Curve Diffie-Hellman (ECDH), which are fundamental to securing digital communications and protecting sensitive data worldwide. The increasing feasibility of "harvest now, decrypt later" strategies where adversaries collect encrypted data today with the intent of decrypting it once quantum computing reaches sufficient maturity underscores the urgency of transitioning toward quantum-resistant cryptographic solutions. A pragmatic approach to maintaining security during this transitional period is the adoption of hybrid cryptographic techniques, which integrate traditional cryptographic mechanisms with post-quantum cryptography (PQC) and Quantum Key Distribution (QKD).
+This paper presents a comprehensive review of hybrid cryptographic approaches, focusing on their incorporation into widely adopted security protocols such as TLS 1.3 and QUIC. We examine the key challenges associated with deploying hybrid cryptography, including performance trade-offs, security guarantees, and compatibility with existing infrastructure. Beyond protocol-level implementations, we explore the initiatives undertaken by global standardization bodies and leading technology firms to facilitate a seamless transition toward a quantum-secure future. By analyzing current strategies and insights from early adopters, we identify the critical factors that organizations must consider to effectively implement hybrid cryptographic solutions, ensuring resilience against emerging cryptographic threats.
+ Metadata
+ Available format(s)
+ PDF
+ Category
+ Public-key cryptography
+ Publication info
+ Preprint. 
+ Keywords
+ Post-Quantum CryptographyHybrid CryptographyKey Encapsulation MechanismsDigital Security TransitionTLS 1.3
+ Contact author(s)
+ fal abdoulahad @ gmail com
+ History
+ 2025-11-09: approved
+ 2025-11-06: received
+ See all versions
+ Short URL
+ https://ia.cr/2025/2052
+ License
+ CC BY
+ BibTeX 
+ Copy to clipboard
+@misc{cryptoeprint:2025/2052,
+ author = {Abdoul Ahad Fall},
+ title = {{SoK}: Systematizing Hybrid Strategies for the Transition to Post-Quantum Cryptography},
+ howpublished = {Cryptology {ePrint} Archive, Paper 2025/2052},
+ year = {2025},
+ url = {https://eprint.iacr.org/2025/2052}
+}
+ Note: In order to protect the privacy of readers, eprint.iacr.org
+ does not use cookies or embedded third party content.

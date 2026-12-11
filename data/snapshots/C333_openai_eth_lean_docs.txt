@@ -1,0 +1,129 @@
+
+  math/lean/docs/378.md at main · openai/math · GitHub
+      Skip to content
+  Navigation Menu
+Sign in
+ProductsPlatformGitHubRepository hosting, code review, and collaboration
+CopilotAI coding agent for tasks, projects, and automated work
+Build & ShipActionsCI/CD and automation
+Code QualityQuality analysis, fixes, and enforcement
+CodespacesCloud development environments
+SecureCode SecurityVulnerability detection and remediation
+Secret ProtectionSecret scanning and leak prevention
+All Features
+DevelopersLearnDocumentation
+Training
+Certifications
+BuildBuild with Copilot
+Customize Copilot
+Integrations
+ExploreTrending repos
+GitHub Sponsors
+Developer articles
+ChangelogChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.
+BusinessesBy StageEnterprises
+Small and medium teams
+Startups
+Nonprofits
+By IndustryHealthcare
+Financial services
+Manufacturing
+Government
+See all industries
+Evaluate GitHubWhy GitHub
+Customer Stories
+Business insights
+Trust Center
+Add-onsGitHub Advanced SecurityEnterprise-grade code security
+Copilot for businessEnterprise-grade AI features
+Premium SupportEnterprise-grade 24/7 support
+ResourcesLearn & ConnectDocumentation
+Resource center
+Blog
+Events & webinars
+Community Forum
+Customer Stories
+Integrations
+SupportCustomer support
+Training
+GitHub Status
+CompanyAbout
+Partners
+Changelog
+GitHub UniverseGitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.
+Pricing
+Search/
+Sign in
+Sign upAppearance settings
+          You signed in with another tab or window. Reload to refresh your session.
+          You signed out in another tab or window. Reload to refresh your session.
+          You switched accounts on another tab or window. Reload to refresh your session.
+Dismiss alert
+      {{ message }}
+  openai
+math
+Repository navigation
+Code
+Pull requests
+Only collaborators can create PRsActions
+Security and quality
+Insights
+More items
+  FilesExpand file tree
+main
+Breadcrumbs
+math
+/lean
+/docs
+/378.md
+Copy path
+Blame
+More file actions
+Blame
+More file actions
+Latest commit
+History
+History
+History
+17 lines (10 loc) · 1.06 KB
+main
+Breadcrumbs
+math
+/lean
+/docs
+/378.md
+Copy path
+Top
+File metadata and controls
+Preview
+Code
+Blame
+17 lines (10 loc) · 1.06 KB
+Raw
+Copy raw file
+Download raw file
+OutlineEdit and raw actions
+The Exponential Time Hypothesis is False
+The following describes the scope of the Lean formalization related to the following accompanying paper(s):
+The Exponential Time Hypothesis is False
+Scope
+For fixed $k\ge2$, Lean proves that a deterministic machine exactly counts satisfying assignments of a canonically encoded $k$-CNF on $n$ variables in time $(L+1)^{O_k(1)}2^{O_k(n(\log\log n)^2/\sqrt{\log n})}$, where $L$ is the encoding's bit length. At every step, the machine has visited at most $(L+1)^{O_k(1)}$ tape cells in total.
+For $m$ clauses, the October 25 manuscript gives the sharper time bound $(n+m)^{O_k(1)}2^{O_k(n\log\log n/\sqrt{\log n})}$. When $m\le Dn$ for fixed $D&gt;0$, this improves to $(n+m)^{O_{k,D}(1)}2^{O_{k,D}(n/\sqrt{\log n})}$.
+Comparator links
+Result
+Comparator statement
+Exact counting and SAT on canonical inputs in subexponential time and polynomial space
+SubexponentialSAT.lean
+  Footer
+        © 2026 GitHub, Inc.
+      Footer navigation
+            Terms
+            Privacy
+              Security
+              Status
+            Community
+            Docs
+            Contact
+      Manage cookies
+        Do not share my personal information
+    You can’t perform that action at this time.

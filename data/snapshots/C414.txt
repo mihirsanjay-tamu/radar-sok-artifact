@@ -1,0 +1,295 @@
+[[C414]]
+META
+dc.identifier = 10.1007/978-3-031-15979-4_16
+dc.description = This work introduces new key recovery attacks against the Rainbow signature scheme, which is one of the three finalist signature schemes still in the NIST Post-Quantum Cryptography standardization project. The new attacks outperform previously known attacks for all...
+citation_pdf_url = https://link.springer.com/content/pdf/10.1007/978-3-031-15979-4_16.pdf
+citation_fulltext_html_url = https://link.springer.com/chapter/10.1007/978-3-031-15979-4_16
+citation_abstract_html_url = https://link.springer.com/chapter/10.1007/978-3-031-15979-4_16
+citation_inbook_title = Advances in Cryptology – CRYPTO 2022
+citation_title = Breaking Rainbow Takes a Weekend on a Laptop
+citation_publication_date = 2022
+citation_firstpage = 464
+citation_lastpage = 479
+citation_language = en
+citation_doi = 10.1007/978-3-031-15979-4_16
+citation_issn = 1611-3349
+citation_isbn = 978-3-031-15979-4
+citation_conference_series_id = springer/crypto, dblp/crypto
+citation_conference_title = Annual International Cryptology Conference
+citation_conference_abbrev = CRYPTO
+citation_author = Beullens, Ward
+citation_author_institution = IBM Research
+citation_publisher = Springer, Cham
+citation_springer_api_url = http://api.springer.com/xmldata/jats?q=doi:10.1007/978-3-031-15979-4_16&api_key=
+TEXT
+ 
+ Breaking Rainbow Takes a Weekend on a Laptop | Springer Nature Link 
+ Skip to main content 
+ Advertisement
+ Log in 
+ Menu 
+ Find a journal
+ Publish with us
+ Track your research
+ Search 
+ Saved research 
+ Cart 
+ Home 
+ Advances in Cryptology – CRYPTO 2022 
+ Conference paper 
+ Breaking Rainbow Takes a Weekend on a Laptop
+ Conference paper
+ First Online: 13 October 2022 
+ pp 464–479 
+ Cite this conference paper 
+ Save conference paper 
+ View saved research 
+ Advances in Cryptology – CRYPTO 2022 
+ (CRYPTO 2022) 
+ Ward Beullens 
+ ORCID: orcid.org/0000-0003-0888-283X 9 
+ Part of the book series: 
+ Lecture Notes in Computer Science ((LNCS,volume 13508))
+ Included in the following conference series:
+ Annual International Cryptology Conference 
+ 3062 Accesses 
+ 189 Citations 
+ 6 
+ Altmetric 
+ Abstract
+ This work introduces new key recovery attacks against the Rainbow signature scheme, which is one of the three finalist signature schemes still in the NIST Post-Quantum Cryptography standardization project. The new attacks outperform previously known attacks for all the parameter sets submitted to NIST and make a key-recovery practical for the SL 1 parameters. Concretely, given a Rainbow public key for the SL 1 parameters of the second-round submission, our attack returns the corresponding secret key after on average 53 h (one weekend) of computation time on a standard laptop.
+ Ward Beullens holds Junior Post-Doctoral fellowship 1S95620N from the Research Foundation Flanders (FWO).
+ This is a preview of subscription content, log in via an institution 
+ to check access.
+ Access this chapter
+ Log in via an institution 
+ Subscribe and save
+ Springer+ 
+ from $39.99 /Month
+ Receive 10 units per month
+ Download 1 article/chapter for 1 unit
+ Get selected eBooks for 7 units
+ Cancel anytime
+ View plans 
+ Buy Now
+ Chapter
+ USD 29.95
+ Price excludes VAT (USA)
+ Available as PDF
+ Read on any device
+ Instant download
+ Own it forever
+ Buy Chapter 
+ eBook
+ USD 39.99
+ Price excludes VAT (USA)
+ Available as EPUB and PDF
+ Read on any device
+ Instant download
+ Own it forever
+ Buy eBook 
+ Softcover Book
+ USD 54.99
+ Price excludes VAT (USA)
+ Compact, lightweight edition
+ Free shipping worldwide - view details 
+ Buy Softcover Book 
+ Tax calculation will be finalised at checkout
+ Purchases are for personal use only
+ Institutional subscriptions
+ Similar content being viewed by others
+ Recovering Rainbow’s Secret Key with a First-Order Fault Attack
+ Chapter 
+ © 2022 
+ Classical Misuse Attacks on NIST Round 2 PQC
+ Chapter 
+ © 2020 
+ A Complete and Optimized Key Mismatch Attack on NIST Candidate NewHope
+ Chapter 
+ © 2019 
+ Explore related subjects
+ Discover the latest articles, books and news in related subjects, suggested using machine learning. 
+ Quantum Communications and Cryptography 
+ Security Science and Technology 
+ Computer Crime 
+ Cryptology 
+ Computational Number Theory 
+ Immune Evasion 
+ Multivariate Cryptography and Algorithmic Approaches 
+ References
+ Baena, J., Briaud, P., Cabarcas, D., Perlner, R., Smith-Tone, D., Verbel, J.: Improving support-minors rank attacks: applications to G \(e\) MSS and rainbow. Cryptology ePrint Archive, Report 2021/1677 (2021). https://eprint.iacr.org/2021/1677 
+ Bardet, M., et al.: Improvements of algebraic attacks for solving the rank decoding and MinRank problems. In: Moriai, S., Wang, H. (eds.) ASIACRYPT 2020, Part I. LNCS, vol. 12491, pp. 507–536. Springer, Cham (2020). https://doi.org/10.1007/978-3-030-64837-4_17 
+ Chapter 
+ Google Scholar 
+ Beullens, W.: Improved cryptanalysis of UOV and rainbow. In: Canteaut, A., Standaert, F.-X. (eds.) EUROCRYPT 2021, Part I. LNCS, vol. 12696, pp. 348–373. Springer, Cham (2021). https://doi.org/10.1007/978-3-030-77870-5_13 
+ Chapter 
+ Google Scholar 
+ Billet, O., Gilbert, H.: Cryptanalysis of rainbow. In: De Prisco, R., Yung, M. (eds.) SCN 2006. LNCS, vol. 4116, pp. 336–347. Springer, Heidelberg (2006). https://doi.org/10.1007/11832072_23 
+ Chapter 
+ Google Scholar 
+ Cheng, C.-M., Chou, T., Niederhagen, R., Yang, B.-Y.: Solving quadratic equations with XL on parallel architectures. In: Prouff, E., Schaumont, P. (eds.) CHES 2012. LNCS, vol. 7428, pp. 356–373. Springer, Heidelberg (2012). https://doi.org/10.1007/978-3-642-33027-8_21 
+ Chapter 
+ Google Scholar 
+ Courtois, N., Klimov, A., Patarin, J., Shamir, A.: Efficient algorithms for solving overdefined systems of multivariate polynomial equations. In: Preneel, B. (ed.) EUROCRYPT 2000. LNCS, vol. 1807, pp. 392–407. Springer, Heidelberg (2000). https://doi.org/10.1007/3-540-45539-6_27 
+ Chapter 
+ Google Scholar 
+ Ding, J., Schmidt, D.: Rainbow, a new multivariable polynomial signature scheme. In: Ioannidis, J., Keromytis, A., Yung, M. (eds.) ACNS 2005. LNCS, vol. 3531, pp. 164–175. Springer, Heidelberg (2005). https://doi.org/10.1007/11496137_12 
+ Chapter 
+ Google Scholar 
+ Ding, J., Yang, B.-Y., Chen, C.-H.O., Chen, M.-S., Cheng, C.-M.: New differential-algebraic attacks and reparametrization of rainbow. In: Bellovin, S.M., Gennaro, R., Keromytis, A., Yung, M. (eds.) ACNS 2008. LNCS, vol. 5037, pp. 242–257. Springer, Heidelberg (2008). https://doi.org/10.1007/978-3-540-68914-0_15 
+ Chapter 
+ Google Scholar 
+ Goubin, L., Courtois, N.T.: Cryptanalysis of the TTM cryptosystem. In: Okamoto, T. (ed.) ASIACRYPT 2000. LNCS, vol. 1976, pp. 44–57. Springer, Heidelberg (2000). https://doi.org/10.1007/3-540-44448-3_4 
+ Chapter 
+ Google Scholar 
+ Kipnis, A., Patarin, J., Goubin, L.: Unbalanced oil and vinegar signature schemes. In: Stern, J. (ed.) EUROCRYPT 1999. LNCS, vol. 1592, pp. 206–222. Springer, Heidelberg (1999). https://doi.org/10.1007/3-540-48910-X_15 
+ Chapter 
+ Google Scholar 
+ Kipnis, A., Shamir, A.: Cryptanalysis of the oil and vinegar signature scheme. In: Krawczyk, H. (ed.) CRYPTO 1998. LNCS, vol. 1462, pp. 257–266. Springer, Heidelberg (1998). https://doi.org/10.1007/BFb0055733 
+ Chapter 
+ Google Scholar 
+ Kipnis, A., Shamir, A.: Cryptanalysis of the HFE public key cryptosystem by relinearization. In: Wiener, M. (ed.) CRYPTO 1999. LNCS, vol. 1666, pp. 19–30. Springer, Heidelberg (1999). https://doi.org/10.1007/3-540-48405-1_2 
+ Chapter 
+ Google Scholar 
+ Lazard, D.: Gröbner bases, Gaussian elimination and resolution of systems of algebraic equations. In: van Hulzen, J.A. (ed.) EUROCAL 1983. LNCS, vol. 162, pp. 146–156. Springer, Heidelberg (1983). https://doi.org/10.1007/3-540-12868-9_99 
+ Chapter 
+ Google Scholar 
+ Mohamed, W.S.A., Ding, J., Kleinjung, T., Bulygin, S., Buchmann, J.: PWXL: a parallel Wiedemann-XL algorithm for solving polynomial equations over GF(2). In: Conference on Symbolic Computation and Cryptography, p. 89 (2010)
+ Google Scholar 
+ Patarin, J.: The oil and vinegar signature scheme. In: Dagstuhl Workshop on Cryptography, September 1997 (1997)
+ Google Scholar 
+ Perlner, R., Smith-Tone, D.: Rainbow band separation is better than we thought. Cryptology ePrint Archive, Report 2020/702 (2020). https://eprint.iacr.org/2020/702 
+ Response to recent paper by Ward Beullens (2020). https://troll.iis.sinica.edu.tw/by-publ/recent/response-ward.pdf 
+ Yang, B.-Y., Chen, J.-M.: Building secure tame-like multivariate public-key cryptosystems: the new TTS. In: Boyd, C., González Nieto, J.M. (eds.) ACISP 2005. LNCS, vol. 3574, pp. 518–531. Springer, Heidelberg (2005). https://doi.org/10.1007/11506157_43 
+ Chapter 
+ Google Scholar 
+ Download references 
+ Author information
+ Authors and Affiliations
+ IBM Research, Zurich, Switzerland
+ Ward Beullens
+ Authors Ward Beullens View author publications 
+ Search author on: PubMed Google Scholar 
+ Corresponding author
+ Correspondence to
+ Ward Beullens .
+ Editor information
+ Editors and Affiliations
+ New York University, New York, NY, USA
+ Yevgeniy Dodis
+ University of Florida, Gainesville, FL, USA
+ Thomas Shrimpton
+ A Rank Experiments
+ A Rank Experiments
+ Simple Attack. For some rainbow parameter sets over \(\mathbb {F}_{31}\) we construct some \(\tilde{\mathcal {P}}(\textbf{x}) = 0\) systems as in our simple attack, and compute the ranks of Macaulay matrices of these systems at various degrees. These ranks are displayed in Table 2 . Similarly, for some rainbow parameters over \(\mathbb {F}_{16}\) , we construct some \(\hat{\mathcal {P}}(\textbf{x}) = 0\) systems, and we displayed the ranks of their Macaulay matrices in Table 3 . We observe in both cases that the ranks are identical to the ranks of systems of uniformly random quadratic equations with the same dimensions. I.e., if \(\tilde{\mathcal {P}}(\textbf{x})\) (or \(\hat{\mathcal {P}}(\textbf{x})\) ) has m equations and n variables, then the rank of its Macaulay matrix at degree D is equal to the coefficient of \(t^D\) in the power series expansion of
+ $$ (1-t)^n (1-(1-t^2)^m) , $$ 
+ if this coefficient is positive. Otherwise, the system has a kernel of dimension 1, which corresponds to the 1-dimensional space of solutions. This is evidence that the \(\tilde{\mathcal {P}}(\textbf{x}) = 0\) and \(\hat{\mathcal {P}}(\textbf{x}) = 0\) systems do not have special properties that make them easier or harder to solve in comparison with random systems.
+ Combined Attack. Table 4 reports on some of our rank experiments for the combined attack. For some small Rainbow parameter sets, we executed the combined attack from Sect. 4 to derive a MinRank instance with \(n-m\) matrices with \(n-1\) rows and m columns (of which we keep \(m'\) ). Then we constructed the linearized systems as they appear in the MinRank solving algorithm of Bardet et al. at several bi-degrees ( b , 1), and we compute their ranks. We found that in odd characteristic, the rank of the Macaulay matrices always matches those of random MinRank instances with the same parameters. In contrast, we sometimes observe a small rank defect in characteristic two (they are underlined in the Table 4 ).
+ Table 2. The rank and the number of columns of the Macaulay matrices for the \(\tilde{\mathcal {P}}(\textbf{x}) = 0\) system of equations of simple attack over \(\mathbb {F}_{31}\) . Ranks of the Macaulay matrix of degree D is given in boldface if the system can be solved at that degree. Full size table 
+ Table 3. The rank and the number of columns of the Macaulay matrices for the \(\hat{\mathcal {P}}(\textbf{x}) = 0\) system of equations of simple attack over \(\mathbb {F}_{16}\) . Ranks of the Macaulay matrix of degree D is given in boldface if the system can be solved at that degree. Full size table 
+ Table 4. The rank and the number of columns of the Macaulay matrices for the MinRank problems from the combined attack over \(\mathbb {F}_{31}\) and \(\mathbb {F}_{16}\) . Ranks of the Macaulay matrix at bi-degree ( b , 1) is given in boldface if the system can be solved at that bi-degree. Full size table 
+ Rights and permissions
+ Reprints and permissions 
+ Copyright information
+ © 2022 International Association for Cryptologic Research
+ About this paper
+ Cite this paper
+ Beullens, W. (2022). Breaking Rainbow Takes a Weekend on a Laptop.
+ In: Dodis, Y., Shrimpton, T. (eds) Advances in Cryptology – CRYPTO 2022. CRYPTO 2022. Lecture Notes in Computer Science, vol 13508. Springer, Cham. https://doi.org/10.1007/978-3-031-15979-4_16
+ Download citation
+ .RIS 
+ .ENW 
+ .BIB 
+ DOI : https://doi.org/10.1007/978-3-031-15979-4_16 
+ Published : 13 October 2022 
+ Publisher Name : Springer, Cham 
+ Print ISBN : 978-3-031-15978-7 
+ Online ISBN : 978-3-031-15979-4 
+ eBook Packages : Computer Science Computer Science (R0) Springer Nature Proceedings Computer Science 
+ Share this paper
+ Anyone you share the following link with will be able to read this content:
+ Get shareable link Sorry, a shareable link is not currently available for this article.
+ Copy shareable link to clipboard 
+ Provided by the Springer Nature SharedIt content-sharing initiative
+ Publish with us
+ Policies and ethics 
+ Societies and partnerships
+ International Association for Cryptologic Research (opens in a new tab) 
+ Access this chapter
+ Log in via an institution 
+ Subscribe and save
+ Springer+ 
+ from $39.99 /Month
+ Receive 10 units per month
+ Download 1 article/chapter for 1 unit
+ Get selected eBooks for 7 units
+ Cancel anytime
+ View plans 
+ Buy Now
+ Chapter
+ USD 29.95
+ Price excludes VAT (USA)
+ Available as PDF
+ Read on any device
+ Instant download
+ Own it forever
+ Buy Chapter 
+ eBook
+ USD 39.99
+ Price excludes VAT (USA)
+ Available as EPUB and PDF
+ Read on any device
+ Instant download
+ Own it forever
+ Buy eBook 
+ Softcover Book
+ USD 54.99
+ Price excludes VAT (USA)
+ Compact, lightweight edition
+ Free shipping worldwide - view details 
+ Buy Softcover Book 
+ Tax calculation will be finalised at checkout
+ Purchases are for personal use only
+ Institutional subscriptions
+ Search
+ Search by keyword or author 
+ Search 
+ Navigation
+ Find a journal
+ Publish with us
+ Track your research
+ Footer Navigation
+ Discover content
+ Journals A-Z 
+ Books A-Z 
+ Subjects A-Z 
+ Publish with us
+ Journal finder 
+ Publish your research 
+ Language editing 
+ Open access publishing 
+ Products and services
+ Our products 
+ Librarians 
+ Societies 
+ Partners and advertisers 
+ Our brands
+ Springer 
+ Nature Portfolio 
+ BMC 
+ Palgrave Macmillan 
+ Apress 
+ Discover 
+ Corporate Navigation
+ Your privacy choices/Manage cookies 
+ Your US state privacy rights 
+ Accessibility statement 
+ Terms and conditions 
+ Privacy policy 
+ Help and support 
+ Legal notice 
+ Cancel contracts here 
+ 153.33.83.27 
+ Not affiliated
+ © 2026 Springer Nature
+

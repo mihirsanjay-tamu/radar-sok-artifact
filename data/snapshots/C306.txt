@@ -1,0 +1,360 @@
+Post-Quantum Cryptography: Additional Digital Signature Schemes | CSRC
+You are viewing this page in an unauthorized frame window.
+This is a potential security issue, you are being redirected to https://csrc.nist.gov.
+An official website of the United States government
+Here’s how you know
+Here’s how you know
+Official websites use .gov
+A
+.gov website belongs to an official government
+organization in the United States.
+Secure .gov websites use HTTPS
+A
+lock (
+) or https:// means you’ve safely connected to
+the .gov website. Share sensitive information only on official,
+secure websites.
+Search
+Search
+CSRC MENU
+Search
+Search
+Projects
+Publications
+Expand or Collapse
+Drafts for Public Comment
+All Public Drafts
+Final Pubs
+FIPS (standards)
+Special Publications (SPs)
+IR (interagency/internal reports)
+CSWP (cybersecurity white papers)
+ITL Bulletins
+Project Descriptions
+Journal Articles
+Conference Papers
+Books
+Topics
+Expand or Collapse
+Security & Privacy
+Applications
+Technologies
+Sectors
+Laws & Regulations
+Activities & Products
+News & Updates
+Events
+Glossary
+FAQ
+About CSRC
+Expand or Collapse
+Computer Security Division
+Cryptographic Technology
+Software Security Group
+Hardware Security Group
+Security Engineering and Risk Management
+Applied Cybersecurity Division
+Cybersecurity and Privacy Applications
+National Cybersecurity Center of Excellence (NCCoE)
+National Initiative for Cybersecurity Education (NICE)
+Contact Us
+Information Technology Laboratory
+Computer Security Resource Center
+Projects
+PQC Digital Signature Schemes
+Post-Quantum Cryptography: Additional Digital Signature Schemes
+Share to Facebook
+Share to X
+Share to LinkedIn
+Share ia Email
+Project Links
+Overview
+News & Updates
+Publications
+Round 3 Additional Signatures
+Official comments on the Third Round Candidates should be submitted using the "Submit Comment" link for the appropriate algorithm. Comments from the pqc-forum Google group subscribers will also be forwarded to the pqc-forum Google group list. We will periodically post and update the comments received to the appropriate algorithm.
+All relevant comments will be posted in their entirety and should not include PII information in the body of the email message.
+Please refrain from using OFFICIAL COMMENT to ask administrative questions, which should be sent to [email protected].
+The rationale for choosing the Round 3 Candidates is described in NIST IR 8610, Status Report on the Second Round of the Additional Digital Signature Schemes for the NIST Post-Quantum Cryptography Standardization Process.
+The 9 candidates that will be in the 3rd round are:
+Isogeny Signatures
+Algorithm
+Algorithm Information
+Submitters
+Comments
+SQIsign
+Website
+IP Statement
+Specifications
+Zip file (21MB)
+Marius A. Aardal
+Gora Adj
+Diego F. Aranha
+Andrea Basso
+Isaac Andrés Canales Martínez
+Jorge Chávez-Saab
+Maria Corte-Real Santos
+Pierrick Dartois
+Luca De Feo
+Max Duparc
+Jonathan Komada Eriksen
+Tako Boris Fouotsa
+Décio Luiz Gazzoni Filho
+Basil Hess
+David Kohel
+Antonin Leroux
+Patrick Longa
+Luciano Maino
+Michael Meyer
+Kohei Nakagawa
+Hiroshi Onuki
+Lorenz Panny
+Sikhar Patranabis
+Christophe Petit
+Giacomo Pope
+Krijn Reijnders
+Damien Robert
+Francisco Rodríguez Henríquez
+Sina Schaeffler
+Benjamin Wesolowski
+Giacomo Borin
+Thomas Espitau
+Riccardo Invernizzi
+Marzio Mula
+Frederik Vercauteren
+Alexandre Wallet
+Wessel van Woerden
+Submit Comment
+Lattice-based Signatures
+Algorithm
+Algorithm Information
+Submitters
+Comments
+HAWK
+The submission team has withdrawn HAWK from the additional digital signatures standardization process.
+Website
+Joppe W. Bos
+Olivier Bronchain
+Léo Ducas
+Serge Fehr
+Yu-Hsuan Huang
+Thomas Pornin
+Eamonn W. Postlethwaite
+Thomas Prest
+Ludo N. Pulles
+Wessel van Woerden
+Submit Comment
+MPC-in-the-Head Signatures
+Algorithm
+Algorithm Information
+Submitters
+Comments
+MQOM
+MQ on my Mind
+Website
+Specifications
+Zip file (49MB)
+Ryad Benadjila
+Charles Bouillaguet
+Thibauld Feneuil
+Matthieu Rivain
+Submit Comment
+SDitH
+Syndrome Decoding in the Head
+Website
+Specifications
+Zip file (27MB)
+Carlos Aguilar Melchor
+Slim Bettaieb
+Loïc Bidoux
+Thibauld Feneuil
+Philippe Gaborit
+Nicolas Gama
+Shay Gueron
+James Howe
+Andreas Hülsing
+David Joseph
+Antoine Joux
+Mukul Kulkarni
+Edoardo Persichetti
+Tovohery H. Randrianarisoa
+Matthieu Rivain
+Dongze Yue
+Submit Comment
+Multivariate Signatures
+Algorithm
+Algorithm Information
+Submitters
+Comments
+MAYO
+Website
+Specifications
+Zip file (26MB)
+Ward Beullens
+Fabio Campos
+Sofía Celi
+Basil Hess
+Matthias J. Kannwischer
+Submit Comment
+QR-UOV
+Website
+IP Statement
+Specifications
+Zip file (152MB)
+KAT (222MB)
+Rika Akiyama
+Hiroki Furue
+Yasuhiko Ikematsu
+Fumitaka Hoshino
+Koha Kinjo
+Haruhisa Kosuge
+Satoshi Nakamura
+Shingo Orihara
+Tsuyoshi Takagi
+Kimihiro Yamakoshi
+Renma Sugai
+Hiroshi Amagasa
+Naofumi Homma
+Rei Ueno
+Kosuke Sakata
+Yuto Kawahara
+Submit Comment
+SNOVA
+Website
+IP Statement
+Specifications
+Zip file (26MB)
+Lih-Chung Wang
+Chun-Yen Chou
+Jintai Ding
+Yen-Liang Kuan
+Jan Adriaan Leegwater
+Ming-Siou Li
+Bo-Shu Tseng
+Po-En Tseng
+Chia-Chun Wang
+Hao Guo
+Peigen Li
+Submit Comment
+UOV
+Unbalanced Oil and Vinegar
+Website
+Specifications
+Zip file (5MB)
+Ward Beullens
+Ming-Shing Chen
+Jintai Ding
+Boru Gong
+Matthias J. Kannwischer
+Jacques Patarin
+Bo-Yuan Peng
+Dieter Schmidt
+Cheng-Jhih Shih
+Chengdong Tao
+Bo-Yin Yang
+Submit Comment
+Symmetric-based Signatures
+Algorithm
+Algorithm Information
+Submitters
+Comments
+FAEST
+Website
+Specifications
+Zip file (37MB)
+Carsten Baum
+Lennart Braun
+Ward Beullens
+Cyprien Delpech de Saint Guilhem
+Michael Klooß
+Christian Majenz
+Shibam Mukherjee
+Emmanuela Orsini
+Sebastian Ramacher
+Christian Rechberger
+Lawrence Roy
+Peter Scholl
+Submit Comment
+Project Links
+Overview
+News & Updates
+Publications
+Additional Pages
+Standardization of Additional Digital Signature Schemes
+Call for Proposals
+Example Files
+Workshops and Timeline
+Round 1 Additional Signatures
+Round 2 Additional Signatures
+Round 3 Additional Signatures
+Email List (PQC Forum)
+PQC Standardization: Main Project
+Contacts
+PQC Crypto Technical Inquiries
+[email protected]
+Dr. Dustin Moody
+Dr. Yi-Kai Liu
+Group
+Cryptographic Technology
+Topics
+Security and Privacy:
+digital signatures, post-quantum cryptography
+Related Projects
+Hash-Based Signatures
+Migration to Post-Quantum Cryptography | NCCoE
+Post-Quantum Cryptography
+Additional Pages
+Standardization of Additional Digital Signature Schemes
+Call for Proposals
+Example Files
+Workshops and Timeline
+Round 1 Additional Signatures
+Round 2 Additional Signatures
+Round 3 Additional Signatures
+Email List (PQC Forum)
+PQC Standardization: Main Project
+Contacts
+PQC Crypto Technical Inquiries
+[email protected]
+Dr. Dustin Moody
+Dr. Yi-Kai Liu
+Group
+Cryptographic Technology
+Topics
+Security and Privacy:
+digital signatures, post-quantum cryptography
+Related Projects
+Hash-Based Signatures
+Migration to Post-Quantum Cryptography | NCCoE
+Post-Quantum Cryptography
+Created August 29, 2022, Updated October 13, 2026
+HEADQUARTERS
+100 Bureau Drive
+Gaithersburg, MD 20899
+X (link is external)
+facebook (link is external)
+linkedin (link is external)
+instagram
+(link is external)
+youtube (link is external)
+rss
+govdelivery (link is external)
+Want updates about CSRC and our publications?
+Subscribe
+Contact Us |
+Our Other Offices
+Send inquiries to [email protected]
+Site Privacy
+Accessibility
+Privacy Program
+Copyrights
+Vulnerability Disclosure
+No Fear Act Policy
+FOIA
+Environmental Policy
+Scientific Integrity
+Information Quality Standards
+Commerce.gov
+Science.gov
+USA.gov
+Vote.gov

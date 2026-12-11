@@ -1,0 +1,122 @@
+FN-DSA standardization in light of Anthropic's recent lattice results
+Groups
+Groups
+Search
+Conversations
+All groups and messages
+Send feedback to Google
+Help
+Training
+Groups
+Groups
+pqc-forum
+Conversations
+About
+Privacy • Terms
+
+
+
+
+FN-DSA standardization in light of Anthropic's recent lattice results
+1,219 views
+Skip to first unread message
+
+Сергій Кандій
+Dec 1, 2026, 3:30:01 AM (9 days ago) Dec 1
+
+
+
+to pqc-forum
+Dear NIST PQC team,
+The recent CIRG statement provides an initial assessment of Anthropic's results with respect to ML-KEM and ML-DSA. However, the implications for FN-DSA remain less clear.
+Unlike ML-KEM and ML-DSA, Falcon achieves higher security levels by increasing the ring degree while keeping the module rank fixed at two. This is precisely the direction of parameter scaling for which the new results appear particularly relevant. Furthermore, Section 9.6 of Anthropic's paper explicitly states that Falcon keys are not treated.
+Given that FIPS 206 is still under development, does NIST plan to conduct and publish a dedicated security assessment of FN-DSA in light of these results?
+Does NIST anticipate reconsidering the proposed parameter sets or the standardization timeline, or is its current assessment that these results remain sufficiently impractical to proceed without changes?
+Best regards,
+Kandii Serhii.
+Thomas Pornin
+Dec 2, 2026, 11:34:41 AM (7 days ago) Dec 2
+
+
+
+to pqc-forum, Сергій Кандій
+The paper explicitly does not cover Falcon/FN-DSA, but as a very rough, immediate approximation: the lattice in FN-DSA-512 uses k=2 and n=512, and the lattice in ML-KEM-512 uses k=2 and n=256, so same k and a lower n. Yet ML-KEM-512 seems fine with regard to that new paper, so presumably FN-DSA-512 should be even finer. Of course, ML-KEM and FN-DSA don't use exactly the same kind of lattice, and one is a KEM while the other is a signature algorithm; none of this is really an "argument", though the same can be said of trying to assert things about "the direction of parameter scaling". Some careful analysis of what this new result means for various lattices would be a good idea, but in the meantime I'd say that the vibes are that FN-DSA won't have any problem here either.
+If we want to discuss thing in a theoretical setup, with asymptotic results that apply only to "galactic" scenarios (as is apparently the currently fashionable metaphor), then one could envision scaling up Falcon rank as well; it has been proposed under the name "ModFalcon": https://eprint.iacr.org/2019/1456
+
+Raymond Chang
+Dec 2, 2026, 12:27:57 PM (7 days ago) Dec 2
+
+
+
+to Thomas Pornin, pqc-forum, Сергій Кандій
+Dear Thomas,
+Thank you for raising ModFalcon and for explicitly acknowledging the limitations of the preliminary parameter comparison.
+One distinction that may deserve further investigation is the difference between the native module rank of a cryptographic scheme and the effective module rank of the lattice constructions used by Anthropic's algorithms.
+For ML-KEM-512, although the native module rank is two, the Module-LWE construction has d + m = 4, and the effective rank in Theorem C is max(d + m + 1, 2J − 1).
+The NTRU result associated with Theorem D, however, concerns rank-two module lattices under a specific normalized determinant condition.
+Consequently, comparing the native module ranks and ring degrees alone may not establish the relative resistance of ML-KEM and FN-DSA to these new techniques.
+Another open question is whether the actual Falcon key-generation distribution satisfies or violates the normalized determinant condition with any meaningful probability.
+The explicit exclusion of Falcon keys from Paper 1 makes a dedicated analysis particularly valuable.
+ModFalcon also seems worth revisiting, not because its resistance to the new algorithms has already been established, but because it provides an alternative direction for parameter scaling.
+I would welcome a concrete assessment of these questions before drawing conclusions about the implications for FIPS 206.
+Best regards,
+Raymond Chang
+'Thomas Pornin' via pqc-forum <pqc-...@list.nist.gov> 於 2026年12月3日週四 上午1:34寫道：
+
+--
+You received this message because you are subscribed to the Google Groups "pqc-forum" group.
+To unsubscribe from this group and stop receiving emails from it, send an email to pqc-forum+...@list.nist.gov.
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/07a70856-7306-47da-bbae-15a085b33829n%40list.nist.gov.
+Loganaden Velvindron
+Dec 2, 2026, 12:35:06 PM (7 days ago) Dec 2
+
+
+
+to Raymond Chang, Thomas Pornin, pqc-forum, Сергій Кандій
+On Wed, 02 Dec 2026, 22:27 Raymond Chang, <ray...@codebat.ai> wrote:
+Dear Thomas,
+Thank you for raising ModFalcon and for explicitly acknowledging the limitations of the preliminary parameter comparison.
+One distinction that may deserve further investigation is the difference between the native module rank of a cryptographic scheme and the effective module rank of the lattice constructions used by Anthropic's algorithms.
+For ML-KEM-512, although the native module rank is two, the Module-LWE construction has d + m = 4, and the effective rank in Theorem C is max(d + m + 1, 2J − 1).
+The NTRU result associated with Theorem D, however, concerns rank-two module lattices under a specific normalized determinant condition.
+Have you looked into ntru variants like streamline ntru prime ?
+
+To view this discussion visit https://groups.google.com/a/list.nist.gov/d/msgid/pqc-forum/CAEKRHqH%2BziqvnWjMJNetamPZZ6G706B5f6H3jMOCQoJEDXx9oQ%40mail.gmail.com.
+Raymond Chang
+Dec 2, 2026, 11:34:55 PM (7 days ago) Dec 2
+
+
+
+to Loganaden Velvindron, Thomas Pornin, pqc-forum, Сергій Кандій
+Dear Loganaden, Thomas, Serhii, and all,
+Thank you, Loganaden. Streamlined NTRU Prime is indeed a particularly interesting direction for this discussion.
+My analysis so far has focused on Falcon and the normalized determinant hypothesis in the NTRU-related result of Anthropic's Theorem D. I have not yet completed a dedicated analysis of Streamlined NTRU Prime.
+However, I think your suggestion introduces a third dimension to the comparison, beyond module rank and ring degree: the algebraic structure of the underlying ring.
+Unlike Falcon, which uses a power-of-two cyclotomic ring defined by x^n + 1, Streamlined NTRU Prime uses the non-cyclotomic polynomial x^p - x - 1.
+This distinction is particularly relevant because the current formulation of Anthropic's results relies on specific properties of power-of-two cyclotomic rings.
+There are several questions worth investigating:
+Which steps of the current algorithms depend essentially on the cyclotomic structure?
+Can the canonical filtration and normalized determinant arguments be extended to the ring used by Streamlined NTRU Prime without substantially changing the mathematical construction?
+What additional computational costs or mathematical obstacles would such an extension introduce?
+Could the design principles behind NTRU Prime inform future lattice-based signature constructions, independently of its current role as a KEM?
+I have just published a detailed analysis of the normalized determinant condition in the Falcon setting:
+https://www.linkedin.com/pulse/anthropics-lattice-results-under-scrutiny-does-falcon-raymond-chang-elgtc/
+I would be interested in extending this investigation to non-cyclotomic rings.
+Of course, falling outside the scope of the present theorem does not itself establish resistance to future generalizations.
+Thank you for raising this important direction.
+Best regards,
+Raymond Chang
+Codebat Technologies Inc.
+Loganaden Velvindron <loga...@gmail.com> 於 2026年12月3日週四 上午2:34寫道：
+
+Reply all
+Reply to author
+Forward
+
+0 new messages
+
+Search
+Clear search
+Close search
+Google apps
+Main menu

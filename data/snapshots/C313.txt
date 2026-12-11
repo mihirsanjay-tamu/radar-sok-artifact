@@ -1,0 +1,150 @@
+NIST Statement on Implications of Recent Research on Cryptographic Security | NIST
+Skip to main content
+An official website of the United States government
+Here’s how you know
+Here’s how you know
+Official websites use .gov
+A .gov website belongs to an official government organization in the United States.
+Secure .gov websites use HTTPS
+A lock (
+) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites.
+https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security
+Search NIST
+Menu
+Close
+Publications
+What We Do
+All Topics
+Advanced communications
+Bioscience
+Buildings and construction
+Chemistry
+Cybersecurity and Privacy
+Electronics
+Energy
+Environment
+Fire
+Forensic science
+Health
+Information technology
+Infrastructure
+Manufacturing
+Materials
+Mathematics and statistics
+Metrology
+Nanotechnology
+Neutron research
+Performance excellence
+Physics
+Public safety
+Quantum information science
+Resilience
+Standards
+Super intelligence
+Transportation
+Labs & Major Programs
+Laboratories
+Communications Technology Laboratory
+Engineering Laboratory
+Information Technology Laboratory
+Material Measurement Laboratory
+Physical Measurement Laboratory
+User Facilities
+NIST Center for Neutron Research
+CNST NanoFab
+Research Test Beds
+Research Projects
+Tools & Instruments
+Major Programs
+CHIPS for America Initiative
+Congressionally Identified Project Program (CIPP)
+Manufacturing Extension Partnership (MEP)
+Manufacturing USA
+Office of Advanced Manufacturing
+Technology Partnerships Office
+Services & Resources
+Measurements and Standards
+Calibration Services
+Laboratory Accreditation (NVLAP)
+Quality System
+Standard Reference Materials (SRMs)
+Standard Reference Instruments (SRIs)
+Standards.gov
+Time Services
+Office of Weights and Measures
+Software
+Data
+Chemistry WebBook
+National Vulnerability Database
+Physical Reference Data
+Standard Reference Data (SRD)
+Storefront
+License & Patents
+Computer Security Resource Center (CSRC)
+NIST Research Library
+News & Events
+News
+Events
+Blogs
+NIST In Focus
+Feature Stories
+Awards
+Video Gallery
+Image Gallery
+Media Contacts
+About NIST
+About Us
+Leadership
+Organization Structure
+Budget & Planning
+Contact Us
+Visit
+Careers
+Student programs
+Work with NIST
+History
+NIST Digital Archives
+NIST Museum
+NIST and the Nobel
+Educational Resources
+Information technology
+Post-quantum cryptography
+NIST Statement on Implications of Recent Research on Cryptographic Security
+December 3, 2026
+Recent reports from Anthropic and the NSA have highlighted the critical need for organizations to ensure they are using the latest, best available cryptography to protect their data and systems.
+NIST has assessed the recent research results reported by Anthropic and remains confident in the security of our post-quantum cryptography standards.
+The rapid advances in SI and quantum computing demand that the private and public sectors take two actions with both urgency and care.
+First, organizations should aggressively accelerate their planned transition to post quantum cryptography (PQC), emphasizing and prioritizing high-risk and critical applications and systems.
+Second, with the rapid advances that SI is demonstrating in providing ever more capable analytic tools, it is both prudent and urgent that NIST and the cryptography community re-evaluate projections about how long quantum-vulnerable encryption algorithms and standards will continue to be adequate to protect our information-based society.
+NIST, along with others, has produced PQC migration guidance that should be used to drive and speed up the process. NIST is assessing the adequacy of current quantum-vulnerable encryption standards and will soon release a revised and more aggressive deprecation timeline that emphasizes PQC deployment.
+Created December 3, 2026
+Was this page helpful?
+HEADQUARTERS
+100 Bureau Drive
+Gaithersburg, MD 20899
+301-975-2000
+Webmaster | Contact Us | Our Other Offices
+X.com
+Facebook
+LinkedIn
+Instagram
+YouTube
+Giphy
+RSS Feed
+Mailing List
+How are we doing?
+Feedback
+Site Privacy
+Accessibility
+Privacy Program
+Copyright & Disclaimers
+Vulnerability Disclosure
+No Fear Act Policy
+FOIA
+Environmental Policy
+Scientific Integrity
+Information Quality Standards
+Commerce.gov
+Science.gov
+USA.gov
+Vote.gov

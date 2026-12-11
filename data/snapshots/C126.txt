@@ -1,0 +1,165 @@
+SOURCE: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4615285/nsa-announces-post-quantum-cryptography-measures-to-safeguard-national-security/
+RETRIEVED: 2026-12-09 by hunter-gov
+NOTE: Retrieved from the Wayback Machine copy of this URL because the live host refuses automated requests.
+---
+
+ NSA Announces Post-Quantum Cryptography Measures to Safeguard National Security Systems Against Quantum Computing Threats > National Security Agency/Central Security Service > Press Release View
+ An official website of the United States government 
+Here's how you know 
+ Official websites use .gov 
+A .gov website belongs to an official government organization in the United States.
+Secure .gov websites use HTTPS
+ A lock () or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites.
+Skip to main content (Press Enter).
+ Toggle navigation
+ National Security Agency/Central Security Service
+ NSA/CSS
+ Search
+ Search NSA: 
+ Search
+ Search NSA: 
+ Search
+ About
+ Leadership
+ Mission & Combat Support
+ Cybersecurity
+ Cybersecurity Advisories
+ Post-Quantum Cryptography Resource Hub
+ Zero Trust Implementation Guidelines
+ Signals Intelligence
+ Central Security Service
+ Locations
+ Research
+ Cybersecurity Collaboration Center
+ Collaborative Partnerships
+ DIB Cybersecurity Services
+ Standards and Certifications
+ Super Intelligence Security Center
+ Press Room
+ Press Releases & Statements
+ News & Highlights
+ Podcast
+ Declassification & Transparency Initiatives
+ Telework and Mobile Security Guidance
+ DoD Microelectronics Guidance
+ Research Publications
+ Careers
+ History
+ National Cryptologic Museum
+ Cryptologic History
+ National Cryptologic Memorial
+ HomePress RoomPress Releases & StatementsPress Release View
+ PHOTO INFORMATION
+ Download
+ Details
+ Share
+NSA Post-Quantum Cryptography Resources Hub Graphic
+NSA Post-Quantum Cryptography Resources Hub Graphic
+ Press Release | Oct. 1, 2026
+NSA Announces Post-Quantum Cryptography Measures to Safeguard National Security Systems Against Quantum Computing Threats
+FORT MEADE, Md. — The National Security Agency (NSA) today announced new initiatives to safeguard National Security Systems (NSS) from the emerging threats posed by quantum computing. In line with Executive Order 14412, “Securing the Nation Against Advanced Cryptographic Attacks,” NSA continues to enhance the cybersecurity posture of the Department of War (DOW) and the Defense Industrial Base (DIB) to defend against advanced threats. Central to these efforts is the development of post-quantum cryptography resources to guide a large-scale transition to quantum-resistant algorithms.
+As mandated by the Committee on National Security Systems Policy 15, starting in 2027, all new commercial NSS must be capable of supporting quantum-resistant algorithms. Legacy systems that cannot support quantum-resilient algorithms are to be phased out by 2030.
+“NSA is at the forefront of the quantum-resistant algorithm transition,” said Morgan Stern, Effort Lead for Quantum Resistance at NSA. “We are working closely with academia and industry to develop standards and guidelines, educate stakeholders across the national security enterprise, and integrate advanced algorithms to strengthen our digital defenses.”
+Adversaries are already employing “harvest now, decrypt later” strategies, anticipating future quantum decryption capabilities. Moreover, current architectures must be protected from the “trust now, exploit later” threats posed by quantum computers. By adopting quantum-resistant algorithms, organizations can:
+Protect Sensitive Data: Ensure that encrypted data remains secure, even if intercepted today.
+Secure Authentication: Maintain the integrity of authentication systems, preventing unauthorized access and safeguarding user identities.
+Safeguard Critical Systems: Protect systems that support national security personnel and operations.
+“The quantum threat is an existential threat to the digital ecosystem, but we have the tools today to combat it,” said Stern. “If the community works together, we can secure our networks. This is a big push in cryptographic practices, but ultimately we are only as strong as our weakest link.”
+NSA continues to develop comprehensive resources to assist DOW, NSS, and DIB stakeholders with the transition. NSA’s official channels will keep stakeholders informed as new resources become available. Current cybersecurity resources include:
+Cybersecurity Collaboration Center DIB Services: Tools and support for the defense industrial base, including attack surface management, protective DNS, and access to DIB-specific NSA threat intelligence.
+Zero Trust Implementation Guidelines: Consumable, interactive access to Zero Trust cybersecurity resources for users at all enterprise levels.
+NSA Media Relations
+MediaRelations@nsa.gov
+443-634-0721
+About the National Security Agency
+The National Security Agency leads the U.S. Government in cryptology that encompasses both foreign signals intelligence (SIGINT) insights and cybersecurity products and services and provides the Nation decision advantage in competition, crisis, and conflict.
+###
+ SHARE
+ PRINT
+Related Links
+ Post-Quantum Cryptography Resource Hub
+ DIB Cybersecurity Services
+ Zero Trust Implementation Guidelines
+Post-Quantum Cryptography
+PQC
+post-quantum
+NSA.GOV
+About
+Leadership
+Cybersecurity Collaboration
+ Center 
+National Cryptologic Museum 
+Contact NSA 
+Accessibility
+ABA Notice
+Site Policies
+CULTURE
+Operating Authorities
+Civil Liberties, Privacy, Transparency Office
+Compliance
+General Counsel 
+NSA Inspector General
+HELPFUL LINKS
+NSA Freedom of Information Act
+Privacy Act Requests
+Request a Speaker
+Prepublication Review
+Media Inquiry
+Frequently Asked Questions
+Scams & Safety
+Reasonable Accommodations Process
+Personal Assistance Services
+Office of Discrimination Complaints
+FY2024 Strategic Plan for the Recruitment, Hiring, Advancement, and Retention of Persons With Disabilities
+RESOURCES
+Classified Materiel Conversion
+Commercial Solutions for Classified Program (CSfC)​
+Cryptographic Support Services 
+Media Destruction Guidance 
+NSA Open Source 
+Zero Trust Implementation Guidelines
+RELATED LINKS
+DNI.gov
+War.gov
+IC on the Record
+Intelligence.gov
+Privacy & Security Links Disclaimer Section 508 Web Policy Plain Writing Act DOW IG No FEAR Act Imagery Use FOIA Open GOV Strategic Plan USA.gov Small Business Act Site Map 
+NSA.GOV
+About
+Leadership
+Cybersecurity Collaboration Center
+National Cryptologic Museum
+Contact NSA
+Accessibility
+ABA Notice
+Site Policies
+CULTURE
+Operating Authorities
+Civil Liberties & Privacy
+General Counsel
+NSA Inspector General
+HELPFUL LINKS
+NSA Freedom of Information Act
+Frequently Asked Questions
+Privacy Act Requests
+Request a Speaker
+Prepublication Review
+Media Inquiry
+Reasonable Accommodations Process
+Scams & Safety
+Personal Assistance Services
+RESOURCES
+Commercial Solutions for Classified Material (CSFC)
+Media Destruction Guidance
+Classified Materiel Conversion
+Cross Domain Services
+NSA Open Source
+NSA Exhibit Roadshow
+Zero Trust Implementation Guidelines
+RELATED LINKS
+DNI.gov
+Defense.gov
+IC on the Record
+Intelligence.gov
+ Hosted by WEB.mil
+

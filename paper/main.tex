@@ -1,0 +1,101 @@
+%% Commands for TeXCount
+%TC:macro \cite [option:text,text]
+%TC:macro \citep [option:text,text]
+%TC:macro \citet [option:text,text]
+%TC:envir table 0 1
+%TC:envir table* 0 1
+%TC:envir tabular [ignore] word
+%TC:envir displaymath 0 word
+%TC:envir math 0 word
+%TC:envir comment 0 0
+%%
+%% The tagged file should start with the metadata commands.
+\DocumentMetadata{
+ pdfversion=2.0,pdfstandard=ua-2,
+ testphase=latest,
+ tagging=on,
+ tagging-setup={math/setup=mathml-SE},
+ lang = en
+ }
+%% Based on sigconf.tex, acmart v2.22 (2026-11-24). Renamed as its license requires.
+%% The CFP requires double-column sigconf, so "manuscript" mode is not used.
+\documentclass[sigconf,anonymous,review]{acmart}
+
+\AtBeginDocument{%
+  \providecommand\BibTeX{{%
+    Bib\TeX}}}
+
+%% Rights block: required. DOI and ISBN stay as template placeholders until acceptance.
+\setcopyright{acmlicensed}
+\copyrightyear{2027}
+\acmYear{2027}
+\acmDOI{XXXXXXX.XXXXXXX}
+\acmConference[ASIACCS '27]{22nd ACM ASIA Conference on Computer and
+  Communications Security}{July 12--16, 2027}{Macau}
+\acmISBN{978-1-4503-XXXX-X/2018/06}
+
+%% TODO: set to the HotCRP submission number.
+%%\acmSubmissionID{}
+
+\begin{document}
+
+\title{SoK: AI and the Race to Post-Quantum Cryptography}
+
+%% Double-blind: never put real names here before acceptance.
+\author{Anonymous Author(s)}
+\affiliation{%
+  \institution{Anonymous Institution}
+  \city{Anonymous City}
+  \country{Anonymous Country}}
+
+\begin{abstract}
+AI systems are now finding weaknesses in cryptography, the mathematics that keeps online communication private. Reports describe attacks on a proposed digital signature scheme and on a deliberately shortened version of the AES cipher. Another result concerns the lattice problems behind the new post-quantum standards, which are built to resist future quantum computers. Most recently, two AI companies announced a further finding. Neither named the affected cryptosystem. Governments, security vendors, cloud providers and other companies responded within days.
+
+This paper asks what was found, how serious it is, who responded, and what actually changed. To answer, we built RADAR, a framework for judging AI-found attacks on cryptography and the responses to them. It rates each finding with four plain questions. Is there a real-world target? What kind of attacker is needed? How far is the result from practice? How well has it been checked? It then labels each response as new, accelerated, restated or undetermined, by comparing it with the same organization's earlier public position.
+
+We applied RADAR to a broad range of government and company responses. Most restated or sped up existing migration plans. Few were new, and every new action came from a company. On current evidence the lattice results do not threaten the standards in use today, though no independent human check had been reported at the time of writing. Outsiders cannot yet rate the latest finding on most of the four questions. We used public sources only and make no claim that any finding caused any response.
+\end{abstract}
+
+%% CCS concepts generated at https://dl.acm.org/ccs
+\begin{CCSXML}
+<ccs2012>
+   <concept>
+       <concept_id>10002978.10002979.10002981</concept_id>
+       <concept_desc>Security and privacy~Public key (asymmetric) techniques</concept_desc>
+       <concept_significance>500</concept_significance>
+       </concept>
+   <concept>
+       <concept_id>10002978.10003029.10003032</concept_id>
+       <concept_desc>Security and privacy~Social aspects of security and privacy</concept_desc>
+       <concept_significance>500</concept_significance>
+       </concept>
+ </ccs2012>
+\end{CCSXML}
+
+\ccsdesc[500]{Security and privacy~Public key (asymmetric) techniques}
+\ccsdesc[500]{Security and privacy~Social aspects of security and privacy}
+
+\keywords{post-quantum cryptography, AI-assisted cryptanalysis, lattice cryptography, vulnerability disclosure, ML-KEM, systematization of knowledge}
+
+\maketitle
+
+\input{sections/01-introduction}
+\input{sections/02-background}
+\input{sections/03-findings}
+\input{sections/04-responses}
+\input{sections/05-framework}
+\input{sections/06-open-problems}
+\input{sections/07-related-work}
+\input{sections/08-conclusion}
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+
+\appendix
+
+\section{Open Science}
+The source ledger with verbatim short quotes, the labelled response table, and the scripts that regenerate every number in this paper are available at an anonymous repository: \url{https://anonymous.4open.science/r/RADAR-SoK}. The ledger lists, for each source, its date, publisher and the quoted text on which we rely. The repository will remain available through the review period.
+
+\input{sections/09-appendix}
+
+\end{document}

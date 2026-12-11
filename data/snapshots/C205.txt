@@ -1,0 +1,144 @@
+URL: https://teslanorth.com/2026/12/02/spacex-quantum-encryption-joint-statement/
+
+Why SpaceX Was Missing From a Big Tech Encryption Statement | TeslaNorth.com
+Skip to content
+ teslanorth 
+ Auto
+ Get the newsletter
+ Latest News
+Tesla
+ Model S
+ Model 3
+ Model X
+ Model Y
+ Cybertruck
+ Roadster
+ Semi
+Buying Guides
+ Starlink Referral Link: Get $200 in Canada or $150 in the U.S.
+ Which Tesla Should You Buy?
+ Tesla Model 3 Buying Guide: Prices, Trims and Which One to Buy
+ Tesla Model Y Buying Guide: Prices, Seats and the Best Trim
+ Tesla Model 3 vs. Model Y: Which Should You Buy?
+ Tesla Roadster Guide: Price, Specs and Release Date Status
+ Tesla Cybertruck Buying Guide: Prices, Trims and Ownership Costs
+Software Updates
+Deals
+ Accessory Coupons
+Other EVs
+ Acura
+ Audi
+ BMW
+ BYD
+ Ferrari
+ Ford
+ GM
+ Honda
+ Hyundai
+ KIA
+ Lexus
+ Lucid Group
+ Maserati
+ Mazda
+ Mercedes-Benz
+ Mitsubishi
+ NIO
+ Nissan
+ Polestar
+ Porsche
+ Rolls-Royce
+ Rivian
+ Stellantis
+ Subaru
+ Toyota
+ Volkswagen
+ Volvo
+ Waymo
+ SpaceX December 2, 2026Dec 2, 2026
+ Comment
+ Why SpaceX Was Missing From a Big Tech Encryption Statement
+ Elon Musk says he missed the request to add SpaceX to a joint statement backing a faster shift to quantum-resistant encryption.
+ Sarah Lee-Jones
+ 4 days ago
+ See More Tesla North on Google
+ File image: SpaceX webcast 
+SpaceX appeared in an earlier version of a Big Tech statement backing a faster move to quantum-resistant encryption on December 2, but wasn’t listed in the version Cloudflare subsequently published. Elon Musk says he missed the request to include the company. “I’ve been meeting triage all day and missed the request to include SpaceX,” he wrote on X after a user asked why the name had disappeared.
+The version quoted by Cloudflare CEO Matthew Prince named nine companies, including SpaceX, and was marked on X as having a newer version. Cloudflare’s subsequent post listed eight. The earlier listing doesn’t establish that SpaceX had agreed to sign.
+Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle signed the joint statement shared by Cloudflare. It backs U.S. guidance to speed up adoption of encryption standards designed to withstand future quantum computers. In a separate post, Musk urged people to update older protections, writing, “Very important to upgrade your cryptography.” Neither of his posts announced a change to Starlink, Grok or any other SpaceX product.
+The companies were responding to two U.S. government messages published the same day. The NSA called for an immediate acceleration by the owners, operators and vendors of U.S. national security systems. A broader statement from U.S. agencies said recent AI advances did not present an immediate and widespread threat to the cryptography they assessed. The two statements aren’t at odds: moving quickly to protect critical systems isn’t the same as saying the internet’s encryption has broken overnight.
+What’s driving the urgency? Companies and governments have been planning this transition for years, but recent AI-assisted mathematics has renewed attention on how long some protections can be relied on. Cloudflare said on December 1 that the latest published research did not break the post-quantum standards people are being urged to adopt. Canada already has its own federal migration roadmap, with targets of 2031 for priority systems and 2035 for the remaining systems it covers.
+The open question for SpaceX is whether it will sign a later statement or say anything about its own timeline. Musk’s reply explains why he says the company wasn’t included this time, not what protections SpaceX uses today or what it plans to change.
+Grab a perk, support independent news
+Try FSD free for a month$150 off StarlinkShop AmazonBuy us a coffee
+Affiliate links. We earn a small commission at no cost to you.
+ Share this story 
+cybersecurityspacex
+ What do you think?
+ Be the first to comment
+ Comment
+ Tesla news, every morning.
+ Software updates, deliveries, FSD rollouts. Five minutes. Free.
+ Subscribe
+Up next in SpaceX
+Arizona County Pushes Back on Bid to Delay SpaceX Data Center Hearing
+SpaceX Pays Louisiana Parish $20 Million Ahead of Starbase Build
+SpaceX Rival Warns Europe Could Become ‘Irrelevant’ After Falcon 9
+ Subscribe
+
+ Notify of 
+ new follow-up comments
+
+ new replies to my comments
+
+ Label
+
+ {}
+
+ [+]
+
+ Name*
+
+ Email*
+
+ Website
+
+ Label
+
+ {}
+
+ [+]
+
+ Name*
+
+ Email*
+
+ Website
+
+ 0 Comments 
+ Oldest
+
+ Newest
+
+ Most Voted
+
+ Most read
+ Tesla Wants to Put Your Phone or Laptop on Its Car Screen
+ SpaceX Eyes 4.3 GW of Bloom Fuel Cells for Its Texas AI Campus
+ U.S. Rejects Tesla Recall Petition Over Sudden Acceleration
+ SpaceX Wants to Rent More AI Chips to Run Grok, Musk Says
+ Why SpaceX Pays Some Tradespeople More Than New Engineers
+ teslanorth Tesla News, Electric Vehicles, Elon Musk, SpaceX and More
+ © 2026 TeslaNorth.com
+ About
+Contact Us
+Privacy
+ Free newsletter
+ Get Tesla news every morning
+ Software updates, deliveries and FSD rollouts. Five minutes, free.
+ Subscribe
+00
+Would love your thoughts, please comment.x
+()
+x
+| Reply
+Insert

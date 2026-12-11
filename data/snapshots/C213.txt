@@ -1,0 +1,137 @@
+URL: https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults
+
+ December 2026 - Issuing CA Defaults and Cryptographic Updates | Public Key Infrastructure | Google for Developers
+ Skip to main content
+ Public Key Infrastructure
+ Overview
+ Services
+ FAQ
+ Testing
+ Updates
+ /
+ English
+ Deutsch
+ Español
+ Français
+ Indonesia
+ Português – Brasil
+ Русский
+ 中文 – 简体
+ 日本語
+ 한국어
+ Sign in
+ Public Key Infrastructure
+ Overview
+ Services
+ FAQ
+ Testing
+ Updates
+ Home
+ Products
+ Public Key Infrastructure
+ December 2026 - Issuing CA Defaults and Cryptographic Updates
+ Stay organized with collections
+ Save and categorize content based on your preferences.
+Date: December 3, 2026 (Updated: December 7, 2026)
+In response to evolving cryptographic guidance, Google Trust Services (GTS) is
+updating its issuing Certificate Authority (CA) defaults and cryptographic
+roadmap.
+In summary:
+GTS is accelerating work on Merkle Tree Certificates (MTCs) and plans to
+make an MTC test endpoint available in January 2027 with production
+endpoints following soon after.
+GTS may temporarily stop ECDSA issuance prior to deploying new ECDSA
+intermediates using NIST P-384 or higher keys. GTS will revoke all P-256
+intermediates on or before March 15, 2027.
+No changes to RSA issuing CAs or RSA issuance are planned near-term.
+Merkle Tree Certificates and post-quantum readiness
+GTS is accelerating engineering work on
+Merkle Tree Certificates (MTCs)
+to bring Post-Quantum Cryptography (PQC), such as ML-DSA, to TLS certificates
+without adding large signature overhead to TLS handshakes.
+We plan to make an MTC test endpoint available in January 2027 so subscribers
+and Automated Certificate Management Environment (ACME) client maintainers can
+begin testing integrations ahead of general availability.
+To prepare for MTCs, we recommend that ACME clients and subscribers take the
+following steps:
+Prepare for post-quantum signature algorithms such as ML-DSA for both
+subscriber keys and
+ACME account keys.
+Plan for both standalone and landmark-relative MTC deployment models, as
+described in the
+MTC FAQ.
+Keep ACME clients up to date and avoid pinning specific root or
+intermediate certificates.
+ECDSA issuing CAs and keys
+GTS's ECDSA root CAs (GTS Root R3 and GTS Root R4) use NIST P-384 keys,
+while GTS's current ECDSA issuing intermediates use NIST P-256 keys. For
+subscriber certificates, GTS currently supports NIST P-256 and NIST P-384 ECDSA
+keys.
+GTS may temporarily stop ECDSA issuance before new ECDSA intermediates with
+NIST P-384 or higher keys have been deployed.
+Clients and relying parties connecting to services that use GTS certificates
+should accept both RSA and ECDSA certificate chains and shouldn't pin
+intermediate certificates. For trust store and CA certificate details, see
+Connecting to Google services
+and the GTS repository. Subscribers who plan to
+use ECDSA once the new intermediates are deployed should verify that their
+servers, clients, and ACME automation support NIST P-384 and P-521 chains and
+keys.
+RSA issuing CAs and keys
+GTS's RSA root CAs (GTS Root R1 and GTS Root R2) use 4096-bit keys, and
+GTS's current RSA issuing intermediates use 2048-bit keys. For subscriber
+certificates, GTS supports 2048-bit, 3072-bit, and 4096-bit RSA keys.
+No changes to RSA issuing CAs or RSA issuance are planned immediately.
+Subscribers using RSA who prefer larger end-entity keys can already request
+3072-bit or 4096-bit keys.
+Next steps
+We'll provide further updates as details develop, including instructions for
+the January 2027 MTC test endpoint and deployment timelines for the new ECDSA
+intermediates. Check the
+Updates page or subscribe to the
+RSS feed for future announcements.
+ Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License, and code samples are licensed under the Apache 2.0 License. For details, see the Google Developers Site Policies. Java is a registered trademark of Oracle and/or its affiliates.
+ Last updated 2026-12-08 UTC.
+ [[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-12-08 UTC."],[],[]]
+ Engage
+ Google AI Forum
+ Google Developer Program
+ Google Developer Groups
+ Google Developer Experts
+ Accelerators
+ Google Cloud & NVIDIA
+ Connect
+ Blog
+ Bluesky
+ Instagram
+ LinkedIn
+ X (Twitter)
+ YouTube
+ Build
+ Android
+ Chrome
+ Firebase
+ Google AI Studio
+ Google Antigravity
+ Google Cloud
+ Google Play
+ View all
+ Android
+ Chrome
+ Firebase
+ Google Cloud Platform
+ Google AI
+ All products
+ Terms
+ Privacy
+ Manage cookies
+ English
+ Deutsch
+ Español
+ Français
+ Indonesia
+ Português – Brasil
+ Русский
+ 中文 – 简体
+ 日本語
+ 한국어

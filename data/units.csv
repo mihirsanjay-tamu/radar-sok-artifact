@@ -1,0 +1,34 @@
+unit_id,actor,action,response_refs,baseline_hint_refs
+G01,NSA,Immediately accelerate the PQC transition for national security systems,C005,C124;C126
+G02,NSA,"CNSA 2.0 required in acquisitions, firmware and roots of trust; crypto agility; plans for fielded equipment",C005,C124;C125;C126
+G03,NSA,Inventory where cryptography is used (advisory action 1),C006,C124
+G04,NSA,Move TLS services to TLS 1.3 with approved profiles (advisory action 2),C006,
+G05,NSA,Stand up PQC certificate authorities and roots of trust; reissue certificates; re-sign code (advisory actions 3-4),C006,C124
+G06,NSA,Update software and firmware to enable PQC; no non-PQC defaults (advisory action 5),C006,C124
+G07,NSA,Triage non-upgradable systems; add live detection of weak cryptography (advisory action 6),C006,
+G08,ONCD/NSA/CISA,Accelerate the transition effort and industry engagement,C004,C120
+G09,NIST,"Announce a revised, more aggressive deprecation timeline for quantum-vulnerable cryptography",C101,C127
+G10,UK NCSC,Keep migrating on the existing timeline,C102,C135
+G11,Germany BSI,Migrate promptly; timelines may have to be shortened,C103,C137
+G12,Australia ASD,"Continue and, where possible, accelerate the transition",C104,C139
+G13,Canada,"2031 and 2035 migration dates, including organizations",C105,C138
+G14,Singapore CSA,"2031 and 2035 timelines, finish early where feasible",C106,C140
+G15,France ANSSI,End-2030 migration for sensitive systems,C107,
+G16,New York DFS,Review the NSA advisory and update risk assessments,C108,
+I01,Cloudflare,Full post-quantum security target moved from 2029 to 2027,C207,C241;C242
+I02,Cloudflare,First Merkle Tree Certificates in Q1 2027,C207,C241;C243
+I03,Anthropic and OpenAI,Bring migration of own systems forward to the first half of 2027,C206;C327,
+I04,Anthropic,Usage policy prohibits developing new or improved attacks on widely used cryptography,C220,C253
+I05,Google,2029 full post-quantum target,C203;C214,C244
+I06,Google Chrome,Distrust certificate authorities using ECDSA P-256 keys from 15 March 2027,C211;C212,
+I07,Google Chrome,"Merkle Tree Certificates, very early 2027",C211,C246
+I08,Google Trust Services,Merkle Tree Certificates timeline,C213,C245
+I09,Google Trust Services,Revoke P-256 intermediates,C213,
+I10,Microsoft,"Remove trust in P-256 roots: Windows 23 Feb 2027, Edge 15 Mar 2027",C217;C218,C252;C247
+I11,Microsoft,"Merkle Tree Certificates in Edge, early 2027",C217,C247
+I12,Mozilla,Prefer P-384 and evaluate exiting P-256,C215,C248
+I13,Mozilla,Faster post-quantum rollout,C215,
+I14,Let's Encrypt,"Merkle Tree Certificates, early 2027",C216,C249;C250
+I15,AWS,"Finish endpoint post-quantum migration, accelerating",C209,C210;C251
+I16,Meta,WhatsApp post-quantum rollout,C223,C254
+I17,OpenAI,Stronger safeguards on models against cryptanalysis,C206;C327,

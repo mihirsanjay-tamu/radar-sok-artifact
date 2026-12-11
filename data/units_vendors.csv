@@ -1,0 +1,16 @@
+unit_id,actor,action,response_refs,baseline_hint_refs
+V01,Palo Alto Networks,Keep adopting ML-KEM with hybrid; add CryptoAnalyze to its cryptographic inventory offering,C601,C602
+V02,Cisco,Cryptographic inventory and crypto agility; NIST and CNSA 2.0 aligned portfolio; network guidance,C605;C606,C609
+V03,Zscaler,Keep migrating; hybrid key exchange by default in Quantum Shield,C608,C611
+V04,CrowdStrike,PQC readiness dashboard and cryptographic bill of materials in Falcon for IT,C612,
+V05,Descope,X25519MLKEM768 on APIs and opt-in ML-DSA-44 tokens,C614,
+V06,Sysdig,"Hybrid key-exchange coverage as a metric, with posture and runtime detections",C615,
+V07,Sectigo,Quantum Ready general availability in Q1 2027; experimental private ML-DSA certificates; response to Chrome P-256 distrust,C618,C619
+V08,GlobalSign,ML-DSA on Atlas for private PKI; preparation for Merkle Tree Certificates,C622,
+V09,Check Point,ML-KEM-1024 in VPN and management traffic with a six-step plan; PQ readiness scanning,C625;C627,
+V10,Visa,Migrate remaining asymmetric cryptography to quantum-resistant alternatives; phased TLS 1.3,C632,
+V11,Fortinet,Pilot post-quantum IPsec and a 90-day readiness plan,C635;C636,C640
+V12,Thales,"Luna HSMs, PQC discovery service and high speed encryptors",C638,C641
+V13,Fastly,ML-KEM client-to-edge and edge-to-origin,C637,C639
+V14,Broadcom (VMware),VCF post-quantum roadmap planned against EO 14412 dates,C644,C645
+V15,Zoom,Post-quantum end-to-end encryption with ML-KEM and ECDH or X25519,C646,C649

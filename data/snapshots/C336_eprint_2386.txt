@@ -1,0 +1,79 @@
+
+Provable Subexponential Algorithms for NIST Third-Round Lattice Families
+What a lovely hat
+Is it made out of 
+tin foil
+?
+Cryptology ePrint Archive
+                  Papers
+Updates from the last:
+7 days
+31 days
+6 months
+365 days
+Listing by year
+All papers
+Compact view
+Subscribe
+How to cite
+Harvesting metadata
+                  Submissions
+Submit a paper
+Revise or withdraw a paper
+Acceptance and publishing conditions
+                  About
+Goals and history
+News
+Statistics
+Contact
+                    Search
+Advanced search
+Paper 2026/2386
+Provable Subexponential Algorithms for NIST Third-Round Lattice Families
+Yiming Gao
+, University of Science and Technology of China
+Xuyuan Han
+, University of Science and Technology of China
+Honggang Hu
+, University of Science and Technology of China
+Abstract
+We give provable classical subexponential algorithms for secret recovery in growing parameter families associated with NIST third-round lattice candidates. For the Kyber/ML-KEM, FrodoKEM, SABER, NTRU LPRime, and Dilithium/ML-DSA families studied here, polynomial moduli and polylogarithmic coefficient scales yield recovery of the short secret component in expected time and space $2^{(1/2+o(1))n/\ln\ln n}$. 
+For noisy or rounded linear relations, we exploit an exact gap in the squared Euclidean norm of a comparison vector defined by each coordinate guess. One Gaussian list suffices to identify every secret coordinate by binary search, without enumerating the others. We establish the required sampling guarantees through new geometric bounds for structured public operators over prime and power of two moduli. The construction builds on the Wagner-style Gaussian sampling framework of Ducas, Engelberts, and Loyer (CRYPTO 2025) and the low-error decision-LWE algorithm of Han, Gao, and Hu (2026).
+For quotient relations of NTRU type, we develop an affine slice search: fixing coordinates restricts candidate pairs to slices of the public lattice, and their estimated Gaussian masses guide the choice of each next coordinate. In the stated modulus window, Falcon's key generation quality condition supplies the required mass bound. The algorithm then recovers an equivalent signing key with high probability in time and space $2^{O(n/\ln\ln n)}$. The same search recovers the short key core for cyclic NTRU-HPS/HRSS.
+Together, these results give subexponential algorithms for problem families associated with all seven NIST third-round lattice candidates. Despite the subexponential complexity, our results do not establish a reduction in the concrete security of the currently specified parameter sets.
+Metadata
+        Available format(s)
+PDF
+Category
+Attacks and cryptanalysis
+Publication info
+Preprint. 
+Contact author(s)
+        qw1234567
+ @ 
+mail ustc edu cn
+hanxuyuan
+ @ 
+mail ustc edu cn
+hghu2005
+ @ 
+ustc edu cn
+History
+2026-10-08: revised
+2026-10-06: received
+See all versions
+Short URL
+https://ia.cr/2026/2386
+License
+CC BY
+BibTeX
+Copy to clipboard
+@misc{cryptoeprint:2026/2386,
+      author = {Yiming Gao and Xuyuan Han and Honggang Hu},
+      title = {Provable Subexponential Algorithms for {NIST} Third-Round Lattice Families},
+      howpublished = {Cryptology {ePrint} Archive, Paper 2026/2386},
+      year = {2026},
+      url = {https://eprint.iacr.org/2026/2386}
+}
+    Note: In order to protect the privacy of readers, eprint.iacr.org
+    does not use cookies or embedded third party content.

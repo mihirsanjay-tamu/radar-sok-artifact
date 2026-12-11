@@ -1,0 +1,369 @@
+[[C404]]
+META
+citation_title = Worst-Case to Average-Case Reductions for Module Lattices
+citation_author = Adeline Langlois
+citation_author = Damien Stehle
+citation_journal_title = Cryptology ePrint Archive
+citation_publication_date = 2012
+citation_pdf_url = https://eprint.iacr.org/2012/090.pdf
+TEXT
+
+ Worst-Case to Average-Case Reductions for Module Lattices 
+ Cryptology ePrint Archive 
+ Papers
+ Updates from the last: 
+ 7 days 
+ 31 days 
+ 6 months 
+ 365 days 
+ Listing by year 
+ All papers 
+ Compact view 
+ Subscribe 
+ How to cite 
+ Harvesting metadata 
+ Submissions
+ Submit a paper 
+ Revise or withdraw a paper 
+ Acceptance and publishing conditions 
+ About
+ Goals and history 
+ News 
+ Statistics 
+ Contact 
+ Search
+ Advanced search 
+ Paper 2012/090
+ Worst-Case to Average-Case Reductions for Module Lattices 
+ Adeline Langlois and Damien Stehle
+ Abstract
+ Most lattice-based cryptographic schemes are built upon the
+assumed hardness of the Short Integer Solution (SIS) and Learning With
+Errors (LWE) problems. Their efficiencies can be drastically improved
+by switching the hardness assumptions to the more compact Ring-SIS and
+Ring-LWE problems. However, this change of hardness assumptions comes
+along with a possible security weakening: SIS and LWE are known to be
+at least as hard as standard (worst-case) problems on euclidean
+lattices, whereas Ring-SIS and Ring-LWE are only known to be as hard
+as their restrictions to special classes of ideal lattices,
+corresponding to ideals of some polynomial rings. In this work, we
+define the Module-SIS and Module-LWE problems, which bridge SIS with
+Ring-SIS, and LWE with Ring-LWE, respectively. We prove that these
+average-case problems are at least as hard as standard lattice
+problems restricted to module lattices (which themselves generalize
+arbitrary and ideal lattices). As these new problems enlarge the
+toolbox of the lattice-based cryptographer, they could prove useful
+for designing new schemes. Importantly, the worst-case to average-case
+reductions for the module problems are (qualitatively) sharp, in the
+sense that there exist converse reductions. This property is not known
+to hold in the context of Ring-SIS/Ring-LWE: Ideal lattice problems
+could reveal easy without impacting the hardness of Ring-SIS/Ring-LWE.
+ Metadata
+ Available format(s)
+ PDF 
+ Category
+ Public-key cryptography 
+ Publication info
+ Preprint. 
+ Contact author(s)
+ damien stehle @ ens-lyon fr
+ History
+ 2013-08-15: revised
+ 2012-02-23: received
+ See all versions 
+ Short URL
+ https://ia.cr/2012/090 
+ License
+ CC BY 
+ BibTeX 
+ Copy to clipboard 
+@misc{cryptoeprint:2012/090,
+ author = {Adeline Langlois and Damien Stehle},
+ title = {Worst-Case to Average-Case Reductions for Module Lattices},
+ howpublished = {Cryptology {ePrint} Archive, Paper 2012/090},
+ year = {2012},
+ url = {https://eprint.iacr.org/2012/090}
+}
+ Note: In order to protect the privacy of readers, eprint.iacr.org
+ does not use cookies or embedded third party content.
+ 
+
+
+[[C404b]]
+META
+dc.title = Worst-case to average-case reductions for module lattices
+dc.source = Designs, Codes and Cryptography 2014 75:3
+dc.format = text/html
+dc.publisher = Springer
+dc.date = 2014-02-26
+dc.type = OriginalPaper
+dc.language = En
+dc.copyright = 2014 Springer Science+Business Media New York
+dc.rights = 2014 Springer Science+Business Media New York
+dc.description = Most lattice-based cryptographic schemes are built upon the assumed hardness of the Short Integer Solution (SIS) and Learning With Errors (LWE) problems. Their efficiencies can be drastically improved by switching the hardness assumptions to the more compact Ring-SIS and Ring-LWE problems. However, 
+prism.issn = 1573-7586
+prism.publicationName = Designs, Codes and Cryptography
+prism.publicationDate = 2014-02-26
+prism.volume = 75
+prism.number = 3
+prism.section = OriginalPaper
+prism.startingPage = 565
+prism.endingPage = 599
+prism.copyright = 2014 Springer Science+Business Media New York
+prism.rightsAgent = journalpermissions@springernature.com
+prism.url = https://link.springer.com/article/10.1007/s10623-014-9938-4
+prism.doi = doi:10.1007/s10623-014-9938-4
+citation_pdf_url = https://link.springer.com/content/pdf/10.1007/s10623-014-9938-4.pdf
+citation_fulltext_html_url = https://link.springer.com/article/10.1007/s10623-014-9938-4
+citation_journal_title = Designs, Codes and Cryptography
+citation_journal_abbrev = Des. Codes Cryptogr.
+citation_publisher = Springer US
+citation_issn = 1573-7586
+citation_title = Worst-case to average-case reductions for module lattices
+citation_volume = 75
+citation_issue = 3
+citation_publication_date = 2015/06
+citation_online_date = 2014/02/26
+citation_firstpage = 565
+citation_lastpage = 599
+citation_article_type = Article
+citation_language = en
+dc.identifier = doi:10.1007/s10623-014-9938-4
+citation_doi = 10.1007/s10623-014-9938-4
+citation_springer_api_url = http://api.springer.com/xmldata/jats?q=doi:10.1007/s10623-014-9938-4&api_key=
+dc.creator = Langlois, Adeline
+dc.creator = Stehlé, Damien
+dc.subject = Cryptology
+dc.subject = Coding and Information Theory
+dc.subject = Discrete Mathematics in Computer Science
+citation_author = Langlois, Adeline
+citation_author_institution = ENS de Lyon, France, Laboratoire LIP (U. Lyon, CNRS, ENS de Lyon, INRIA, UCBL),  Lyon Cedex 07, France
+citation_author = Stehlé, Damien
+citation_author_institution = ENS de Lyon, France, Laboratoire LIP (U. Lyon, CNRS, ENS de Lyon, INRIA, UCBL),  Lyon Cedex 07, France
+citation_cover_date = 2015/06/01
+TEXT
+ 
+ Worst-case to average-case reductions for module lattices | Designs, Codes and Cryptography | Springer Nature Link 
+ Skip to main content 
+ Advertisement
+ Log in 
+ Menu 
+ Find a journal
+ Publish with us
+ Track your research
+ Search 
+ Saved research 
+ Cart 
+ Home 
+ Designs, Codes and Cryptography 
+ Article 
+ Worst-case to average-case reductions for module lattices
+ Published: 26 February 2014 
+ Volume 75 , pages 565–599 ( 2015 )
+ Cite this article 
+ Save article 
+ View saved research 
+ Designs, Codes and Cryptography 
+ Aims and scope
+ Submit manuscript
+ Adeline Langlois 1 & 
+ Damien Stehlé 1 
+ 5577 Accesses 
+ 642 Citations 
+ 12 
+ Altmetric
+ Explore all metrics 
+ Abstract
+ Most lattice-based cryptographic schemes are built upon the assumed hardness of the Short Integer Solution (SIS) and Learning With Errors (LWE) problems. Their efficiencies can be drastically improved by switching the hardness assumptions to the more compact Ring-SIS and Ring-LWE problems. However, this change of hardness assumptions comes along with a possible security weakening: SIS and LWE are known to be at least as hard as standard (worst-case) problems on euclidean lattices, whereas Ring-SIS and Ring-LWE are only known to be as hard as their restrictions to special classes of ideal lattices, corresponding to ideals of some polynomial rings. In this work, we define the Module-SIS and Module-LWE problems, which bridge SIS with Ring-SIS, and LWE with Ring-LWE, respectively. We prove that these average-case problems are at least as hard as standard lattice problems restricted to module lattices (which themselves bridge arbitrary and ideal lattices). As these new problems enlarge the toolbox of the lattice-based cryptographer, they could prove useful for designing new schemes. Importantly, the worst-case to average-case reductions for the module problems are (qualitatively) sharp, in the sense that there exist converse reductions. This property is not known to hold in the context of Ring-SIS/Ring-LWE: Ideal lattice problems could reveal easy without impacting the hardness of Ring-SIS/Ring-LWE.
+ This is a preview of subscription content, log in via an institution 
+ to check access.
+ Access this article
+ Log in via an institution 
+ Subscribe and save
+ Springer+ 
+ from $39.99 /Month
+ Receive 10 units per month
+ Download 1 article/chapter for 1 unit
+ Get selected eBooks for 7 units
+ Cancel anytime
+ View plans 
+ Buy Now
+ Buy article PDF USD 39.95 
+ Price excludes VAT (USA)
+ Tax calculation will be finalised during checkout.
+ Instant access to the full article PDF.
+ Institutional subscriptions 
+ Similar content being viewed by others
+ Towards Classical Hardness of Module-LWE: The Linear Rank Case
+ Chapter 
+ © 2020 
+ On Algebraic Embedding for Unstructured Lattices
+ Chapter 
+ © 2024 
+ On the hardness of NTRU problems
+ Article 
+ 02 April 2022 
+ Explore related subjects
+ Discover the latest articles, books and news in related subjects, suggested using machine learning. 
+ Complexity 
+ Associative Rings and Algebras 
+ Order, Lattices, Ordered Algebraic Structures 
+ Algorithmic Complexity 
+ Algorithm Analysis and Problem Complexity 
+ Computational Complexity 
+ Multivariate Cryptography and Algorithmic Approaches 
+ Notes
+ With the exception of the recent result of Micciancio and Peikert [ 26 ] on the hardness of SIS and LWE with small parameters.
+ References
+ Ajtai M.: Generating hard instances of lattice problems (extended abstract). In: Proceedings of STOC, pp. 99–108. ACM, New York (1996).
+ Alperin-Sheriff J., Peikert C.: Circular and KDM security for identity-based encryption. In: Proceedings of PKC. LNCS, vol. 7293, pp. 334–352. Springer, Berlin (2012).
+ Applebaum B., Cash D., Peikert C., Sahai A.: Fast cryptographic primitives and circular-secure encryption based on hard learning problems. In: Proceedings of CRYPTO. LNCS, vol. 5677, pp. 595–618. Springer, Berlin (2009).
+ Blömer J., Seifert J.-P.: On the complexity of computing short linearly independent vectors and short bases in a lattice. In: Proceedings of STOC, pp. 711–720. ACM, New York (1999).
+ Boneh D., Freeman D.M.: Linearly homomorphic signatures over binary fields and new tools for lattice-based signatures. In: Proceedings of PKC. LNCS, vol. 6571, pp. 1–16. Springer, Berlin (2011).
+ Bosma W., Pohst M.: Computations with finitely generated modules over Dedekind rings. In: Proceedings of ISSAC, pp. 151–156 (1991).
+ Brakerski Z., Gentry G., Vaikuntanathan V.: Fully homomorphic encryption without bootstrapping. Electronic Colloquium on Computational Complexity (ECCC), vol. 18, p. 111 (2011).
+ Brakerski Z., Langlois A., Peikert C., Regev O., Stehlé D.: Classical hardness of learning with errors. In: Proceedings of STOC, pp. 575–584. ACM, New York (2013).
+ Cohen H.: Advanced Topics in Computational Number Theory. Springer, Heidelberg (2000).
+ Fieker C., Pohst M.E.: Lattices over number fields. In: Proceedings ANTS-II. LNCS, vol. 1122, pp. 147–157. Springer, Heidelberg (1996).
+ Fieker C., Stehlé D.: Short bases of lattices over number fields. In: Proceedings of ANTS-IX. LNCS, vol. 6197, pp. 157–173. Springer, Heidelberg (2010).
+ Gan Y.H., Ling C., Mow W.H.: Complex lattice reduction algorithm for low-complexity full-diversity MIMO detection. IEEE Trans. Signal Process. 57 , 2701–2710 (2009).
+ Google Scholar 
+ Gentry C., Peikert C., Vaikuntanathan V.: Trapdoors for hard lattices and new cryptographic constructions. In: Proceedings of STOC, pp. 197–206. ACM, New York (2008).
+ Gordon S.D., Katz J., Vaikuntanathan V.: A group signature scheme from lattice assumptions. In: Proceedings of ASIACRYPT. LNCS, vol. 6477, pp. 395–412. Springer, Heidelberg (2010).
+ Hoffstein J., Pipher J., Silverman J.H.: NTRU: a ring-based public key cryptosystem. In: Proceedings of ANTS-III. LNCS, vol. 1423, pp. 267–288. Springer, Heidelberg (1998).
+ Kiltz E., Pietrzak K., Cash D., Jain A., Venturi D.: Efficient authentication from hard learning problems. In: Proceedings of EUROCRYPT. LNCS, vol. 6632, pp. 7–26. Springer, Heidelberg (2011).
+ López-Alt A., Tromer E., Vaikuntanathan V.: On-the-fly multiparty computation on the cloud via multikey fully homomorphic encryption. In: Proceedings of STOC, pp. 1219–1234. ACM, New York (2012).
+ Lyubashevsky V., Micciancio D.: Generalized compact knapsacks are collision resistant. In: Proceedings of ICALP (2). LNCS, vol. 4052, pp. 144–155. Springer, Heidelberg (2006).
+ Lyubashevsky V., Peikert C., Regev O., On ideal lattices and learning with errors over rings. In: Proceedings of EUROCRYPT, LNCS, pp. 1–23. Springer, Heidelberg (2010). All result numberings used in the present article correspond to those of the draft of the full version, available at http://eprint.iacr.org/2012/230.pdf .
+ Lyubashevsky V., Peikert C., Regev O.: A toolkit for Ring-LWE cryptography. In: Proceedings of EUROCRYPT. LNCS, vol. 7881, pp. 35–54. Springer, Heidelberg (2013).
+ Micciancio D.: Generalized compact knapsacks, cyclic lattices, and efficient one-way functions from worst-case complexity assumptions. In: Proceedings of FOCS, pp. 356–365. IEEE (2002). Conference version of [23].
+ Micciancio D.: Almost perfect lattices, the covering radius problem, and applications to Ajtai’s connection factor. SIAM J. Comput. textbf34(1):118–169 (2004). Preliminary version in STOC (2002).
+ Micciancio D.: Generalized compact knapsacks, cyclic lattices, and efficient one-way functions. Comput. Complex. 16 (4):365–411 (2007). Full version of [21].
+ Google Scholar 
+ Micciancio D., Goldwasser S.: Complexity of lattice problems : a cryptographic perspective. Kluwer Academic Press, Dordrecht (2002)
+ Micciancio D., Peikert C.: Trapdoors for lattices: Simpler, tighter, faster, smaller. In: Proceedings of EUROCRYPT. LNCS, vol. 7237, pp. 700–718. Springer, Heidelberg (2012).
+ Micciancio D., Peikert C.: Hardness of SIS and LWE with small parameters. In: CRYPTO (1). LNCS, vol. 8042, pp. 21–39. Springer, Heidelberg (2013).
+ Micciancio D., Regev O.: Worst-case to average-case reductions based on Gaussian measure. In: Proceedings of FOCS, pp. 371–381. IEEE (2004). Conference version of [28].
+ Micciancio D., Regev O.: Worst-case to average-case reductions based on Gaussian measures. SIAM J. Comput. 37 (1):267–302 (2007). Full version of [27].
+ Google Scholar 
+ Micciancio D., Regev O.: Lattice-based cryptography. In: Bernstein D.J., Buchmann J., Dahmen E. (eds.) Post Quantum Cryptography, pp. 147–191. Springer, Heidelberg (2009).
+ Mollin, R.A.: Algebraic Number Theory. Chapman and Hall/CRC Press, Boca Raton (1999).
+ Napias, H.: A generalization of the LLL-algorithm over Euclidean rings or orders. J. Théorie des nombres de Bordeaux 2 , 387–396 (1996)
+ Article 
+ MathSciNet 
+ Google Scholar 
+ O’Neill A., Peikert C., Waters B.: Bi-deniable public-key encryption. In: Proceedings of CRYPTO. LNCS, vol. 6841, pp. 525–542. Springer, Heidelberg (2011).
+ Peikert, C.: Limits on the hardness of lattice problems in \(\ell _p\) norms. Comput. Complex. 2 (17), 300–351 (2008).
+ Google Scholar 
+ Peikert C.: Public-key cryptosystems from the worst-case shortest vector problem. In: Proceedings of STOC, pp. 333–342. ACM, New York (2009).
+ Peikert, C.: An efficient and parallel gaussian sampler for lattices. In: Proceedings of CRYPTO. LNCS, vol. 6223, pp. 80–97. Springer, Heidelberg (2010).
+ Peikert, C., Rosen, A.: Efficient collision-resistant hashing from worst-case assumptions on cyclic lattices. In: Proceedings of TCC. LNCS, vol. 3876, pp. 145–166. Springer, Heidelberg (2006).
+ Peikert C., Rosen A.: Lattices that admit logarithmic worst-case to average-case connection factors. In: Proceedings of STOC, pp. 478–487. ACM, New York (2007).
+ Pietrzak K.: Subspace LWE. In: Proceedings of TCC. LNCS, vol. 7194, pp. 548–563. Springer, Heidelberg (2012).
+ Regev O.: Lecture notes of lattices in computer science, taught at the Computer Science Tel Aviv University. Available at http://www.cims.nyu.edu/regev/teaching/lattices_fall_2009/index.html .
+ Regev O.: On lattices, learning with errors, random linear codes, and cryptography. In: Proceedings of STOC, pp. 84–93. ACM, New York (2005).
+ Regev O.: On lattices, learning with errors, random linear codes, and cryptography. J. ACM 56 (6) (2009). Full version of [40].
+ Stehlé D., Steinfeld R.: Making NTRU as secure as worst-case problems over ideal. lattices. In: Proceedings of EUROCRYPT. LNCS, vol. 6632, pp. 27–47. Springer, Heidelberg (2011).
+ Stehlé D., Steinfeld R.: Making NTRUEncrypt and NTRUSign as secure as standard worst-case problems over ideal lattices. Cryptology ePrint Archive, Report 2013/004, 2013. Full version of [42].
+ Stehlé D., Steinfeld R., Tanaka K., Xagawa K.: Efficient public key encryption based on ideal lattices. In: Proceedings of ASIACRYPT. LNCS, vol. 5912, pp. 617–635. Springer, Heidelberg (2009).
+ Download references 
+ Acknowledgments
+ We thank Guillaume Hanrot, Oded Regev and Ron Steinfeld for helpful discussions. We also thank the anonymous reviewers: their comments helped to very significantly improve the paper. Significant parts of the writing of this article were undergone while the authors were visiting Macquarie and Monash Universities, whose hospitalities are gratefully acknowledged. This work has been supported in part by the Australian Research Council under Discovery Grant DP0987734 and by the European Research Council under by ERC Starting Grant ERC-2013-StG-335086-LATTAC.
+ Author information
+ Authors and Affiliations
+ ENS de Lyon, France, Laboratoire LIP (U. Lyon, CNRS, ENS de Lyon, INRIA, UCBL), 46 Allée d’Italie, 69364, Lyon Cedex 07, France
+ Adeline Langlois & Damien Stehlé
+ Authors Adeline Langlois View author publications 
+ Search author on: PubMed Google Scholar 
+ Damien Stehlé View author publications 
+ Search author on: PubMed Google Scholar 
+ Corresponding author
+ Correspondence to
+ Damien Stehlé .
+ Additional information
+ Communicated by C. Padro.
+ Rights and permissions
+ Reprints and permissions 
+ About this article
+ Cite this article
+ Langlois, A., Stehlé, D. Worst-case to average-case reductions for module lattices.
+ Des. Codes Cryptogr. 75 , 565–599 (2015). https://doi.org/10.1007/s10623-014-9938-4
+ Download citation 
+ Received : 09 January 2012 
+ Revised : 28 January 2014 
+ Accepted : 31 January 2014 
+ Published : 26 February 2014 
+ Issue date : June 2015 
+ DOI : https://doi.org/10.1007/s10623-014-9938-4 
+ Share this article
+ Anyone you share the following link with will be able to read this content:
+ Get shareable link Sorry, a shareable link is not currently available for this article.
+ Copy shareable link to clipboard 
+ Provided by the Springer Nature SharedIt content-sharing initiative
+ Keywords
+ Lattice-based cryptography 
+ Module lattices 
+ Ideal lattices 
+ Worst-case to average-case reductions 
+ Mathematics Subject Classification
+ 68Q17 
+ 95A60 
+ Access this article
+ Log in via an institution 
+ Subscribe and save
+ Springer+ 
+ from $39.99 /Month
+ Receive 10 units per month
+ Download 1 article/chapter for 1 unit
+ Get selected eBooks for 7 units
+ Cancel anytime
+ View plans 
+ Buy Now
+ Buy article PDF USD 39.95 
+ Price excludes VAT (USA)
+ Tax calculation will be finalised during checkout.
+ Instant access to the full article PDF.
+ Institutional subscriptions 
+ Advertisement
+ Search
+ Search by keyword or author 
+ Search 
+ Navigation
+ Find a journal
+ Publish with us
+ Track your research
+ Footer Navigation
+ Discover content
+ Journals A-Z 
+ Books A-Z 
+ Subjects A-Z 
+ Publish with us
+ Journal finder 
+ Publish your research 
+ Language editing 
+ Open access publishing 
+ Products and services
+ Our products 
+ Librarians 
+ Societies 
+ Partners and advertisers 
+ Our brands
+ Springer 
+ Nature Portfolio 
+ BMC 
+ Palgrave Macmillan 
+ Apress 
+ Discover 
+ Corporate Navigation
+ Your privacy choices/Manage cookies 
+ Your US state privacy rights 
+ Accessibility statement 
+ Terms and conditions 
+ Privacy policy 
+ Help and support 
+ Legal notice 
+ Cancel contracts here 
+ 153.33.83.27 
+ Not affiliated
+ © 2026 Springer Nature
+

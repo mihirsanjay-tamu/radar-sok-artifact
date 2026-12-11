@@ -1,0 +1,63 @@
+Anthropic on X: "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryp… / X
+Post
+Log inSign up
+Post
+Log inSign up
+Anthropic on X: "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryptographic security harder to attack.
+The results do not have practical, real-world consequences for today’s security systems. The main result from one paper is an algorithm that, in theory, solves some of the math problems behind two “post-quantum” standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously-known methods. But it does so only for very large key sizes (much larger than are used in reality; key size is the length of the data string used when protecting or verifying information).
+For real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not. We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available. These results do, however, lower our long-term confidence in structured lattices, on which both schemes rely; we see the results as a limited signal that weaknesses in structured lattices could be found in the future. Notably, though, the other three papers we’re releasing today raise our overall confidence in unstructured lattices.
+We shared these results, which were found using unreleased Claude models, in draft form with a group of outside cryptographers and the US government. The group’s statement is available at the link below. We are now publishing the most impactful full papers and proofs so that others can test the work, find its limits, and use it to guide stronger standards. We recommend continuing the transition to post-quantum cryptography, using hybrid setups and agile systems that can be switched quickly if flaws are found in any given method.
+The statement can be found here: https://t.co/dJ6eM3aZM3
+All four papers are available here: https://t.co/m8GOB0kRx8"
+Conversation
+Log in or sign up for X
+See what’s happening and join the conversation
+Continue with phoneContinue with AppleContinue with Google
+or
+Log in with username or email
+Relevant people
+Anthropic@AnthropicAIFollow
+We're an AI safety and research company that builds reliable, interpretable, and steerable AI systems. Talk to our AI assistant @claudeai on claude.ai.
+What’s happening
+Show moreTerms·Privacy·Cookies·Accessibility·US TIDA·Ads Info·More© 2026 X Corp.
+Anthropic
+@AnthropicAI
+Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryptographic security harder to attack.
+The results do not have practical, real-world consequences for today’s security systems. The main result from one paper is an algorithm that, in theory, solves some of the math problems behind two “post-quantum” standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously-known methods. But it does so only for very large key sizes (much larger than are used in reality; key size is the length of the data string used when protecting or verifying information).
+For real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not. We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available. These results do, however, lower our long-term confidence in structured lattices, on which both schemes rely; we see the results as a limited signal that weaknesses in structured lattices could be found in the future. Notably, though, the other three papers we’re releasing today raise our overall confidence in unstructured lattices.
+We shared these results, which were found using unreleased Claude models, in draft form with a group of outside cryptographers and the US government. The group’s statement is available at the link below. We are now publishing the most impactful full papers and proofs so that others can test the work, find its limits, and use it to guide stronger standards. We recommend continuing the transition to post-quantum cryptography, using hybrid setups and agile systems that can be switched quickly if flaws are found in any given method.
+The statement can be found here: cirg.org/statements/1/
+All four papers are available here: github.com/anthropics/for…
+11:01 PM · Nov 30, 2026·
+10.6M
+Views
+2.9K
+10K
+45K
+17K
+SF Hodl
+@sf_hodl
+Nov 30
+Imagine choosing to scare the shit out of everyone instead of curing cancer.
+44
+96
+6.3K
+337K
+Coinbase Predictions
+@CoinbasePredict
+Nov 30
+People pretending to understand this post:
+GIF
+41
+140
+5.1K
+345K
+Vet
+@Vet_X0
+Nov 30
+For the AI breaking crypto doomers i summarized the post:
+View media
+17
+68
+3.2K
+174K

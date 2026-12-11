@@ -1,0 +1,177 @@
+Anthropic cryptography disclosure draws backlash after RSA panic
+News
+Featured
+Latest
+Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach
+Hackers flood GitHub with fake Windows apps to spread infostealers
+HashiCorp GitHub breach exposes keys used to publish software
+TeamViewer urges customers to patch max severity RCE chain
+HashiCorp confirms Terraform cloud breach, suspends services
+Bare metal host Latitude.sh breach led to customer server hacks
+ClickFix attacks install OpenCode AI agent to steal victim’s data
+Learn to automate real work with this Claude course for $14.97
+Tutorials
+Latest
+Popular
+How to access the Dark Web using the Tor Browser
+How to enable Kernel-mode Hardware-enforced Stack Protection in Windows 11
+How to use the Windows Registry Editor
+How to backup and restore the Windows Registry
+How to start Windows in Safe Mode
+How to remove a Trojan, Virus, Worm, or other Malware
+How to show hidden files in Windows 7
+How to see hidden files in Windows
+Webinars
+Downloads
+Latest
+Most Downloaded
+Qualys BrowserCheck
+STOPDecrypter
+AuroraDecrypter
+FilesLockerDecrypter
+AdwCleaner
+ComboFix
+RKill
+Junkware Removal Tool
+Deals
+Categories
+eLearning
+IT Certification Courses
+Gear + Gadgets
+Security
+VPNs
+Popular
+Best VPNs
+How to change IP address
+Access the dark web safely
+Best VPN for YouTube
+Forums
+More
+Virus Removal Guides
+Startup Database
+Uninstall Database
+Glossary
+Send us a Tip!
+Welcome Guide
+Home
+News
+Security
+Anthropic cryptography disclosure draws backlash after RSA panic
+Anthropic cryptography disclosure draws backlash after RSA panic
+By Lawrence Abrams
+December 1, 2026
+12:50 PM
+2
+Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption.
+The company published four theoretical research papers on lattice cryptography Monday night, confirming that the findings have no pressing consequences for today's security systems.
+The research, conducted using unreleased Claude models, focuses on mathematical problems for post-quantum cryptographic standards, which are designed to protect information against attacks by future quantum computers.
+One paper describes a theoretical algorithm that could solve some of the mathematical problems behind the ML-KEM (Kyber) and ML-DSA post-quantum cryptography (PQC) standards more efficiently than previously known methods, but only for key sizes much larger than those used in practice.
+"For real-world key sizes, the method is still dramatically slower than the methods that already exist," Anthropic explained in its announcement.
+Anthropic shared its findings with a group of independent cryptographers on November 16 and with the US government ahead of the public release.
+In its assessment of Anthropic's research, the Cryptography Incident Review Group (CIRG) described the computational resources required to carry out the theoretical attack against existing cryptographic standards as "galactic," putting it even further out of reach than previously known attacks.
+The group recommends continuing the transition to post-quantum cryptography, warning that delaying it would prolong reliance on existing cryptographic systems that are more vulnerable to future quantum computers.
+A cybersecurity crisis where none exists
+Over the past several days, speculation about a potentially catastrophic cryptographic breakthrough spread across social media after the launch of a website for the newly formed Cryptography Incident Review Group (CIRG), which consists of 21 prominent cryptographers.
+"The CIRG is a group of cryptographers aiming to review and help navigate cryptanalytic advances," the group's website reads.
+"We advise on how to disclose a break, communicate with those affected, and plan for cryptographic resilience."
+CIRG website
+The website also indicated that a statement was forthcoming, fueling speculation that a major cryptographic breakthrough was about to be disclosed.
+People on social media claimed to have insider knowledge and began spreading rumors that Anthropic had cracked RSA-2048, a widely used cryptographic algorithm relied upon by numerous communication and authentication systems.
+Even Elon Musk amplified the speculation, claiming to have heard from multiple people that RSA had been broken.
+As the rumors spread, people began discussing emergency changes to their infrastructure, while others suggested rehearsing emergency communications and stockpiling food, water, and other supplies in anticipation of widespread economic disruption.
+The rumors even prompted government cybersecurity officials to investigate, with Germany's Federal Office for Information Security (BSI) telling Reuters on Monday that its cryptography experts were reviewing the unsubstantiated RSA claims.
+Despite the speculation and the potential for organizations to incur unnecessary expenses preparing for a cryptographic crisis that did not exist, neither Anthropic nor CIRG issued an official statement dispelling the RSA rumors ahead of the publication.
+However, individual cryptography experts attempted to alleviate concerns in posts to X.
+"There’s lately been a steady stream of speculation on social media about AI labs breaking cryptography. Some are blown up, others flat out wrong," wrote MIT cryptography professor Vinod Vaikuntanathan.
+Following Monday's announcement, both organizations faced criticism for how they handled the disclosure.
+"This is so poorly communicated. Teams were scrambling over the weekend in case of a catastrophic cryptographic breakthrough," one person wrote on X.
+"You hyped up this paper for almost 2 weeks and let people think you had broken RSA or something like that, and in the end there are 0 practical consequences to it. What you are doing is irresponsible," another wrote.
+While the coordinated disclosure of potentially significant vulnerabilities, including cryptographic discoveries, is critical, the lack of clear communication allowed rumors to turn into fears of a global cybersecurity crisis.
+Ironically, what we saw play out this week is the same communication challenges the newly formed CIRG was established to help address.
+3,000 AI builds later, ask us anything
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question
+Related Articles:
+Anthropic, OpenAI confirm flaws in cryptography securing the internet
+Anthropic’s Claude Fable 5.2 blocks fewer security tasks, while Mythos gets better at finding bugs
+AARP takes systems offline over AI-related security concerns
+Vibe hacking: AI lowers the bar for tinkerers and attackers
+AI Agents Are Turning the Open Web Into a Checkpoint Web
+Anthropic
+Artificial Intelligence
+Cryptography
+Cybersecurity
+Panic
+RSA
+Speculation
+Lawrence Abrams
+Lawrence Abrams is the owner and Editor in Chief of BleepingComputer.com. Lawrence's area of expertise includes Windows, malware removal, and computer forensics. Lawrence Abrams is a co-author of the Winternals Defragmentation, Recovery, and Administration Field Guide and the technical editor for Rootkits for Dummies.
+Previous Article
+Next Article
+Comments
+ctigga - 1 week ago
+Anything to try and scare people from the tried and tested (actually secure) RSA & ECC algorithms to the PQC "secure" algorithms.
+Mr.Tom - 1 week ago
+Damn. These guys are just news-wh0res.
+Post a Comment Community Rules
+You need to login in order to post a comment
+Not a member yet? Register Now
+You may also like:
+Popular Stories
+Principal Financial Group hit by cyberattack, takes systems offline
+Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days
+Microsoft warns of Exchange Server zero-day exploited in attacks
+Sponsor Posts
+CTM360’s FameBait report tracks 36,000+ scam URLs and shows how ads impersonating MrBeast, Jake Paul, and Post Malone promoted casino web apps
+Hacking can start with a prompt. See how Norton Safe AI checks supported agents’ actions before they run.
+Breaking CVEs, attacker AI, real tradecraft. Join Huntress experts live monthly. No pitches, just hacks.
+Join the 2026 Onion Intelligence Awards. Come for the levity. Leave the tomatoes at home.
+The SharePoint zero-day caught MSPs without a patch. Here's what should already be running.
+Overdue a password health-check? Audit your Active Directory for free
+Follow us:
+Main Sections
+News
+Webinars
+VPN Buyer Guides
+SysAdmin Software Guides
+Downloads
+Virus Removal Guides
+Tutorials
+Startup Database
+Uninstall Database
+Glossary
+Community
+Forums
+Forum Rules
+Chat
+Useful Resources
+Welcome Guide
+Sitemap
+Company
+About BleepingComputer
+Contact Us
+Send us a Tip!
+Advertising
+Write for BleepingComputer
+Social & Feeds
+Changelog
+Terms of Use - Privacy Policy - Ethics Statement - Affiliate Disclosure
+Copyright @ 2003 - 2026 Bleeping Computer® LLC - All Rights Reserved
+Login
+Username
+Password
+Remember Me
+Sign in anonymously
+Sign in with Twitter
+Not a member yet? Register Now
+Reporter
+Help us understand the problem. What is going on with this comment?
+Spam
+Abusive or Harmful
+Inappropriate content
+Strong language
+Other
+Read our posting guidelinese to learn what content is prohibited.
+Submitting...
+SUBMIT

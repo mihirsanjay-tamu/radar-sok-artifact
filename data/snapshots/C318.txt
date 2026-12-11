@@ -1,0 +1,71 @@
+On the Computational Feasibility of Quasi-Polynomial Quantum Algorithms for Integral and Module Lattices: A Reproducibility and Resource Analysis
+Cryptology ePrint Archive
+Papers
+Updates from the last:
+7 days
+31 days
+6 months
+365 days
+Listing by year
+All papers
+Compact view
+Subscribe
+How to cite
+Harvesting metadata
+Submissions
+Submit a paper
+Revise or withdraw a paper
+Acceptance and publishing conditions
+About
+Goals and history
+News
+Statistics
+Contact
+Search
+Advanced search
+Paper 2026/3212
+On the Computational Feasibility of Quasi-Polynomial Quantum Algorithms for Integral and Module Lattices: A Reproducibility and Resource Analysis
+Madjid G. Tehrani, Edinburgh Napier University
+William J Buchanan, Edinburgh Napier University
+Mouad Lemoudden, Edinburgh Napier University
+Abstract
+Anthropic published a paper entitled $\textit{Galactic quasi-polynomial quantum algorithms for integral and module lattices}$, presenting new theoretical results for structured lattice problems.
+Motivated by this work, we ask a fundamental question: can the proposed general quantum-assisted algorithm be implemented even for the elementary learning-with-errors (LWE) example presented in the paper itself? To investigate this question, we reconstruct the general decoding route, establish a specialised classical certificate-based reference, and experimentally evaluate selected quantum components of Parts 1 and 5.
+While the classical route successfully recovers $(s,e)=(1,-2)$, the prescribed quantum-assisted route remains incomplete. Our investigation identifies and quantifies three principal computational bottlenecks: coherent hidden subgroup processing, Gaussian class-state preparation, and Weyl-module expansion.
+A rank-one instantiation of the prescribed decoder, evaluated as a separate component benchmark rather than a traced invocation within the toy example, requires at least $3.29\times10^{14}$ logical qubits in the retained fields of the literal Part 1 encoding and $2.46\times10^{11}$ Gaussian vectors per class state under a sufficient Part 5 parameter choice.
+For the actual rank-three embedding of the toy example, we establish a mandatory Gaussian sampling instance of rank at least 131,841 in a terminating general Approx computation. Realising this oracle through the source's direct Construction B.1 entails at least $8.69\times10^9$ logical qubits in its coset register alone.
+These estimates are construction-specific rather than optimized end-to-end resource requirements. The findings expose a fundamental distinction between asymptotic mathematical complexity and finite-instance computational feasibility. Rather than asking when sufficient quantum computational resources will become available, we ask whether those resources are computationally necessary in the first place.
+We consequently formulate six research hypotheses to investigate quantum computational necessity, algorithmic redesign, alternative representations, and computational model selection, with the objective of reducing or eliminating resource requirements while preserving the underlying mathematical guarantees.
+Note: https://github.com/owlmt/AISec_PQC/blob/main/Anthropic_Reference_Reproduction_v0_31_Direct.ipynb
+Metadata
+Available format(s)
+PDF
+Category
+Attacks and cryptanalysis
+Publication info
+Preprint.
+Keywords
+Learning with Errors (LWE)Lattice CryptographyQuantum Resource EstimationMinimal Computational Feasibility
+Contact author(s)
+madjid tehrani @ napier ac uk
+B Buchanan @ napier ac uk
+m lemoudden @ napier ac uk
+History
+2026-12-09: approved
+2026-12-04: received
+See all versions
+Short URL
+https://ia.cr/2026/3212
+License
+CC BY
+BibTeX
+Copy to clipboard
+@misc{cryptoeprint:2026/3212,
+author = {Madjid G. Tehrani and William J Buchanan and Mouad Lemoudden},
+title = {On the Computational Feasibility of Quasi-Polynomial Quantum Algorithms for Integral and Module Lattices: A Reproducibility and Resource Analysis},
+howpublished = {Cryptology {ePrint} Archive, Paper 2026/3212},
+year = {2026},
+url = {https://eprint.iacr.org/2026/3212}
+}
+Note: In order to protect the privacy of readers, eprint.iacr.org
+does not use cookies or embedded third party content.

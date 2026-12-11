@@ -1,0 +1,90 @@
+URL: https://letsencrypt.org/2026/11/05/sta-pq-funding
+
+€1M from Sovereign Tech Agency to Fuel Post-Quantum Readiness at Let's Encrypt - Let's Encrypt
+ Languages
+ English
+ Català
+ Čeština
+ Dansk
+ Deutsch
+ Greek
+ Español
+ Suomi
+ Français
+ עברית
+ Magyar
+ Bahasa Indonesia
+ Italiano
+ 日本語
+ 한국어
+ Polish
+ Português do Brasil
+ Русский
+ සිංහල
+ Srpski
+ Svenska
+ தமிழ்
+ Thai
+ Türkçe
+ Українська
+ Tiếng Việt
+ 简体中文
+ 繁體中文
+ Skip navigation links
+ Documentation
+ Get Help
+ Blog
+ Donate
+ Become a Sponsor
+ Current Sponsors & Funders
+ Get Involved
+ Donate
+ About Us
+ Let's Encrypt
+ Frequently Asked Questions (FAQ)
+ Policy and Legal Repository
+ Service Status
+ Statistics
+ Contact
+ Careers
+ Annual reports
+ Internet Security Research Group (ISRG)
+ Donate Now
+ Donate Now
+ Blog
+ €1M from Sovereign Tech Agency to Fuel Post-Quantum Readiness at Let's Encrypt
+ By Jonathan Weber-Mendez · 
+ November 5, 2026
+Sovereign Tech Agency is investing in the development of a Merkle Tree Certificate Authority at Let’s Encrypt through the end of 2027 with a contract totaling more than €1M. This is the largest single investment in post-quantum readiness at Let’s Encrypt to date. This investment will help pave the path for free post-quantum Merkle Tree Certificates for people globally.
+ Every time you open your bank, your tax portal, or your medical records, a certificate confirms you reached the website you typed in. Quantum computers put that confirmation at risk. Whether the web stays trustworthy shouldn't depend on who can afford to upgrade first. With ISRG, we invest in making post-quantum security the default for everyone, built on open standards and open source software.
+ — Marcel Lotz, Sovereign Tech Fund Lead
+Merkle Tree Certificates
+Merkle Tree Certificates are a new approach that adds post-quantum authentication to the web without sacrificing the speed and reliability that have made TLS universal. Replacing today’s certificate signatures with post-quantum equivalents would push a single TLS handshake well past 10 kilobytes, slowing connections and causing some to fail; MTCs keep the handshake small by covering a whole batch of certificates with one signature.
+This investment supports ISRG’s efforts to prepare Let’s Encrypt for the post-quantum era by researching, developing, and deploying post-quantum Merkle Tree Certificates across its Certificate Authority infrastructure. Through 2027, this initiative will help ISRG:
+Contribute to standardization of Merkle Tree Certificate Authorities at the IETF, the body that develops the Internet’s technical standards; in C2SP, a community project that publishes precise specifications for cryptographic protocols; and with root programs, the policies that decide which certificate authorities browsers and operating systems trust.
+Transition the Merkle Tree Certificate Authority from initial standardization and staging tests to a fully reliable, compliant production launch.
+Develop documentation, conduct outreach, and roll out Merkle Tree Certificates globally to subscribers.
+We applaud the Sovereign Tech Agency and the German Federal Ministry for Digital Transformation and Government Modernisation for recognizing the connection between strong, well-supported digital infrastructure and innovation and economic growth.
+With better and more secure tools people, companies, and institutions can focus more on the task at hand. We hope to see more public and private organizations who rely on open source critical digital infrastructure to step up and support it. If you or your organization would like to come on board as a funder of ISRG, we would be excited to begin a conversation with you at donate@abetterinternet.org.
+ Support Our Work
+ ISRG is a 501(c)(3) nonprofit organization that is 100% supported through the generosity of those who share our vision for ubiquitous, open Internet security. If you'd like to support our work, please consider getting involved, donating, or encouraging your company to become a sponsor.
+ Let's Encrypt is a free, automated, and open Certificate Authority brought to you by the nonprofit Internet Security Research Group (ISRG). Read all about our work in our Annual Report.
+ Legal Address
+ 548 Market St, PMB 77519
+ San Francisco,
+ CA
+ 94104-5401
+ USA
+ Send all mail or inquiries to:
+ PO Box 18666
+ Minneapolis,
+ MN
+ 55418-0666
+ USA
+ Subscribe for email updates about Let's Encrypt and other ISRG projects
+ © 2026 Internet Security Research Group
+ GitHub
+ LinkedIn
+ Terms
+ Privacy Policy
+ Trademark Policy

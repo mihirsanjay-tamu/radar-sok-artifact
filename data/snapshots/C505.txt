@@ -1,0 +1,72 @@
+
+ NGCC Round 1: Independent Report on The First Two Months of public evaluation in the Next Generation Commercial Cryptographic (NGCC) algorithms program
+ What a lovely hat
+ Is it made out of tin foil?
+ Cryptology ePrint Archive
+ Papers
+ Updates from the last:
+ 7 days
+ 31 days
+ 6 months
+ 365 days
+ Listing by year
+ All papers
+ Compact view
+ Subscribe
+ How to cite
+ Harvesting metadata
+ Submissions
+ Submit a paper
+ Revise or withdraw a paper
+ Acceptance and publishing conditions
+ About
+ Goals and history
+ News
+ Statistics
+ Contact
+ Search
+ Advanced search
+ Paper 2026/3132
+ NGCC Round 1: Independent Report on The First Two Months of public evaluation in the Next Generation Commercial Cryptographic (NGCC) algorithms program
+ Markku-Juhani O. Saarinen, Tampere University
+ Jintai Ding, Xi’an Jiaotong-Liverpool University
+ Abstract
+ This report brings together public evaluations of the 119 candidates in the first round of China’s NGCC competition. It covers disclosures by the authors and other researchers from 21 September through 20 November 2026. The round includes submissions for digital signatures, key encapsulation, key exchange, and hashing.
+NGCC is the first major cryptography selection competition held in the “Post-AI” era. We used AI tools to investigate suspected weaknesses, construct experiments, and check results against the submitted code and specifications. The vulnerability verification process and inclusion criteria are outlined in the report. One or both authors received AI-assisted primary discovery credit for 244 of 556 findings (43.9%).
+For the rest, we tracked independent disclosures on the ICCS forums, in ePrint papers, and through other channels; this report attempts to capture all relevant findings available to us at the time of writing. NGCC attracted a large and diverse pool of proposals and prompted researchers to publish analyses across all four categories. Such a public scrutiny indicates substantial public interest from the cryptographic community and lays a solid foundation for the next stage.
+We define the findings in categories by their impact on the NGCC security evaluation requirements. A finding is rated as Critical when it demonstrates a violation of a primary security claim or an NGCC requirement, or identifies a specific attack that takes less work than the claimed security level promises. If the attack’s estimated cost depends on an unverified step, we mark it as a Lead. The same error often appears in multiple candidates; we identify and analyze several recurring vulnerability classes (see Section 4). Part II gives the evidence status and discovery credit for each finding and links to the public reports and their reproduction materials.
+Design findings (cryptanalytic vulnerabilities in the specification) accounted for 203 of 556 findings (36.5%) rated Low through Critical during the two months. Distinguishing a design flaw from an implementation error matters when interpreting these results. Our project also tracked and analyzed implementation errors and timing side-channel leakage in the submitted code. Of the 119 submissions, 51 (42.9%) had at least one Confirmed Critical implementation finding. From engineering perspective we compared the proposals’ technical performance and bandwidth requirements against existing NIST PQC standards (see Section 6.3). We observe that the submissions include some candidates that clearly outperform existing standard PQC solutions.
+We worked mainly with OpenAI and Anthropic models under their Daybreak Blue and CVP access programs. Other researchers credited open Chinese models in the initial discovery of 63 design and implementation findings, including 25 rated Critical. Of those 63 findings, 56 named GLM-5.3. In our work, we observed that models sometimes declined cryptanalytic tasks they had previously assisted with. Determining the cause of individual refusals is difficult.
+In our view, the secrecy around closed-model AI capabilities has already undermined public trust in cryptography. We are calling on the international AI and cryptography community to work together to resolve this fundamental issue.
+ Note: Related web site: https://ngcc.dev
+ Metadata
+ Available format(s)
+ PDF
+ Category
+ Attacks and cryptanalysis
+ Publication info
+ Preprint. 
+ Keywords
+ NGCCPQCAI Cryptanalysis
+ Contact author(s)
+ markku-juhani saarinen @ tuni fi
+jintai ding @ gmail com
+ History
+ 2026-12-04: last of 3 revisions
+ 2026-11-30: received
+ See all versions
+ Short URL
+ https://ia.cr/2026/3132
+ License
+ CC BY
+ BibTeX 
+ Copy to clipboard
+@misc{cryptoeprint:2026/3132,
+ author = {Markku-Juhani O. Saarinen and Jintai Ding},
+ title = {{NGCC} Round 1: Independent Report on The First Two Months of public evaluation in the Next Generation Commercial Cryptographic ({NGCC}) algorithms program},
+ howpublished = {Cryptology {ePrint} Archive, Paper 2026/3132},
+ year = {2026},
+ url = {https://eprint.iacr.org/2026/3132}
+}
+ Note: In order to protect the privacy of readers, eprint.iacr.org
+ does not use cookies or embedded third party content.

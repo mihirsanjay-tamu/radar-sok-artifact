@@ -1,0 +1,81 @@
+URL: https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o
+Chrome will soon block certificate chains that include P-256 CA keys
+GroupsGroups
+Search
+Conversations
+All groups and messages
+Send feedback to Google
+Help
+Training
+Sign in
+GroupsGroups
+ CCADB Public
+Conversations
+About
+Privacy • Terms
+
+
+
+
+Chrome will soon block certificate chains that include P-256 CA keys
+ 15,525 views
+Skip to first unread message
+
+Chrome Root Program
+unread,Dec 3, 2026, 10:48:06 PM (6 days ago) Dec 3
+
+
+
+Reply to author
+Sign in to reply to author
+Forward
+Sign in to forward
+Delete
+You do not have permission to delete messages in this group
+Copy link
+Report message
+Show original message
+Either email addresses are anonymous for this group or you need the view member email addresses permission to view the original message
+to public, chrome-root-program
+All,
+Due to the increasing urgency to move to post-quantum cryptography and, in the meantime, stronger classical algorithms, starting at 00:00:00 UTC on March 15, 2027, Chrome plans to block TLS server authentication certificates that chain to a root in the Chrome Root Store if any CA certificate in the chain has an ECDSA P-256 (secp256r1) key. Chrome expects to enforce this change in version 164 and higher. See Google’s blog post here.
+What is changing
+Chrome will reject any certificate whose chain to a Chrome Root Store root relies on a P-256 CA certificate. This covers roots and subordinate CAs (including cross-certificates).
+Affected sites will show a certificate error.
+The change applies to all certificates, regardless of when they were issued or when they expire. A certificate issued before the enforcement date will stop working on that date.
+Subscriber keys are not affected at this time. A leaf certificate with a P-256 key will continue to work as long as no CA certificate in its chain uses P-256.
+No other key types or sizes are impacted at this time.
+As of December 2, 2026, approximately 330 of the subordinate CA certificates trusted by Chrome for TLS have a P-256 key, as do 3 roots in the Chrome Root Store. These are operated by 8 CA Owners and account for about 25% of unexpired TLS certificates trusted by Chrome. As of that date, more than 99% of those certificates were due to expire before March 15, 2027.
+What we expect from CA Owners
+On December 3, we communicated the following points to CA Owners operating Chrome-trusted P-256 CAs:
+Stop issuing from P-256 CAs now. Issue new TLS certificates from CAs whose full chain contains no P-256 CA key. Aligned with CNSA 1.0, we recommend P-384, or RSA with a modulus of at least 3072 bits. If you do not have such a CA, create one and disclose it in the CCADB as existing policy requires. A 90-day certificate issued from a P-256 CA on or after December 15, 2026 will still be valid on March 15, 2027, and will stop working in Chrome before it expires.
+Make compliant chain(s) the default, including for ACME and other automated issuance, so that routine renewals move subscribers without any action on their part (when possible).
+Replace certificates that will not expire in time. Identify unexpired certificates under affected CAs that are valid past March 15, 2027, notify those subscribers, and support them in issuing from the new chain. Prioritize large managed-service and platform subscribers, who can often replace many certificates at once without action from individual site operators.
+Tell subscribers early and publicly what is changing, which CAs replace the affected ones, and how to get a replacement certificate.
+Tell us early about problems. If you do not expect to complete this transition by March 15, 2027, contact chrome-root-program [at] google [dot] com now.
+Keep us informed about your progress. Share an early estimate of when you expect affected subscribers to have transitioned, then send us weekly status updates until the transition is complete.
+What site operators should expect
+Impacted site operators should expect communication from their CA regarding next steps. However, site operators can independently check if any certificate in their chain has an ECDSA P-256 CA key. If so, they should work with their CA or hosting provider to acquire and install a replacement certificate before March 15, 2027. We also strongly encourage website operators to migrate their own server's keys away from ECDSA P-256, and to adopt hybrid ML-KEM key agreement (X25519MLKEM768) to ensure your website's traffic is secure from emerging attacks.
+Further action may be needed
+This plan reflects what we know today. As new information emerges, we may need to take further action. That could mean moving this date earlier, or restricting additional algorithms or key sizes, including for subscriber certificates. We may need to do so with less notice than we would normally give. We will announce any further changes on this list.
+CA Owners should be ready to stand up new issuing CAs and replace subscriber certificates quickly, and possibly more than once. We encourage them to be proactive and practice heightened CA agility.
+Certificate Transparency
+Chrome’s Certificate Transparency requirements are unchanged, and replacement certificates must comply with the Chrome CT Policy. The change described in this message is limited to CA keys. Any future changes to Chrome's CT requirements will be announced on ct-p...@chromium.org. While CT logs also sign with P-256 today, forging a CT log's signature can not produce a certificate that Chrome will trust, while a forged CA signature does. As a result, we believe the ecosystem's focus should remain on migrating to post-quantum authentication.
+Our plan remains Merkle Tree Certificates
+The change above is an interim step. P-384 and larger RSA keys do not protect against quantum computers. As announced in February 2026, Chrome's plan for quantum-resistant HTTPS is Merkle Tree Certificates (MTCs). We expect to accelerate this plan due to these recent events. CA Owners and site operators should continue preparing for MTCs.
+Test interoperability now. Chrome's Test MTC Root Store supports end-to-end testing of MTCs against Chrome. The CQRP Testing Instructions explain how to enable it.
+Expect wider access to test certificates soon. We expect more CAs participating in the Test MTC Root Store to soon begin issuing test MTCs to external parties, so that more organizations can try MTCs on their own infrastructure. Test MTCs are for testing only and will never be trusted by default in Chrome.
+Organizations that require urgent support for post quantum algorithms such as ML-DSA can do so today using private PKIs in Chrome.
+Thank you,
+Chrome Root Program
+Reply all
+Reply to author
+Forward
+
+0 new messages
+
+Search
+Clear search
+Close search
+Google apps
+Main menu

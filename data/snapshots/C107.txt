@@ -1,0 +1,104 @@
+SOURCE: https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030
+RETRIEVED: 2026-12-09 by hunter-gov
+---
+IA et cryptographie : l’ANSII appelle à accélérer la transition post-quantique
+Aller au contenu
+Préférences et cookies
+Afin d’améliorer votre expérience sur notre site et de réaliser des statistiques de visites, nous utilisons des cookies. Rien n’est déposé sans votre accord, et le refus n’enlève l’accès à aucun contenu. Ce choix peut être modifié à tout moment.
+Gérer les traceursVos données
+Tout accepterTout refuserPersonnaliser
+Se connecterMon espaceNewsletters
+Rubriques
+Cybersécurité
+Cloud & Infra
+Données & IA
+Applications
+Poste de travail
+IT & Direction
+Grands dossiers
+Agenda
+RessourcesRessources
+Contenus partenaires
+Contenus interactifs
+Studio LMI
+LMI Mag
+Accueil›
+Cybersécurité & Conformité
+Article/Cybersécurité & Conformité
+IA et cryptographie : l’ANSII appelle à accélérer la transition post-quantique
+Les avancées de l'intelligence artificielle dans la résolution de problèmes mathématiques utilisés en cryptographie ne constituent pas, à ce stade, une menace opérationnelle immédiate, selon l'Anssi. L'agence française appelle néanmoins les organisations à donner la priorité à la transition post-quantique, avec un objectif de migration des systèmes sensibles d'ici fin 2030.
+Par Mohamed Ali Souissi
+4 décembre 2026 · 4 min de lecture
+Dans un avis publié le 4 décembre 2026, l'Anssi estime que les avancées de l'IA en cryptographie ne constituent pas une menace opérationnelle immédiate et maintient son objectif de migration post-quantique des systèmes sensibles d'ici fin 2030. © Anssi
+Après les autorités américaines, l'Agence nationale de la sécurité des systèmes d'information (ANSSI) prend position sur les conséquences des progrès de l'intelligence artificielle en matière de cryptographie. Dans un avis publié le 4 décembre 2026, l'agence française analyse notamment la portée des récents travaux de recherche d'Anthropic sur les fondements mathématiques de plusieurs algorithmes post-quantiques.
+Cette prise de position intervient alors que la NSA et plusieurs géants de la tech alertent sur l'avenir du chiffrement Internet. Les inquiétudes suscitées par ces découvertes ont également gagné la sphère financière, où les conséquences potentielles d'une fragilisation des mécanismes cryptographiques alimentent les interrogations sur la résilience des systèmes bancaires.
+L'ANSSI apporte néanmoins une nuance importante : les résultats scientifiques rendus publics ne constituent pas, en l'état actuel des connaissances, une menace opérationnelle immédiate. Ils ne remettent pas davantage en cause les recommandations de migration vers les standards post-quantiques.
+Des avancées théoriques sans remise en cause des standards actuels
+Au cœur de l'analyse de l'ANSSI figurent quatre articles scientifiques publiés par Anthropic le 1er décembre, consacrés à la cryptographie fondée sur les réseaux euclidiens. Ces structures mathématiques constituent notamment le socle des standards post-quantiques ML-KEM, ML-DSA et FN-DSA du National Institute of Standards and Technology (NIST) américain.
+L'attaque quantique théorique décrite dans ces travaux nécessiterait plus de 2¹⁰⁰⁰ opérations quantiques, un volume de calcul largement supérieur à celui requis par les meilleures attaques déjà documentées contre les paramètres actuels des standards du NIST. Elle n'apporte donc aucune amélioration pratique des capacités de cryptanalyse contre ces mécanismes.
+L'intérêt de cette découverte réside dans la démarche mathématique employée, susceptible d'ouvrir de nouvelles pistes de recherche. Le Cryptography Incident Review Group (CIRG), un groupe d'experts en cryptographie ayant évalué les travaux d'Anthropic, considère que ces résultats ne justifient pas de retarder la transition post-quantique. Ils pourraient néanmoins conduire, à terme, à des méthodes d'attaque plus efficaces. Les autres recherches d'Anthropic apportent, en revanche, des éléments supplémentaires en faveur de la robustesse des problèmes mathématiques associés aux réseaux euclidiens non structurés, sur lesquels repose notamment FrodoKEM. Ces résultats renforcent la confiance dans cette famille de mécanismes cryptographiques.
+Contenu Partenaire
+À voir aussi · Webcast Studio LMI
+L’IA dans l’assurance : les agents autonomes révolutionnent le secteur
+Voir le webcast →
+L'hybridation des mécanismes cryptographiques privilégiée
+Pour limiter les risques liés à de futures découvertes scientifiques, l'ANSSI préconise de combiner des mécanismes cryptographiques éprouvés avec des algorithmes post-quantiques standardisés. Cette hybridation permet de faire reposer la protection des systèmes sur plusieurs hypothèses de sécurité, plutôt que sur la seule résistance d'une famille d'algorithmes.
+L'agence recommande également de retenir les paramètres offrant le niveau de sécurité le plus élevé possible et de diversifier les fondements mathématiques des solutions cryptographiques déployées. L'enjeu consiste aussi à renforcer la crypto-agilité des systèmes d'information, autrement dit leur capacité à remplacer un mécanisme cryptographique devenu vulnérable au cours de leur cycle de vie, sans devoir reconstruire l'ensemble de l'infrastructure concernée.
+Pour les DSI et les RSSI, cette exigence concerne notamment les infrastructures à clés publiques (PKI), les VPN, les certificats numériques, les mécanismes d'authentification, les signatures électroniques et les équipements industriels. Elle suppose de recenser les dépendances cryptographiques, d'identifier les composants difficiles à faire évoluer et d'intégrer les capacités de mise à jour dans les critères de sélection des solutions IT et des fournisseurs.
+Des exigences de qualification renforcées dès 2027
+L'ANSSI maintient son calendrier de transition. L'agence recommande d'achever la migration post-quantique de l'ensemble des systèmes sensibles d'ici fin 2030 et de ne plus déployer, au-delà de cette échéance, de produits ou de systèmes dépourvus de mécanismes cryptographiques post-quantiques.
+La prise en compte de la menace quantique sera par ailleurs imposée dans les exigences de qualification de l'ANSSI dès 2027 pour les produits les plus critiques, puis à compter de 2028 pour les autres produits concernés. Ces échéances de qualification doivent être distinguées de la recommandation générale de migration des systèmes sensibles à horizon 2030.
+L'agence invite toutes les organisations, indépendamment de leur secteur d'activité, à accorder une priorité élevée à cette transition et à engager dès maintenant des actions concrètes en s'appuyant sur les premiers standards et produits disponibles. Pour les entreprises, le chantier de migration doit désormais intégrer plusieurs facteurs de risque : les progrès de l'informatique quantique, ceux des modèles d'intelligence artificielle et les avancées de la recherche en cryptanalyse. L'ANSSI n'exclut pas que ces trois évolutions puissent, à terme, se conjuguer et modifier les hypothèses de sécurité sur lesquelles reposent les systèmes actuels.
+Newsletter
+La Quotidienne LMI
+Recevez chaque matin l’actualité IT de la rédaction.
+Adresse e-mail professionnelleS’inscrire
+Rubriques
+Cybersécurité
+Cloud & Infra
+Données & IA
+Applications
+Poste de travail
+IT & Direction
+Contenus
+Grands dossiers
+Livres blancs et études
+Studio LMI : vidéos et podcasts
+Contenus interactifs
+Archives
+RSS
+Services
+Contenus partenaires
+Agenda
+Newsletters
+Espace annonceurs (nouvel onglet)
+Suivre LMI
+LinkedIn (nouvel onglet)
+X (nouvel onglet)
+Facebook (nouvel onglet)
+Instagram (nouvel onglet)
+YouTube (nouvel onglet)
+La référence IT depuis 1981
+Qui sommes-nousMentions légalesVos donnéesMes choixGérer les traceursAccessibilitéPlan du siteNous contacter
+Sur le même sujet
+Cybersécurité
+Microsoft .NET : l'Anssi alerte sur une faille critique déjà exploitée
+Cybersécurité
+Meta perd son bras de fer judiciaire contre l'Europe sur la publicité ciblée
+Cybersécurité
+Bruxelles donne six mois à AWS et Azure pour se conformer au DMA
+Newsletter
+La Quotidienne LMI
+Recevez chaque matin l’actualité IT de la rédaction.
+Adresse e-mail professionnelleS’inscrire
+Contenus partenaires
+Tous les contenus partenaires →
+Livre blanc · 25 p.
+Cryptographie post-quantique : combien de temps vous reste-t-il ?
+Contenu Partenaire
+Par Stormshield · Novembre 2026
+Livre blanc · 11 p.
+IA & cybersécurité : les hackers ont-ils pris l'avantage ?
+Contenu Partenaire
+Par Hornetsecurity by Proofpoint · Novembre 2026
+

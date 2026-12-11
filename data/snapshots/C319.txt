@@ -1,0 +1,60 @@
+Quasi-polynomial Quantum Attack on RLWE over Subfields of Smooth-Degree Cyclotomic Fields
+Cryptology ePrint Archive
+Papers
+Updates from the last:
+7 days
+31 days
+6 months
+365 days
+Listing by year
+All papers
+Compact view
+Subscribe
+How to cite
+Harvesting metadata
+Submissions
+Submit a paper
+Revise or withdraw a paper
+Acceptance and publishing conditions
+About
+Goals and history
+News
+Statistics
+Contact
+Search
+Advanced search
+Paper 2026/3208
+Quasi-polynomial Quantum Attack on RLWE over Subfields of Smooth-Degree Cyclotomic Fields
+Jaehyung Kim, Stanford University
+Abstract
+We extend Anthropic's quasi-polynomial-time quantum algorithm for search Ring-LWE from power-of-two cyclotomic rings to the rings of integers of every subfield of \(\mathbb{Q}(\zeta_M)\) when the degree \(\varphi(M)\) is smooth. Here smooth means that every prime factor is bounded by a fixed power of \(\log(2M)\). This covers both smooth cyclotomic indices \(M\) and prime indices \(M=p\) with smooth \(p-1\). Given two scalar samples with bounded coefficient errors and a sufficiently large prime modulus, the algorithm computes one canonical filtration and recovers the secret with constant probability over the samples and its own randomness. It combines Anthropic's Gaussian sampler with classical recursion along a tower of subfields.
+Metadata
+Available format(s)
+PDF
+Category
+Attacks and cryptanalysis
+Publication info
+Preprint.
+Keywords
+Ring Learning with ErrorsCyclotomic subfieldsCanonical filtrationQuantum algorithms
+Contact author(s)
+jaehk @ cs stanford edu
+History
+2026-12-09: approved
+2026-12-04: received
+See all versions
+Short URL
+https://ia.cr/2026/3208
+License
+CC BY
+BibTeX
+Copy to clipboard
+@misc{cryptoeprint:2026/3208,
+author = {Jaehyung Kim},
+title = {Quasi-polynomial Quantum Attack on {RLWE} over Subfields of Smooth-Degree Cyclotomic Fields},
+howpublished = {Cryptology {ePrint} Archive, Paper 2026/3208},
+year = {2026},
+url = {https://eprint.iacr.org/2026/3208}
+}
+Note: In order to protect the privacy of readers, eprint.iacr.org
+does not use cookies or embedded third party content.

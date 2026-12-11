@@ -1,0 +1,331 @@
+
+ A Survey on AI-Driven Cryptanalysis and Protocol-Layer Security for PQC | Springer Nature Link
+ Skip to main content
+ Advertisement
+ Log in
+ Menu
+ Find a journal
+ Publish with us
+ Track your research
+ Search
+ Saved research
+ Cart
+ Home
+ Reliable and Secure Computing
+ Conference paper
+ A Survey on AI-Driven Cryptanalysis and Protocol-Layer Security for PQC
+ Conference paper
+ First Online: 06 December 2026
+ pp 63–86
+ Cite this conference paper
+ Save conference paper
+ View saved research
+ Reliable and Secure Computing
+ (RSC 2026) 
+ Yi-Yu Chang6, 
+Lin-Fa Lee6 & 
+Kuo-Hui Yeh6 
+ Part of the book series:
+ Communications in Computer and Information Science ((CCIS,volume 3268))
+ Included in the following conference series:
+ International Conference on Reliable and Secure Computing
+ 3 Accesses
+ Abstract
+The standardization of NIST post-quantum cryptography (PQC) marks a major transition in global information security, but theoretical quantum resistance alone does not guarantee secure software implementations or network protocols. This survey examines the intersection of Artificial Intelligence (AI) and PQC, framing AI as a dual-use technology for security assessment and network defense. Through a structured narrative review, we analyze neural cryptanalysis of selected lattice-based problems and AI-assisted vulnerability discovery techniques, emphasizing their attack assumptions, experimental limitations, and applicability to standardized PQC schemes. We further investigate post-quantum authentication challenges in autonomous multi-agent communication and AI-driven encrypted traffic analysis as a complementary approach to maintaining network visibility without decrypting protected payloads. Drawing on longitudinal TLS deployment measurements, we examine the growing adoption and infrastructure concentration of hybrid post-quantum key exchange, alongside the limited migration of quantum-resistant authentication mechanisms. Based on these findings, we introduce a conceptual Unified AI Cryptographic Threat Model that connects algorithm-level cryptanalysis, implementation vulnerabilities, and protocol-layer security through a common classification of adversarial capabilities, attack surfaces, security objectives, and supporting evidence. Finally, we identify open challenges and outline a research roadmap for reproducible AI-assisted security evaluation, formally verified PQC implementations, quantum-resistant agent authentication, and robust encrypted traffic defense.
+ This is a preview of subscription content, log in via an institution
+ to check access.
+ Access this chapter
+ Log in via an institution
+ Subscribe and save
+ Springer+
+ from $39.99 /Month
+ Receive 10 units per month
+ Download 1 article/chapter for 1 unit
+ Get selected eBooks for 7 units
+ Cancel anytime
+ View plans 
+ Buy Now
+ Chapter
+ USD 29.95
+ Price excludes VAT (USA)
+ Available as PDF
+ Read on any device
+ Instant download
+ Own it forever
+ Buy Chapter 
+ eBook
+ USD 79.99
+ Price excludes VAT (USA)
+ Available as EPUB and PDF
+ Read on any device
+ Instant download
+ Own it forever
+ Buy eBook 
+ Softcover Book
+ USD 99.99
+ Price excludes VAT (USA)
+ Compact, lightweight edition
+ Free shipping worldwide - view details
+ Buy Softcover Book 
+ Tax calculation will be finalised at checkout
+ Purchases are for personal use only
+ Institutional subscriptions
+ Similar content being viewed by others
+ Quantum artificial intelligence and cryptographic security from a quantum cryptography perspective
+ Article
+ Open access
+ 10 February 2026
+ Post-quantum Cryptography and Artificial Intelligence: Securing the Foundations of Autonomous Defense
+ Chapter
+ © 2026
+ A post-quantum security architecture for AI-driven surveillance systems: ensuring data protection in the quantum computing era
+ Article
+ 18 February 2026
+ Explore related subjects
+ Discover the latest articles, books and news in related subjects, suggested using machine learning.
+ Quantum Communications and Cryptography
+ Artificial Intelligence
+ Security Science and Technology
+ Cryptology
+ Security Services
+ Intelligence Infrastructure
+ References
+Alani, M.M.: Applications of machine learning in cryptography: a survey. In: Proceedings of the 3rd International Conference on Cryptography, Security and Privacy, pp. 23–27 (2019)
+ Google Scholar 
+Alsulami, F.N.: Adaptive-ai-zerotrust-chain: blockchain-backed dynamic zero-trust enforcement via artificial intelligence. J. King Saud Univ. Comput. Inf. Sci. 38(5), 262 (2026)
+Article 
+ MathSciNet 
+ Google Scholar 
+Amoateng, S., Akinola, O., Anuebunwa, V., Olaobaju, J.: Designing a zero-trust post-quantum encryption framework for adaptive end-to-end network security in dynamic threat environments. World J. Adv. Eng. Technol. Sci. 13, 934–948 (2024). https://doi.org/10.30574/wjaets.2024.13.2.0629
+Barbosa, M., et al.: X-wing: the hybrid kem you’ve been looking for. Cryptology ePrint Archive (2024)
+ Google Scholar 
+Benamira, A., Gerault, D., Peyrin, T., Tan, Q.Q.: A deeper look at machine learning-based cryptanalysis. In: Annual International Conference on the Theory and Applications of Cryptographic Techniques, pp. 805–835. Springer (2021)
+ Google Scholar 
+Campbell, R.: Mythos-class frontier models and PQC migration: protocol, PKI, and cryptographic-agility risks under mythos-class vulnerability discovery (2026)
+ Google Scholar 
+Campbell, R.: Post-quantum cryptography migration for agentic ai systems. Computers 15(7), 434 (2026)
+Article 
+ Google Scholar 
+Canto, A.C., Kaur, J., Kermani, M.M., Azarderakhsh, R.: Algorithmic security is insufficient: a comprehensive survey on implementation attacks haunting post-quantum security. arXiv preprint arXiv:2305.13544 (2023)
+Channakeshava, R.: Benchmarking latency in hybrid cryptographic architectures: a java-based analysis of post-quantum readiness. Int. J. Innov. Res. Eng. 7(3), 327–334 (2026)
+ Google Scholar 
+Chen, C., et al.: Refuzz: reusing tests for processor fuzzing with contextual bandits. arXiv preprint arXiv:2512.04436 (2025)
+Chopra, L., Rathi, V.K.: Merkle tree certificate post-quantum PKI for kubernetes and cloud-native 5G/B5G core. arXiv preprint arXiv:2604.04191 (2026)
+Chowdhury, A.B., Mahapatra, A., Soni, D., Karri, R.: Fuzzing+ hardware performance counters-based detection of algorithm subversion attacks on postquantum signature schemes. IEEE Trans. Comput. Aided Des. Integr. Circuits Syst. 42(2), 384–396 (2022)
+Article 
+ Google Scholar 
+Daigle, L., Steele, O.: Agent communication protocols (agentproto) – wg-forming bof. Presentation slides at IETF 126, Vienna (2026). https://datatracker.ietf.org/meeting/126/session/agentproto. Accessed 13 Aug 2026
+Ducas, L., Pulles, L.N.: Does the dual-sieve attack on learning with errors even work? In: Annual International Cryptology Conference, pp. 37–69. Springer (2023)
+ Google Scholar 
+Errico, H., Ngiam, J., Sojan, S.: Securing the model context protocol (MCP): risks, controls, and governance. arXiv preprint arXiv:2511.20920 (2025)
+Fraile, L.P., et al.: Enabling quantum-resistant edhoc: design and performance evaluation. IEEE Access 13, 75861–75884 (2025)
+Article 
+ Google Scholar 
+Gohr, A.: Improving attacks on round-reduced speck32/64 using deep learning. In: Annual International Cryptology Conference, pp. 150–179. Springer (2019)
+ Google Scholar 
+Guo, Q., Johansson, T.: Faster dual lattice attacks for solving LWE with applications to crystals. In: International Conference on the Theory and Application of Cryptology and Information Security, pp. 33–62. Springer (2021)
+ Google Scholar 
+He, Y., Hu, N.: CGF-Net: a multi-view contrastive learning model for encrypted traffic classification. Electronics 15(15), 3249 (2026)
+Article 
+ Google Scholar 
+Hou, X., et al.: SMCP: secure model context protocol. arXiv preprint arXiv:2602.01129 (2026)
+Hu, J., Jiang, R., Bouridane, A.: Red team cryptanalysis of lattice-based post-quantum cryptography using transformers (2025)
+ Google Scholar 
+Huang, H., Zhou, Y., Jiang, F.: CLA-BERT: a hybrid model for accurate encrypted traffic classification by combining packet and byte-level features. Mathematics 13(6), 973 (2025)
+Article 
+ Google Scholar 
+Jin, H., An, D., Kwon, T.: Differential testing of cryptographic libraries with hybrid fuzzing. In: International Conference on Information Security and Cryptology, pp. 124–144. Springer (2022)
+ Google Scholar 
+Jones, M., Sakimura, N.: RFC 7638: JSON web key (JWK) thumbprint (2015)
+ Google Scholar 
+Li, C.Y., et al.: Salsapicante: a machine learning attack on LWE with binary secrets. In: Proceedings of the 2023 ACM SIGSAC Conference on Computer and Communications Security, pp. 2606–2620 (2023)
+ Google Scholar 
+Li, C., Wenger, E., Allen-Zhu, Z., Charton, F., Lauter, K.: Salsa verde: a machine learning attack on learning with errors with sparse small secrets. In: Advances in Neural Information Processing Systems (2023)
+ Google Scholar 
+Lin, X., Xiong, G., Gou, G., Li, Z., Shi, J., Yu, J.: ET-BERT: a contextualized datagram representation with pre-training transformers for encrypted traffic classification. In: Proceedings of the ACM Web Conference 2022, pp. 633–642 (2022)
+ Google Scholar 
+Lu, J., Liu, G., Sun, B., Li, C., Liu, L.: Improved (related-key) differential-based neural distinguishers for simon and simeck block ciphers. Comput. J. 67(2), 537–547 (2024)
+Article 
+ Google Scholar 
+Meng, R., Mirchev, M., Böhme, M., Roychoudhury, A.: Large language model guided protocol fuzzing. In: NDSS (2024)
+ Google Scholar 
+Nageshwaran, V., Ezekiel, S.: Agentic ai and large language models for autonomous IoT cybersecurity: a systematic survey, taxonomy, and research roadmap. Electronics 15(12), 2740 (2026)
+Article 
+ Google Scholar 
+National Institute of Standards and Technology: Module-lattice-based digital signature standard. Federal Information Processing Standards Publication FIPS PUB 204, U.S. Department of Commerce (2024). https://doi.org/10.6028/NIST.FIPS.204
+National Institute of Standards and Technology: Module-lattice-based key-encapsulation mechanism standard. Federal Information Processing Standards Publication FIPS PUB 203, U.S. Department of Commerce (2024). https://doi.org/10.6028/NIST.FIPS.203
+National Institute of Standards and Technology: NIST releases first 3 finalized post-quantum encryption standards (2024). https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards. Accessed 13 Aug 2026
+National Institute of Standards and Technology: Stateless hash-based digital signature standard. Federal Information Processing Standards Publication FIPS PUB 205, U.S. Department of Commerce (2024). https://doi.org/10.6028/NIST.FIPS.205
+Negalign, W., Hundera, R., Elhabob, D., Adhikari, Hu, X.: A blockchain-based revocable identity-based proxy re-encryption scheme with cryptographic reverse firewalls for secure data sharing. J. Reliable Secure Comput. 2(1), 50–65 (2026)
+ Google Scholar 
+Nguyen, C.: Kemedhoc*: a formally verified quantum-safe key exchange protocol (2025)
+ Google Scholar 
+Nolte, N., et al.: The cool and the cruel: separating hard parts of LWE secrets. In: International Conference on Cryptology in Africa, pp. 428–453. Springer (2024)
+ Google Scholar 
+Pearce, H., Ahmad, B., Tan, B., Dolan-Gavitt, B., Karri, R.: Asleep at the keyboard? Assessing the security of github copilot’s code contributions. Commun. ACM 68(2), 96–105 (2025)
+Article 
+ Google Scholar 
+Prorock, M., Steele, O.: ML-DSA for JSON Object Signing and Encryption (JOSE) and CBOR Object Signing and Encryption (COSE). RFC 9964 (2026). https://doi.org/10.17487/RFC9964. https://www.rfc-editor.org/info/rfc9964/
+Pushpendra, K.V., Saru, K.: A conditional privacy-preserving short signature scheme for industrial internet of things. J. Reliable Secure Comput. 2(1), 39–49 (2026)
+Article 
+ Google Scholar 
+Qiu, J., Aysu, A.: Shift snare: uncovering secret keys in falcon via single-trace analysis. arXiv preprint arXiv:2504.00320 (2025)
+Rezaei, S., Liu, X.: Deep learning for encrypted traffic classification: an overview. IEEE Commun. Mag. 57(5), 76–81 (2019). https://doi.org/10.1109/MCOM.2019.1800819
+Article 
+ Google Scholar 
+Schwabe, P., Stebila, D., Wiggers, T.: Post-quantum TLS without handshake signatures. In: Proceedings of the 2020 ACM SIGSAC Conference on Computer and Communications Security, pp. 1461–1480 (2020)
+ Google Scholar 
+Seok, B., Lee, C.: A novel approach to construct a good dataset for differential-neural cryptanalysis. IEEE Trans. Dependable Secure Comput. 22(1), 246–262 (2025). https://doi.org/10.1109/TDSC.2024.3387662
+Article 
+ Google Scholar 
+Shakya, R., Wijesiriwardana, C., Vidanagamachchi, S., Arachchilage, N.A.: Secure coding drift in LLM-assisted post-quantum cryptography development: a gamified fix. arXiv preprint arXiv:2606.19474 (2026)
+Shakya, R., Wijesiriwardana, C., Vidanagamachchi, S., Arachchilage, N.A.: SoK: post-quantum cryptography (PQC) implementation in software systems. arXiv e-prints pp. arXiv-2606 (2026)
+ Google Scholar 
+Sosnowski, M., et al.: The performance of post-quantum TLS 1.3. In: Companion of the 19th International Conference on Emerging Networking Experiments and Technologies, pp. 19–27 (2023)
+ Google Scholar 
+Stevens, S., et al.: Salsa fresca: angular embeddings and pre-training for ML attacks on learning with errors. arXiv preprint arXiv:2402.01082 (2024)
+Swarna, R.: Enterprise AI-enabled multi-agent threat hunting: a comprehensive framework for autonomous cybersecurity operations (2025)
+ Google Scholar 
+Wang, Z., Fok, K.W., Thing, V.L.: Network attack traffic detection with hybrid quantum-enhanced convolution neural network. Quantum Mach. Intell. 7(1), 50 (2025)
+Article 
+ Google Scholar 
+Wenger, E., Chen, M., Charton, F., Lauter, K.E.: Salsa: attacking lattice cryptography with transformers. Adv. Neural. Inf. Process. Syst. 35, 34981–34994 (2022)
+Article 
+ Google Scholar 
+Wickramasinghe, N., Li, F., Jha, S., Shaghaghi, A.: Mind the gap: policy vs reality in post-quantum TLS deployment. arXiv preprint arXiv:2607.29005 (2026)
+Wiggers, T., Celi, S., Schwabe, P., Stebila, D., Sullivan, N.: KEM-based Authentication for TLS 1.3. Internet-Draft draft-celi-wiggers-tls-authkem-07 (2026). https://datatracker.ietf.org/doc/draft-celi-wiggers-tls-authkem/07/, work in Progress, May 4, 2026
+Xu, Y., Li, Z., Dong, N., Kuchta, V., Hou, Z., Liu, D.: Formal verification techniques for post-quantum cryptography: a systematic review. In: International Conference on Engineering of Complex Computer Systems, pp. 346–366. Springer (2025)
+ Google Scholar 
+Yang, Y., Yao, S., Chen, J., Lee, W.: Hybrid language processor fuzzing via \(\{\)LLM-Based\(\}\) constraint solving. In: 34th USENIX Security Symposium (USENIX Security 2025), pp. 6299–6318 (2025)
+ Google Scholar 
+Download references
+ Acknowledgements
+This work was financially supported in part by the National Science and Technology Council (NSTC), Taiwan, under the following projects: NSTC 115-2634-F-011-001, NSTC 115-2926-I-A49-502, NSTC 114-2923-E-194-001-MY3. Additional financial support was provided by the Industry-Academia Innovation School, NYCU, Taiwan (Project No. 115UC5N006). Yi-Yu Chang and Lin-Fa Lee were financially supported by the Co-creation Platform of the Industry Academia Innovation School, NYCU.
+ Author information
+Authors and Affiliations
+Industry Academia Innovation School, National Yang Ming Chiao Tung University, Hsinchu, Taiwan
+Yi-Yu Chang, Lin-Fa Lee & Kuo-Hui Yeh
+AuthorsYi-Yu ChangView author publications
+Search author on:PubMed Google Scholar
+Lin-Fa LeeView author publications
+Search author on:PubMed Google Scholar
+Kuo-Hui YehView author publications
+Search author on:PubMed Google Scholar
+Corresponding author
+Correspondence to
+ Yi-Yu Chang.
+ Editor information
+Editors and Affiliations
+University of Electronic Science and Technology of China, Chengdu, China
+Hu Xiong
+National Yang Ming Chiao Tung University, Hsinchu, Taiwan
+Kuo-Hui Yeh
+ Rights and permissions
+Reprints and permissions
+ Copyright information
+© 2026 The Author(s), under exclusive license to Springer Nature Singapore Pte Ltd.
+ About this paper
+Cite this paper
+Chang, YY., Lee, LF., Yeh, KH. (2026). A Survey on AI-Driven Cryptanalysis and Protocol-Layer Security for PQC.
+ In: Xiong, H., Yeh, KH. (eds) Reliable and Secure Computing. RSC 2026. Communications in Computer and Information Science, vol 3268. Springer, Singapore. https://doi.org/10.1007/978-981-92-8957-8_5
+Download citation
+.RIS
+.ENW
+.BIB
+DOI: https://doi.org/10.1007/978-981-92-8957-8_5
+Published: 06 December 2026
+ Publisher Name: Springer, Singapore
+ Print ISBN: 978-981-92-8956-1
+ Online ISBN: 978-981-92-8957-8
+eBook Packages: Physics and AstronomyPhysics and Astronomy (R0)Springer Nature Proceedings excluding Computer Science
+Share this paper
+Anyone you share the following link with will be able to read this content:
+Get shareable linkSorry, a shareable link is not currently available for this article.
+Copy shareable link to clipboard
+ Provided by the Springer Nature SharedIt content-sharing initiative
+Keywords
+Post-Quantum Cryptography (PQC)
+Artificial Intelligence (AI)
+Neural Cryptanalysis
+ Publish with us
+Policies and ethics
+ Profiles
+ Kuo-Hui Yeh
+ View author profile
+ Access this chapter
+ Log in via an institution
+ Subscribe and save
+ Springer+
+ from $39.99 /Month
+ Receive 10 units per month
+ Download 1 article/chapter for 1 unit
+ Get selected eBooks for 7 units
+ Cancel anytime
+ View plans 
+ Buy Now
+ Chapter
+ USD 29.95
+ Price excludes VAT (USA)
+ Available as PDF
+ Read on any device
+ Instant download
+ Own it forever
+ Buy Chapter 
+ eBook
+ USD 79.99
+ Price excludes VAT (USA)
+ Available as EPUB and PDF
+ Read on any device
+ Instant download
+ Own it forever
+ Buy eBook 
+ Softcover Book
+ USD 99.99
+ Price excludes VAT (USA)
+ Compact, lightweight edition
+ Free shipping worldwide - view details
+ Buy Softcover Book 
+ Tax calculation will be finalised at checkout
+ Purchases are for personal use only
+ Institutional subscriptions
+ Search
+ Search by keyword or author
+ Search
+ Navigation
+ Find a journal
+ Publish with us
+ Track your research
+ Footer Navigation
+ Discover content
+ Journals A-Z
+ Books A-Z
+ Subjects A-Z
+ Publish with us
+ Journal finder
+ Publish your research
+ Language editing
+ Open access publishing
+ Products and services
+ Our products
+ Librarians
+ Societies
+ Partners and advertisers
+ Our brands
+ Springer
+ Nature Portfolio
+ BMC
+ Palgrave Macmillan
+ Apress
+ Discover
+ Corporate Navigation
+ Your privacy choices/Manage cookies
+ Your US state privacy rights
+ Accessibility statement
+ Terms and conditions
+ Privacy policy
+ Help and support
+ Legal notice
+ Cancel contracts here
+ 153.33.83.27
+ Not affiliated
+ © 2026 Springer Nature
